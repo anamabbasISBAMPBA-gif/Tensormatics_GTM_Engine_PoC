@@ -1,0 +1,71 @@
+{
+  "rows_total": 601,
+  "rows_train": 450,
+  "rows_holdout": 151,
+  "positive_rate_train": 0.3622222222222222,
+  "positive_rate_holdout": 0.36423841059602646,
+  "train_auc": 0.999893119001304,
+  "holdout_auc": 0.5039772727272728,
+  "holdout_ap": 0.40030824383784974,
+  "holdout_brier": 0.2973153869192841,
+  "holdout_accuracy_at_mid": 0.5033112582781457,
+  "holdout_f1_at_mid": 0.4444444444444444,
+  "confusion_matrix_at_mid": [
+    [
+      46,
+      50
+    ],
+    [
+      25,
+      30
+    ]
+  ],
+  "cut_threshold": 0.3,
+  "cv_folds": 5,
+  "cv_auc_mean": 0.5161934482564281,
+  "cv_auc_std": 0.04611362182879037,
+  "cv_ap_mean": 0.3967914838688166,
+  "cv_ap_std": 0.013530147676845036,
+  "top_drivers": [
+    {
+      "feature": "f_icp_rank",
+      "mean_abs_shap": 0.4652786718043265
+    },
+    {
+      "feature": "f_apollo_emails",
+      "mean_abs_shap": 0.3592522773612212
+    },
+    {
+      "feature": "f_distinct_landing_pages",
+      "mean_abs_shap": 0.35643568989533475
+    },
+    {
+      "feature": "f_signal_days_since_latest",
+      "mean_abs_shap": 0.2997799293129988
+    },
+    {
+      "feature": "f_lead_age_days",
+      "mean_abs_shap": 0.29817821413698264
+    },
+    {
+      "feature": "f_apollo_touches",
+      "mean_abs_shap": 0.2540965377747931
+    },
+    {
+      "feature": "f_tech_stack_count",
+      "mean_abs_shap": 0.20399963156071194
+    },
+    {
+      "feature": "f_seniority_rank",
+      "mean_abs_shap": 0.2036713126133521
+    },
+    {
+      "feature": "f_total_session_seconds",
+      "mean_abs_shap": 0.19769635338179725
+    },
+    {
+      "feature": "f_self_reported_budget_rank",
+      "mean_abs_shap": 0.1485950709299825
+    }
+  ]
+}

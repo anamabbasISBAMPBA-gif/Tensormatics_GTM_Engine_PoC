@@ -1,0 +1,602 @@
+account_id,signal_type,signal_description,signal_date,strength,source
+A-95c9833374,tech_adoption,Adopted ML infrastructure tool,2026-01-05,medium,LinkedIn
+A-8f06f39527,product_launch,Launched AI product,2025-12-17,high,Apollo
+A-8f06f39527,leadership_change,New CTO/VP Engineering,2026-01-19,high,News
+A-08c7ad38cd,expansion,Opened new office / market,2025-04-29,medium,LinkedIn
+A-66cc4d15b8,leadership_change,New CTO/VP Engineering,2025-09-08,low,LinkedIn
+A-8eb0f94e48,headcount_growth,Team grew >20% QoQ,2025-03-20,medium,Crunchbase
+A-8eb0f94e48,headcount_growth,Team grew >20% QoQ,2025-12-27,low,Crunchbase
+A-9e5a5fe0d0,expansion,Opened new office / market,2025-06-03,low,News
+A-716602dcc8,headcount_growth,Team grew >20% QoQ,2026-04-04,medium,News
+A-716602dcc8,funding_round,Recently raised funding,2025-12-29,low,Crunchbase
+A-716602dcc8,funding_round,Recently raised funding,2025-06-22,low,LinkedIn
+A-716602dcc8,leadership_change,New CTO/VP Engineering,2025-02-21,medium,Apollo
+A-6b4fb1f571,expansion,Opened new office / market,2025-12-30,medium,Apollo
+A-6b4fb1f571,hiring_surge,Hiring ML/CV engineers,2025-02-16,high,LinkedIn
+A-6b4fb1f571,tech_adoption,Adopted ML infrastructure tool,2025-07-17,medium,News
+A-884b010a30,hiring_surge,Hiring ML/CV engineers,2025-09-10,high,LinkedIn
+A-884b010a30,expansion,Opened new office / market,2025-09-04,high,Crunchbase
+A-e9c183448c,funding_round,Recently raised funding,2025-09-14,medium,Crunchbase
+A-e9c183448c,tech_adoption,Adopted ML infrastructure tool,2025-06-21,low,Crunchbase
+A-a344208dd3,patent_filed,Filed CV/ML patent,2025-07-13,low,Apollo
+A-a344208dd3,product_launch,Launched AI product,2025-11-11,medium,LinkedIn
+A-12793e6342,hiring_surge,Hiring ML/CV engineers,2025-05-25,high,Crunchbase
+A-12793e6342,funding_round,Recently raised funding,2025-03-23,medium,LinkedIn
+A-6ca90aa074,hiring_surge,Hiring ML/CV engineers,2026-02-20,low,Crunchbase
+A-6ca90aa074,funding_round,Recently raised funding,2025-07-09,low,Apollo
+A-6ca90aa074,headcount_growth,Team grew >20% QoQ,2025-05-07,low,News
+A-90f449ca78,headcount_growth,Team grew >20% QoQ,2025-05-14,medium,LinkedIn
+A-90f449ca78,product_launch,Launched AI product,2025-07-16,high,Crunchbase
+A-90f449ca78,leadership_change,New CTO/VP Engineering,2025-12-29,high,Apollo
+A-32199402c6,funding_round,Recently raised funding,2025-03-13,high,LinkedIn
+A-e955046506,product_launch,Launched AI product,2025-11-08,medium,News
+A-24fe8d57ad,patent_filed,Filed CV/ML patent,2026-02-21,high,Apollo
+A-24fe8d57ad,funding_round,Recently raised funding,2025-02-17,low,Crunchbase
+A-79331ff29d,product_launch,Launched AI product,2025-04-24,high,Crunchbase
+A-555d5bb26d,funding_round,Recently raised funding,2026-03-19,high,News
+A-84da7a6fdf,tech_adoption,Adopted ML infrastructure tool,2025-01-18,low,Apollo
+A-84da7a6fdf,patent_filed,Filed CV/ML patent,2025-02-09,low,LinkedIn
+A-2d7c564555,product_launch,Launched AI product,2025-07-15,high,Apollo
+A-39cf6c0d15,hiring_surge,Hiring ML/CV engineers,2025-12-06,medium,Crunchbase
+A-9ff7c55203,expansion,Opened new office / market,2025-08-07,high,Apollo
+A-9ff7c55203,hiring_surge,Hiring ML/CV engineers,2026-01-16,low,Apollo
+A-9ff7c55203,patent_filed,Filed CV/ML patent,2025-01-08,medium,LinkedIn
+A-9ff7c55203,product_launch,Launched AI product,2026-03-24,medium,LinkedIn
+A-7be9439da0,hiring_surge,Hiring ML/CV engineers,2025-12-18,high,News
+A-81aa6cd3a3,leadership_change,New CTO/VP Engineering,2026-02-07,medium,Crunchbase
+A-1db5ba1ae3,hiring_surge,Hiring ML/CV engineers,2025-01-19,low,Apollo
+A-0319d63afe,tech_adoption,Adopted ML infrastructure tool,2026-03-03,low,LinkedIn
+A-0319d63afe,funding_round,Recently raised funding,2025-01-20,medium,Crunchbase
+A-0319d63afe,leadership_change,New CTO/VP Engineering,2025-01-05,low,LinkedIn
+A-0319d63afe,tech_adoption,Adopted ML infrastructure tool,2025-09-08,medium,News
+A-bb538af20a,leadership_change,New CTO/VP Engineering,2026-03-11,low,LinkedIn
+A-cc420b45f1,funding_round,Recently raised funding,2025-09-08,low,Apollo
+A-5c1f55e191,headcount_growth,Team grew >20% QoQ,2025-10-02,low,Crunchbase
+A-5c1f55e191,expansion,Opened new office / market,2025-08-03,medium,Crunchbase
+A-5c1f55e191,product_launch,Launched AI product,2025-05-16,low,LinkedIn
+A-5a39fba0a4,leadership_change,New CTO/VP Engineering,2026-02-15,low,Crunchbase
+A-da2b495280,patent_filed,Filed CV/ML patent,2025-07-04,high,Crunchbase
+A-da2b495280,tech_adoption,Adopted ML infrastructure tool,2026-01-22,medium,Crunchbase
+A-da2b495280,product_launch,Launched AI product,2026-03-27,low,LinkedIn
+A-86da6b2713,leadership_change,New CTO/VP Engineering,2025-11-05,medium,Crunchbase
+A-695f3f642d,product_launch,Launched AI product,2025-05-19,medium,News
+A-695f3f642d,patent_filed,Filed CV/ML patent,2025-01-05,low,LinkedIn
+A-45b16719e5,expansion,Opened new office / market,2025-05-01,medium,LinkedIn
+A-fbb44a7aa9,funding_round,Recently raised funding,2026-01-10,high,Crunchbase
+A-fbb44a7aa9,funding_round,Recently raised funding,2025-07-26,low,News
+A-97868cb5b6,product_launch,Launched AI product,2025-12-16,low,LinkedIn
+A-c9a49fc1b2,leadership_change,New CTO/VP Engineering,2025-02-05,low,News
+A-a66bbe0ea7,patent_filed,Filed CV/ML patent,2025-08-21,medium,LinkedIn
+A-705c07f133,expansion,Opened new office / market,2025-01-21,medium,Apollo
+A-705c07f133,expansion,Opened new office / market,2025-02-20,low,Apollo
+A-705c07f133,tech_adoption,Adopted ML infrastructure tool,2026-01-23,low,Apollo
+A-9c1f549c72,product_launch,Launched AI product,2025-02-10,medium,Apollo
+A-412cde6c17,hiring_surge,Hiring ML/CV engineers,2025-02-14,low,News
+A-21244e4b01,product_launch,Launched AI product,2025-12-26,low,Crunchbase
+A-72be2d3f08,funding_round,Recently raised funding,2026-01-14,low,LinkedIn
+A-83dae83108,tech_adoption,Adopted ML infrastructure tool,2025-02-23,low,Crunchbase
+A-83dae83108,tech_adoption,Adopted ML infrastructure tool,2025-02-08,low,Apollo
+A-83dae83108,funding_round,Recently raised funding,2025-12-13,medium,News
+A-59cb28ff16,headcount_growth,Team grew >20% QoQ,2025-11-20,low,Apollo
+A-59cb28ff16,hiring_surge,Hiring ML/CV engineers,2026-02-12,high,Crunchbase
+A-457d3790f0,leadership_change,New CTO/VP Engineering,2025-03-23,medium,Crunchbase
+A-457d3790f0,patent_filed,Filed CV/ML patent,2025-03-29,high,News
+A-cf399e2ed5,patent_filed,Filed CV/ML patent,2025-08-22,low,LinkedIn
+A-ae593b2107,headcount_growth,Team grew >20% QoQ,2025-05-30,high,News
+A-ae593b2107,tech_adoption,Adopted ML infrastructure tool,2025-01-30,medium,Crunchbase
+A-ae593b2107,product_launch,Launched AI product,2025-10-19,low,News
+A-efd8baf0e9,leadership_change,New CTO/VP Engineering,2025-03-19,low,Crunchbase
+A-e2aabd43f1,product_launch,Launched AI product,2025-10-21,medium,LinkedIn
+A-b425ac4f83,funding_round,Recently raised funding,2025-08-17,high,LinkedIn
+A-00e560ff43,funding_round,Recently raised funding,2025-02-11,low,Apollo
+A-4540f7bbe4,leadership_change,New CTO/VP Engineering,2025-01-16,high,LinkedIn
+A-91c3f55c5c,product_launch,Launched AI product,2025-07-21,low,News
+A-eae209a2a7,leadership_change,New CTO/VP Engineering,2025-04-24,low,Crunchbase
+A-141f010f4b,expansion,Opened new office / market,2025-02-22,high,Apollo
+A-141f010f4b,leadership_change,New CTO/VP Engineering,2026-02-07,low,Apollo
+A-141f010f4b,tech_adoption,Adopted ML infrastructure tool,2025-11-18,high,LinkedIn
+A-3962c8f178,funding_round,Recently raised funding,2025-05-09,high,Apollo
+A-3962c8f178,product_launch,Launched AI product,2026-01-04,medium,LinkedIn
+A-3962c8f178,tech_adoption,Adopted ML infrastructure tool,2026-01-12,low,LinkedIn
+A-3ae3446e1b,leadership_change,New CTO/VP Engineering,2025-09-23,low,Apollo
+A-3ae3446e1b,hiring_surge,Hiring ML/CV engineers,2025-08-15,medium,LinkedIn
+A-91bc615001,tech_adoption,Adopted ML infrastructure tool,2025-04-12,low,Apollo
+A-db1d1a8b54,funding_round,Recently raised funding,2025-12-05,medium,Crunchbase
+A-cd0ec60f6b,patent_filed,Filed CV/ML patent,2025-04-17,medium,News
+A-cd0ec60f6b,headcount_growth,Team grew >20% QoQ,2025-02-05,high,News
+A-b4a4b6b04f,tech_adoption,Adopted ML infrastructure tool,2025-06-29,low,Crunchbase
+A-b4a4b6b04f,patent_filed,Filed CV/ML patent,2025-11-17,low,LinkedIn
+A-719dde79d6,tech_adoption,Adopted ML infrastructure tool,2025-05-04,low,LinkedIn
+A-292dc6c45e,leadership_change,New CTO/VP Engineering,2025-06-24,high,Apollo
+A-a10838ce82,funding_round,Recently raised funding,2025-01-20,low,News
+A-4862d3ef9e,tech_adoption,Adopted ML infrastructure tool,2026-02-09,high,LinkedIn
+A-a7a52a27d1,patent_filed,Filed CV/ML patent,2025-12-29,medium,LinkedIn
+A-a7a52a27d1,headcount_growth,Team grew >20% QoQ,2025-09-22,high,News
+A-f018fca1c5,funding_round,Recently raised funding,2026-02-01,high,Crunchbase
+A-f018fca1c5,patent_filed,Filed CV/ML patent,2025-05-13,high,Apollo
+A-30ca5eef05,tech_adoption,Adopted ML infrastructure tool,2025-02-23,medium,Apollo
+A-30ca5eef05,funding_round,Recently raised funding,2025-08-30,medium,Apollo
+A-38b07f6ce8,leadership_change,New CTO/VP Engineering,2025-11-13,medium,Apollo
+A-9991015092,product_launch,Launched AI product,2025-07-01,medium,Apollo
+A-9991015092,product_launch,Launched AI product,2025-02-10,medium,Crunchbase
+A-4d4989c3d5,hiring_surge,Hiring ML/CV engineers,2025-09-19,medium,LinkedIn
+A-4d4989c3d5,expansion,Opened new office / market,2025-03-04,medium,Crunchbase
+A-4d4989c3d5,leadership_change,New CTO/VP Engineering,2025-07-02,medium,Apollo
+A-46ed14f7ca,product_launch,Launched AI product,2026-01-28,low,LinkedIn
+A-46ed14f7ca,product_launch,Launched AI product,2026-02-25,low,LinkedIn
+A-e443166660,tech_adoption,Adopted ML infrastructure tool,2025-11-13,medium,LinkedIn
+A-30dc721e21,tech_adoption,Adopted ML infrastructure tool,2025-11-29,medium,News
+A-30dc721e21,funding_round,Recently raised funding,2026-03-19,low,News
+A-b55aa4e008,patent_filed,Filed CV/ML patent,2025-10-25,low,Apollo
+A-b55aa4e008,tech_adoption,Adopted ML infrastructure tool,2025-05-06,low,LinkedIn
+A-6274698d9a,patent_filed,Filed CV/ML patent,2025-06-27,medium,News
+A-72fdcacd89,leadership_change,New CTO/VP Engineering,2025-12-05,medium,Apollo
+A-46f79608d4,funding_round,Recently raised funding,2025-04-28,low,Apollo
+A-46f79608d4,patent_filed,Filed CV/ML patent,2025-11-09,medium,Apollo
+A-46f79608d4,expansion,Opened new office / market,2025-07-19,medium,Crunchbase
+A-e7417e450f,funding_round,Recently raised funding,2025-12-05,low,News
+A-e7417e450f,patent_filed,Filed CV/ML patent,2026-03-07,low,News
+A-34d160105e,funding_round,Recently raised funding,2025-02-23,medium,Crunchbase
+A-34d160105e,tech_adoption,Adopted ML infrastructure tool,2025-10-20,low,LinkedIn
+A-6ee457814e,headcount_growth,Team grew >20% QoQ,2026-02-25,low,Crunchbase
+A-6ee457814e,patent_filed,Filed CV/ML patent,2025-08-13,medium,Crunchbase
+A-6ee457814e,product_launch,Launched AI product,2025-07-01,low,News
+A-d85e8a6ba8,leadership_change,New CTO/VP Engineering,2025-05-07,high,Crunchbase
+A-d85e8a6ba8,leadership_change,New CTO/VP Engineering,2025-05-31,low,Crunchbase
+A-d85e8a6ba8,patent_filed,Filed CV/ML patent,2025-05-11,medium,LinkedIn
+A-512dcaa994,patent_filed,Filed CV/ML patent,2025-08-15,low,Apollo
+A-512dcaa994,product_launch,Launched AI product,2025-04-13,medium,Crunchbase
+A-512dcaa994,tech_adoption,Adopted ML infrastructure tool,2025-04-13,medium,LinkedIn
+A-e679824943,tech_adoption,Adopted ML infrastructure tool,2026-03-15,high,Crunchbase
+A-5156bdd32b,headcount_growth,Team grew >20% QoQ,2025-03-29,medium,Crunchbase
+A-5156bdd32b,tech_adoption,Adopted ML infrastructure tool,2025-04-30,medium,Apollo
+A-9cd8eeb5e5,expansion,Opened new office / market,2025-08-30,high,Apollo
+A-9cd8eeb5e5,headcount_growth,Team grew >20% QoQ,2026-03-14,medium,Apollo
+A-ef1aaca379,funding_round,Recently raised funding,2025-09-01,low,Crunchbase
+A-6044417019,patent_filed,Filed CV/ML patent,2025-07-20,medium,News
+A-6044417019,hiring_surge,Hiring ML/CV engineers,2025-04-04,high,LinkedIn
+A-6044417019,expansion,Opened new office / market,2025-09-11,medium,LinkedIn
+A-1d1b029b8b,headcount_growth,Team grew >20% QoQ,2025-08-12,low,LinkedIn
+A-35897e522f,expansion,Opened new office / market,2025-10-31,low,LinkedIn
+A-35897e522f,patent_filed,Filed CV/ML patent,2025-11-08,medium,News
+A-35897e522f,hiring_surge,Hiring ML/CV engineers,2026-03-29,medium,LinkedIn
+A-1483080f5b,tech_adoption,Adopted ML infrastructure tool,2025-05-11,medium,Crunchbase
+A-d22bb68cc8,headcount_growth,Team grew >20% QoQ,2025-01-27,medium,LinkedIn
+A-d22bb68cc8,expansion,Opened new office / market,2025-11-12,low,LinkedIn
+A-d22bb68cc8,headcount_growth,Team grew >20% QoQ,2025-06-19,medium,LinkedIn
+A-f1adf680b3,expansion,Opened new office / market,2025-08-09,high,Apollo
+A-84b48d7114,expansion,Opened new office / market,2025-08-19,low,Crunchbase
+A-84b48d7114,headcount_growth,Team grew >20% QoQ,2025-11-26,medium,Crunchbase
+A-314e5f61f1,leadership_change,New CTO/VP Engineering,2026-03-12,low,Apollo
+A-314e5f61f1,funding_round,Recently raised funding,2025-08-24,medium,Crunchbase
+A-e75dc72911,patent_filed,Filed CV/ML patent,2025-12-10,medium,Crunchbase
+A-e75dc72911,expansion,Opened new office / market,2025-11-30,low,Crunchbase
+A-a00a3368b5,hiring_surge,Hiring ML/CV engineers,2025-05-08,low,LinkedIn
+A-02f4021cf4,funding_round,Recently raised funding,2025-07-02,low,LinkedIn
+A-c2b25bd96c,leadership_change,New CTO/VP Engineering,2026-02-05,high,Apollo
+A-c2b25bd96c,funding_round,Recently raised funding,2026-01-16,medium,Apollo
+A-c2b25bd96c,expansion,Opened new office / market,2025-06-30,low,Apollo
+A-c6cae3c9c0,expansion,Opened new office / market,2025-12-25,high,Apollo
+A-c38bce720c,funding_round,Recently raised funding,2025-01-17,low,Crunchbase
+A-a98868456f,headcount_growth,Team grew >20% QoQ,2026-02-10,low,Crunchbase
+A-a98868456f,hiring_surge,Hiring ML/CV engineers,2025-08-20,medium,LinkedIn
+A-a98868456f,tech_adoption,Adopted ML infrastructure tool,2025-04-29,high,LinkedIn
+A-a98868456f,headcount_growth,Team grew >20% QoQ,2026-02-12,medium,Apollo
+A-103ad3e3e2,funding_round,Recently raised funding,2025-04-26,medium,LinkedIn
+A-103ad3e3e2,patent_filed,Filed CV/ML patent,2025-10-11,low,News
+A-103ad3e3e2,hiring_surge,Hiring ML/CV engineers,2025-03-11,medium,Apollo
+A-bbe82339bd,patent_filed,Filed CV/ML patent,2025-02-16,high,LinkedIn
+A-bbe82339bd,patent_filed,Filed CV/ML patent,2025-10-26,medium,Apollo
+A-bbe82339bd,funding_round,Recently raised funding,2025-09-16,medium,LinkedIn
+A-3537b5b8d7,hiring_surge,Hiring ML/CV engineers,2025-04-25,high,Crunchbase
+A-3537b5b8d7,funding_round,Recently raised funding,2025-11-01,medium,LinkedIn
+A-e8bf528b89,product_launch,Launched AI product,2025-09-19,medium,Apollo
+A-e8bf528b89,product_launch,Launched AI product,2025-05-21,high,Crunchbase
+A-1f35819056,expansion,Opened new office / market,2025-04-09,low,Apollo
+A-7cf21f8871,funding_round,Recently raised funding,2026-03-20,medium,LinkedIn
+A-7cf21f8871,funding_round,Recently raised funding,2025-01-27,medium,Crunchbase
+A-af70e0fd70,headcount_growth,Team grew >20% QoQ,2025-11-07,high,LinkedIn
+A-af70e0fd70,headcount_growth,Team grew >20% QoQ,2025-11-08,high,Apollo
+A-389ae4a4c0,hiring_surge,Hiring ML/CV engineers,2025-07-30,medium,Crunchbase
+A-389ae4a4c0,expansion,Opened new office / market,2025-09-29,high,LinkedIn
+A-e4b863938f,product_launch,Launched AI product,2025-12-20,low,Apollo
+A-e4b863938f,headcount_growth,Team grew >20% QoQ,2025-09-18,low,Crunchbase
+A-e4b863938f,funding_round,Recently raised funding,2026-03-29,high,LinkedIn
+A-e4b863938f,headcount_growth,Team grew >20% QoQ,2025-08-11,low,Apollo
+A-b1d792c8d7,expansion,Opened new office / market,2025-09-20,high,Apollo
+A-b1d792c8d7,hiring_surge,Hiring ML/CV engineers,2026-01-21,low,Apollo
+A-29821c5da0,patent_filed,Filed CV/ML patent,2025-04-18,medium,Crunchbase
+A-ef84aadca8,expansion,Opened new office / market,2025-10-11,low,Crunchbase
+A-ef84aadca8,tech_adoption,Adopted ML infrastructure tool,2025-09-29,low,Crunchbase
+A-5f515a6bfd,product_launch,Launched AI product,2025-01-12,medium,News
+A-5f515a6bfd,tech_adoption,Adopted ML infrastructure tool,2026-03-26,medium,LinkedIn
+A-5cff932480,hiring_surge,Hiring ML/CV engineers,2025-11-17,medium,LinkedIn
+A-773c4d0706,leadership_change,New CTO/VP Engineering,2025-02-25,medium,Crunchbase
+A-b8458c321d,leadership_change,New CTO/VP Engineering,2025-10-27,low,News
+A-b8458c321d,product_launch,Launched AI product,2025-10-06,low,News
+A-b8458c321d,headcount_growth,Team grew >20% QoQ,2025-09-22,low,News
+A-2d05d05b8e,hiring_surge,Hiring ML/CV engineers,2025-11-11,medium,Crunchbase
+A-2d05d05b8e,leadership_change,New CTO/VP Engineering,2025-12-19,medium,LinkedIn
+A-bb2cff7487,headcount_growth,Team grew >20% QoQ,2025-02-22,medium,Crunchbase
+A-30ddafe056,tech_adoption,Adopted ML infrastructure tool,2025-05-01,medium,News
+A-be738f6ab3,expansion,Opened new office / market,2025-02-14,high,LinkedIn
+A-533440cdbe,headcount_growth,Team grew >20% QoQ,2025-12-22,low,LinkedIn
+A-533440cdbe,product_launch,Launched AI product,2025-03-08,low,News
+A-533440cdbe,leadership_change,New CTO/VP Engineering,2025-09-13,medium,Apollo
+A-533440cdbe,product_launch,Launched AI product,2026-03-11,medium,LinkedIn
+A-acb26fffaa,expansion,Opened new office / market,2025-08-10,medium,Apollo
+A-ff497e11ca,headcount_growth,Team grew >20% QoQ,2025-11-23,high,Apollo
+A-ff497e11ca,expansion,Opened new office / market,2025-08-01,medium,News
+A-7b7f4f3185,funding_round,Recently raised funding,2025-05-25,low,Crunchbase
+A-a2781a798b,product_launch,Launched AI product,2025-04-06,low,Crunchbase
+A-8d28f114b9,hiring_surge,Hiring ML/CV engineers,2025-09-12,medium,Apollo
+A-1626befbd0,patent_filed,Filed CV/ML patent,2025-03-05,low,Apollo
+A-02416ca2c1,product_launch,Launched AI product,2025-07-09,high,News
+A-02416ca2c1,funding_round,Recently raised funding,2025-03-30,medium,Crunchbase
+A-02416ca2c1,leadership_change,New CTO/VP Engineering,2025-11-28,medium,LinkedIn
+A-02416ca2c1,tech_adoption,Adopted ML infrastructure tool,2026-03-31,medium,News
+A-aae8d2f0c7,hiring_surge,Hiring ML/CV engineers,2025-06-30,medium,News
+A-e987cf9e8c,tech_adoption,Adopted ML infrastructure tool,2025-07-07,low,News
+A-e987cf9e8c,hiring_surge,Hiring ML/CV engineers,2026-02-16,low,News
+A-a4ebb6d518,expansion,Opened new office / market,2025-03-03,medium,LinkedIn
+A-81578e36d2,hiring_surge,Hiring ML/CV engineers,2025-06-02,high,Crunchbase
+A-be8fa02c42,headcount_growth,Team grew >20% QoQ,2025-10-06,low,Crunchbase
+A-6a36111bc7,tech_adoption,Adopted ML infrastructure tool,2025-01-11,low,Crunchbase
+A-ba1bf358ef,tech_adoption,Adopted ML infrastructure tool,2026-04-05,low,LinkedIn
+A-5474cfa894,tech_adoption,Adopted ML infrastructure tool,2025-02-26,low,News
+A-5474cfa894,headcount_growth,Team grew >20% QoQ,2025-10-30,low,LinkedIn
+A-5474cfa894,hiring_surge,Hiring ML/CV engineers,2025-04-17,medium,Apollo
+A-5474cfa894,headcount_growth,Team grew >20% QoQ,2025-12-22,low,Apollo
+A-378649e0f6,hiring_surge,Hiring ML/CV engineers,2025-10-15,medium,News
+A-89212b3323,hiring_surge,Hiring ML/CV engineers,2025-11-02,medium,Crunchbase
+A-3b84572eea,funding_round,Recently raised funding,2025-08-09,medium,Crunchbase
+A-76eff15270,headcount_growth,Team grew >20% QoQ,2025-08-22,medium,News
+A-76eff15270,product_launch,Launched AI product,2025-05-14,medium,Apollo
+A-12078f01ff,tech_adoption,Adopted ML infrastructure tool,2026-03-15,medium,News
+A-95836c02e3,headcount_growth,Team grew >20% QoQ,2025-06-28,medium,LinkedIn
+A-d927e0ad50,leadership_change,New CTO/VP Engineering,2025-02-13,high,News
+A-ab59c74e84,funding_round,Recently raised funding,2025-06-15,low,Apollo
+A-db40abd76e,leadership_change,New CTO/VP Engineering,2025-06-09,low,Apollo
+A-a80f5c5ab0,funding_round,Recently raised funding,2025-07-23,medium,LinkedIn
+A-468fe6d0fd,tech_adoption,Adopted ML infrastructure tool,2025-09-17,low,Crunchbase
+A-609e2aac9e,hiring_surge,Hiring ML/CV engineers,2025-06-25,low,News
+A-609e2aac9e,tech_adoption,Adopted ML infrastructure tool,2025-10-04,medium,Crunchbase
+A-609e2aac9e,expansion,Opened new office / market,2025-06-17,low,News
+A-609e2aac9e,headcount_growth,Team grew >20% QoQ,2025-01-01,high,Apollo
+A-8250334c3d,headcount_growth,Team grew >20% QoQ,2025-03-02,medium,Crunchbase
+A-8250334c3d,tech_adoption,Adopted ML infrastructure tool,2025-08-14,medium,News
+A-fa1bc8f990,headcount_growth,Team grew >20% QoQ,2025-08-06,high,LinkedIn
+A-e35d0d67a3,tech_adoption,Adopted ML infrastructure tool,2025-03-10,low,LinkedIn
+A-f70887717c,headcount_growth,Team grew >20% QoQ,2025-11-06,high,Apollo
+A-816328d3e4,funding_round,Recently raised funding,2025-03-04,medium,Crunchbase
+A-885be8a7e5,leadership_change,New CTO/VP Engineering,2025-03-28,medium,Apollo
+A-0917292501,patent_filed,Filed CV/ML patent,2026-01-20,high,Apollo
+A-0917292501,funding_round,Recently raised funding,2025-09-20,medium,Crunchbase
+A-6957f7adea,expansion,Opened new office / market,2025-04-02,low,LinkedIn
+A-6957f7adea,expansion,Opened new office / market,2025-11-10,low,LinkedIn
+A-6957f7adea,patent_filed,Filed CV/ML patent,2026-02-02,medium,Apollo
+A-6957f7adea,hiring_surge,Hiring ML/CV engineers,2025-03-27,medium,Crunchbase
+A-069018eb89,headcount_growth,Team grew >20% QoQ,2025-03-07,low,Apollo
+A-069018eb89,hiring_surge,Hiring ML/CV engineers,2026-03-10,low,News
+A-a722130dc3,product_launch,Launched AI product,2025-10-17,high,LinkedIn
+A-a722130dc3,hiring_surge,Hiring ML/CV engineers,2025-11-12,medium,Apollo
+A-a722130dc3,headcount_growth,Team grew >20% QoQ,2026-03-17,medium,LinkedIn
+A-a722130dc3,expansion,Opened new office / market,2025-03-03,high,Apollo
+A-4b09ce9a54,headcount_growth,Team grew >20% QoQ,2026-03-05,medium,Crunchbase
+A-4b09ce9a54,tech_adoption,Adopted ML infrastructure tool,2025-02-22,high,Crunchbase
+A-52106c944c,headcount_growth,Team grew >20% QoQ,2025-05-04,medium,Apollo
+A-52106c944c,leadership_change,New CTO/VP Engineering,2026-01-15,low,Crunchbase
+A-637249728c,tech_adoption,Adopted ML infrastructure tool,2025-07-28,high,Apollo
+A-637249728c,patent_filed,Filed CV/ML patent,2025-03-28,low,Crunchbase
+A-9b98e5f87c,tech_adoption,Adopted ML infrastructure tool,2025-02-18,low,Apollo
+A-9b98e5f87c,funding_round,Recently raised funding,2025-03-04,medium,LinkedIn
+A-9b98e5f87c,funding_round,Recently raised funding,2026-01-03,medium,News
+A-9b98e5f87c,expansion,Opened new office / market,2026-01-12,medium,LinkedIn
+A-0e1fb6d749,tech_adoption,Adopted ML infrastructure tool,2025-09-03,high,LinkedIn
+A-0e1fb6d749,product_launch,Launched AI product,2025-02-18,low,News
+A-7c354ea6b5,patent_filed,Filed CV/ML patent,2025-02-02,medium,News
+A-a3731fae65,funding_round,Recently raised funding,2025-03-07,high,LinkedIn
+A-a3731fae65,hiring_surge,Hiring ML/CV engineers,2025-06-20,low,News
+A-4d54584184,product_launch,Launched AI product,2026-03-20,low,News
+A-4d54584184,leadership_change,New CTO/VP Engineering,2025-01-20,high,Apollo
+A-4d54584184,patent_filed,Filed CV/ML patent,2025-04-09,high,LinkedIn
+A-11f2f3a11b,hiring_surge,Hiring ML/CV engineers,2025-12-01,high,Apollo
+A-11f2f3a11b,leadership_change,New CTO/VP Engineering,2025-01-03,high,Crunchbase
+A-11f2f3a11b,patent_filed,Filed CV/ML patent,2025-03-10,low,LinkedIn
+A-11f2f3a11b,product_launch,Launched AI product,2025-10-04,low,Apollo
+A-47f16ac6c8,tech_adoption,Adopted ML infrastructure tool,2026-03-06,medium,Apollo
+A-47f16ac6c8,headcount_growth,Team grew >20% QoQ,2025-07-01,medium,Apollo
+A-4e4f3e6ff9,funding_round,Recently raised funding,2026-02-15,medium,Apollo
+A-4e4f3e6ff9,hiring_surge,Hiring ML/CV engineers,2025-11-21,medium,News
+A-941342fcfe,patent_filed,Filed CV/ML patent,2025-04-21,medium,LinkedIn
+A-941342fcfe,funding_round,Recently raised funding,2025-06-08,medium,Apollo
+A-43a210c004,funding_round,Recently raised funding,2025-08-05,medium,Crunchbase
+A-86ab1767ac,expansion,Opened new office / market,2025-11-17,low,News
+A-95a9946b56,patent_filed,Filed CV/ML patent,2025-12-10,high,LinkedIn
+A-95a9946b56,expansion,Opened new office / market,2025-01-20,low,LinkedIn
+A-5f3f1605e3,leadership_change,New CTO/VP Engineering,2025-01-13,medium,LinkedIn
+A-0684dd16f5,expansion,Opened new office / market,2025-01-23,medium,LinkedIn
+A-0684dd16f5,leadership_change,New CTO/VP Engineering,2025-07-25,low,Apollo
+A-b8aa97f62b,leadership_change,New CTO/VP Engineering,2025-02-03,medium,Apollo
+A-b8aa97f62b,headcount_growth,Team grew >20% QoQ,2025-06-02,medium,Crunchbase
+A-4e167cfb02,hiring_surge,Hiring ML/CV engineers,2025-02-25,low,LinkedIn
+A-4e167cfb02,leadership_change,New CTO/VP Engineering,2025-10-09,medium,Apollo
+A-ee6289f838,tech_adoption,Adopted ML infrastructure tool,2025-06-07,medium,LinkedIn
+A-7cd8633a24,patent_filed,Filed CV/ML patent,2026-01-22,high,Apollo
+A-7cd8633a24,expansion,Opened new office / market,2025-08-27,low,LinkedIn
+A-7cd8633a24,expansion,Opened new office / market,2025-12-01,low,News
+A-7cd8633a24,funding_round,Recently raised funding,2025-02-08,low,Apollo
+A-33e24b14e2,leadership_change,New CTO/VP Engineering,2025-02-27,low,News
+A-33e24b14e2,tech_adoption,Adopted ML infrastructure tool,2025-08-10,low,Crunchbase
+A-33e24b14e2,hiring_surge,Hiring ML/CV engineers,2025-05-31,low,News
+A-1c1edc5720,hiring_surge,Hiring ML/CV engineers,2025-04-19,low,News
+A-1c1edc5720,headcount_growth,Team grew >20% QoQ,2025-12-01,low,LinkedIn
+A-1c1edc5720,patent_filed,Filed CV/ML patent,2025-11-03,medium,Crunchbase
+A-0e265f9f28,funding_round,Recently raised funding,2025-10-24,low,LinkedIn
+A-0e265f9f28,product_launch,Launched AI product,2025-08-14,medium,Apollo
+A-5c0d4ff74d,patent_filed,Filed CV/ML patent,2026-03-26,high,LinkedIn
+A-5a143f483b,tech_adoption,Adopted ML infrastructure tool,2025-03-22,medium,Apollo
+A-5a143f483b,headcount_growth,Team grew >20% QoQ,2025-11-09,low,LinkedIn
+A-7217ad9ab4,hiring_surge,Hiring ML/CV engineers,2025-10-01,low,News
+A-7217ad9ab4,product_launch,Launched AI product,2025-02-09,low,Apollo
+A-7217ad9ab4,hiring_surge,Hiring ML/CV engineers,2025-02-23,high,News
+A-f33cf638fe,headcount_growth,Team grew >20% QoQ,2026-03-26,high,News
+A-f0cc1e7169,hiring_surge,Hiring ML/CV engineers,2025-02-27,medium,Crunchbase
+A-f0cc1e7169,hiring_surge,Hiring ML/CV engineers,2025-01-15,high,Crunchbase
+A-f0cc1e7169,patent_filed,Filed CV/ML patent,2025-04-15,high,Crunchbase
+A-3e75349456,hiring_surge,Hiring ML/CV engineers,2025-01-27,medium,Crunchbase
+A-44bca9e828,expansion,Opened new office / market,2025-04-27,medium,News
+A-44bca9e828,hiring_surge,Hiring ML/CV engineers,2025-10-22,low,Apollo
+A-44bca9e828,tech_adoption,Adopted ML infrastructure tool,2025-05-02,low,Apollo
+A-a5c5d27291,expansion,Opened new office / market,2025-11-23,high,Crunchbase
+A-a5c5d27291,product_launch,Launched AI product,2026-01-04,high,LinkedIn
+A-a5c5d27291,headcount_growth,Team grew >20% QoQ,2026-02-05,medium,LinkedIn
+A-6937db6ba1,headcount_growth,Team grew >20% QoQ,2025-02-21,medium,LinkedIn
+A-9926025089,product_launch,Launched AI product,2025-03-23,low,Crunchbase
+A-9926025089,leadership_change,New CTO/VP Engineering,2025-07-01,medium,News
+A-e94311b5f2,hiring_surge,Hiring ML/CV engineers,2026-02-03,low,LinkedIn
+A-0d9588f059,headcount_growth,Team grew >20% QoQ,2025-07-06,low,Crunchbase
+A-0d9588f059,hiring_surge,Hiring ML/CV engineers,2025-08-13,low,Crunchbase
+A-03e90eb212,patent_filed,Filed CV/ML patent,2025-03-15,medium,LinkedIn
+A-03e90eb212,funding_round,Recently raised funding,2026-01-07,medium,News
+A-71aa007ac1,expansion,Opened new office / market,2025-09-15,medium,LinkedIn
+A-71aa007ac1,expansion,Opened new office / market,2025-09-02,low,News
+A-349a39bd6e,funding_round,Recently raised funding,2025-03-14,medium,LinkedIn
+A-349a39bd6e,headcount_growth,Team grew >20% QoQ,2026-02-20,medium,LinkedIn
+A-00c0a83295,product_launch,Launched AI product,2026-03-23,low,LinkedIn
+A-f0b5ce9a69,expansion,Opened new office / market,2025-08-21,low,Apollo
+A-f0b5ce9a69,product_launch,Launched AI product,2025-08-03,high,Apollo
+A-f0b5ce9a69,product_launch,Launched AI product,2026-02-28,low,Apollo
+A-f0b5ce9a69,expansion,Opened new office / market,2025-05-28,medium,LinkedIn
+A-7d9ad40bad,tech_adoption,Adopted ML infrastructure tool,2025-10-07,medium,News
+A-0e03d68893,expansion,Opened new office / market,2026-02-11,medium,Apollo
+A-0e03d68893,leadership_change,New CTO/VP Engineering,2025-11-12,low,News
+A-0e03d68893,funding_round,Recently raised funding,2025-09-10,medium,News
+A-0e03d68893,expansion,Opened new office / market,2026-03-14,medium,Apollo
+A-d1732b956c,headcount_growth,Team grew >20% QoQ,2025-12-29,low,News
+A-d1732b956c,headcount_growth,Team grew >20% QoQ,2025-12-01,high,News
+A-d1732b956c,headcount_growth,Team grew >20% QoQ,2025-05-23,medium,News
+A-ff0cfbfd7d,product_launch,Launched AI product,2025-12-19,high,LinkedIn
+A-ff0cfbfd7d,headcount_growth,Team grew >20% QoQ,2025-01-08,medium,LinkedIn
+A-ff0cfbfd7d,headcount_growth,Team grew >20% QoQ,2026-01-23,medium,LinkedIn
+A-ff0cfbfd7d,funding_round,Recently raised funding,2025-08-28,medium,Apollo
+A-9a9f2d4a5b,product_launch,Launched AI product,2025-10-28,low,LinkedIn
+A-e36d44ce6b,product_launch,Launched AI product,2025-09-29,medium,News
+A-e36d44ce6b,patent_filed,Filed CV/ML patent,2025-12-17,medium,Apollo
+A-5c744e1e0c,headcount_growth,Team grew >20% QoQ,2025-04-13,medium,Apollo
+A-5c744e1e0c,funding_round,Recently raised funding,2026-03-22,low,Apollo
+A-1fb06d97c6,hiring_surge,Hiring ML/CV engineers,2025-06-17,low,Apollo
+A-1fb06d97c6,patent_filed,Filed CV/ML patent,2025-06-23,high,News
+A-1fb06d97c6,headcount_growth,Team grew >20% QoQ,2025-05-18,medium,Apollo
+A-ba0c0dbcaa,leadership_change,New CTO/VP Engineering,2025-02-17,medium,LinkedIn
+A-394eafdeea,tech_adoption,Adopted ML infrastructure tool,2025-04-30,medium,News
+A-5b018f2b45,hiring_surge,Hiring ML/CV engineers,2025-06-11,low,Apollo
+A-5b018f2b45,funding_round,Recently raised funding,2025-05-04,low,LinkedIn
+A-80e3cfbe38,headcount_growth,Team grew >20% QoQ,2026-01-27,high,Apollo
+A-80e3cfbe38,funding_round,Recently raised funding,2025-07-10,low,Apollo
+A-988e64441e,tech_adoption,Adopted ML infrastructure tool,2025-10-24,medium,LinkedIn
+A-988e64441e,leadership_change,New CTO/VP Engineering,2025-03-11,low,Apollo
+A-988e64441e,hiring_surge,Hiring ML/CV engineers,2025-07-23,low,Apollo
+A-3c4ae73b9d,expansion,Opened new office / market,2026-02-22,low,News
+A-55b7e6f224,headcount_growth,Team grew >20% QoQ,2025-08-11,low,Apollo
+A-8b21e0c849,hiring_surge,Hiring ML/CV engineers,2025-10-28,medium,Apollo
+A-c7d07c7d36,leadership_change,New CTO/VP Engineering,2025-05-16,low,Apollo
+A-ec9051285a,funding_round,Recently raised funding,2025-01-31,high,Apollo
+A-61b4657211,leadership_change,New CTO/VP Engineering,2025-12-31,low,LinkedIn
+A-61b4657211,leadership_change,New CTO/VP Engineering,2025-02-27,low,Apollo
+A-c8e1667e8a,headcount_growth,Team grew >20% QoQ,2025-04-06,low,LinkedIn
+A-e7daf6d6f2,product_launch,Launched AI product,2025-08-28,low,LinkedIn
+A-69cbccb74e,expansion,Opened new office / market,2025-02-09,low,LinkedIn
+A-69cbccb74e,expansion,Opened new office / market,2025-02-25,low,News
+A-a0f37d9a48,tech_adoption,Adopted ML infrastructure tool,2025-07-31,low,News
+A-45644bbd3e,leadership_change,New CTO/VP Engineering,2026-04-03,medium,News
+A-69ba8ec8e3,headcount_growth,Team grew >20% QoQ,2025-12-14,medium,News
+A-69ba8ec8e3,leadership_change,New CTO/VP Engineering,2025-08-03,medium,Crunchbase
+A-be1ec2508b,product_launch,Launched AI product,2025-12-24,medium,Crunchbase
+A-be1ec2508b,expansion,Opened new office / market,2025-12-30,high,News
+A-7d4dccdc3a,patent_filed,Filed CV/ML patent,2026-02-02,medium,LinkedIn
+A-257f09e60d,funding_round,Recently raised funding,2025-09-05,high,Apollo
+A-8758896c5c,expansion,Opened new office / market,2025-09-16,high,Crunchbase
+A-8758896c5c,expansion,Opened new office / market,2025-12-16,medium,Crunchbase
+A-8758896c5c,product_launch,Launched AI product,2025-12-02,medium,Crunchbase
+A-8758896c5c,leadership_change,New CTO/VP Engineering,2025-05-08,low,LinkedIn
+A-340a9b0223,tech_adoption,Adopted ML infrastructure tool,2025-05-19,medium,Apollo
+A-340a9b0223,expansion,Opened new office / market,2025-11-24,high,LinkedIn
+A-40c306246c,headcount_growth,Team grew >20% QoQ,2026-01-06,medium,News
+A-40c306246c,product_launch,Launched AI product,2025-05-02,low,Apollo
+A-40c306246c,patent_filed,Filed CV/ML patent,2025-05-26,medium,News
+A-3bda2d3c68,patent_filed,Filed CV/ML patent,2025-12-25,medium,Apollo
+A-bb5914f64b,hiring_surge,Hiring ML/CV engineers,2025-10-18,low,News
+A-98c5fd5674,leadership_change,New CTO/VP Engineering,2025-06-06,medium,Apollo
+A-98c5fd5674,patent_filed,Filed CV/ML patent,2025-12-20,low,Crunchbase
+A-ba39b14ef6,hiring_surge,Hiring ML/CV engineers,2026-01-26,low,News
+A-b142804f40,funding_round,Recently raised funding,2025-11-02,low,LinkedIn
+A-b142804f40,funding_round,Recently raised funding,2025-02-16,medium,News
+A-27d22f4178,expansion,Opened new office / market,2025-09-19,low,LinkedIn
+A-16435400cf,hiring_surge,Hiring ML/CV engineers,2025-01-11,medium,Apollo
+A-938358f1e6,patent_filed,Filed CV/ML patent,2025-12-10,high,Crunchbase
+A-938358f1e6,hiring_surge,Hiring ML/CV engineers,2025-01-23,high,Crunchbase
+A-938358f1e6,headcount_growth,Team grew >20% QoQ,2025-06-09,medium,Crunchbase
+A-0e4fb153f1,tech_adoption,Adopted ML infrastructure tool,2025-07-16,low,Crunchbase
+A-c352d6dbc4,product_launch,Launched AI product,2026-01-12,medium,LinkedIn
+A-1868edb886,headcount_growth,Team grew >20% QoQ,2025-06-30,high,LinkedIn
+A-b7998ab272,leadership_change,New CTO/VP Engineering,2026-01-05,medium,News
+A-11456e2215,funding_round,Recently raised funding,2026-03-01,low,LinkedIn
+A-11456e2215,hiring_surge,Hiring ML/CV engineers,2025-12-24,low,News
+A-1be32e7c4f,expansion,Opened new office / market,2025-06-05,low,Apollo
+A-a0b4a02b32,patent_filed,Filed CV/ML patent,2025-03-15,medium,News
+A-a0b4a02b32,product_launch,Launched AI product,2026-01-20,medium,Crunchbase
+A-a47ea1f071,patent_filed,Filed CV/ML patent,2025-09-07,medium,Apollo
+A-a47ea1f071,headcount_growth,Team grew >20% QoQ,2025-02-13,high,News
+A-430b96d6df,funding_round,Recently raised funding,2025-09-18,medium,News
+A-fe14f594a6,hiring_surge,Hiring ML/CV engineers,2025-11-27,medium,News
+A-fda8b3c096,funding_round,Recently raised funding,2025-06-01,low,LinkedIn
+A-20d5562a9c,product_launch,Launched AI product,2025-12-06,low,Crunchbase
+A-338397a141,leadership_change,New CTO/VP Engineering,2025-06-01,medium,Apollo
+A-338397a141,headcount_growth,Team grew >20% QoQ,2025-11-06,low,Crunchbase
+A-3146984e32,funding_round,Recently raised funding,2025-09-07,high,Apollo
+A-3146984e32,hiring_surge,Hiring ML/CV engineers,2025-03-06,low,Crunchbase
+A-52e35a57fc,leadership_change,New CTO/VP Engineering,2025-09-11,low,Apollo
+A-52e35a57fc,product_launch,Launched AI product,2025-10-17,medium,LinkedIn
+A-8e43aae063,patent_filed,Filed CV/ML patent,2025-08-12,medium,News
+A-e24e62e046,headcount_growth,Team grew >20% QoQ,2025-11-16,low,News
+A-e24e62e046,leadership_change,New CTO/VP Engineering,2025-10-07,low,Apollo
+A-53adb16782,tech_adoption,Adopted ML infrastructure tool,2025-08-21,low,Apollo
+A-53adb16782,tech_adoption,Adopted ML infrastructure tool,2025-10-31,low,Crunchbase
+A-68ead19e1e,patent_filed,Filed CV/ML patent,2025-12-31,medium,Crunchbase
+A-41acc030ad,tech_adoption,Adopted ML infrastructure tool,2025-06-02,low,Apollo
+A-41acc030ad,patent_filed,Filed CV/ML patent,2025-05-29,medium,LinkedIn
+A-06f924dae1,patent_filed,Filed CV/ML patent,2025-01-23,medium,News
+A-06f924dae1,patent_filed,Filed CV/ML patent,2025-08-15,medium,Crunchbase
+A-06f924dae1,tech_adoption,Adopted ML infrastructure tool,2025-06-28,medium,Apollo
+A-bb554a8b3c,funding_round,Recently raised funding,2025-01-07,high,News
+A-180d99f496,patent_filed,Filed CV/ML patent,2025-09-04,medium,Apollo
+A-180d99f496,patent_filed,Filed CV/ML patent,2025-11-07,low,Apollo
+A-180d99f496,patent_filed,Filed CV/ML patent,2025-10-20,medium,Crunchbase
+A-5617a9ac8a,tech_adoption,Adopted ML infrastructure tool,2025-12-29,high,Crunchbase
+A-5617a9ac8a,product_launch,Launched AI product,2025-08-11,low,News
+A-acc7339d36,headcount_growth,Team grew >20% QoQ,2026-03-08,low,Crunchbase
+A-4d4575f51a,expansion,Opened new office / market,2025-04-29,medium,Apollo
+A-4d4575f51a,funding_round,Recently raised funding,2025-04-25,medium,LinkedIn
+A-ad3b934127,funding_round,Recently raised funding,2025-05-15,low,News
+A-6ac7671fc3,hiring_surge,Hiring ML/CV engineers,2025-12-23,high,News
+A-6ac7671fc3,hiring_surge,Hiring ML/CV engineers,2025-08-14,low,Apollo
+A-6ac7671fc3,hiring_surge,Hiring ML/CV engineers,2026-01-29,high,Apollo
+A-6ac7671fc3,patent_filed,Filed CV/ML patent,2026-01-05,medium,LinkedIn
+A-bb5f4276bf,tech_adoption,Adopted ML infrastructure tool,2025-06-02,low,Crunchbase
+A-3da8cfb02f,leadership_change,New CTO/VP Engineering,2026-01-24,low,Crunchbase
+A-3da8cfb02f,tech_adoption,Adopted ML infrastructure tool,2025-12-25,low,News
+A-1276682176,headcount_growth,Team grew >20% QoQ,2026-03-07,medium,News
+A-0446773fa3,funding_round,Recently raised funding,2025-05-24,high,Crunchbase
+A-0446773fa3,leadership_change,New CTO/VP Engineering,2025-10-11,medium,LinkedIn
+A-e976f7baa1,funding_round,Recently raised funding,2026-01-14,medium,News
+A-deca5a3b65,expansion,Opened new office / market,2025-04-26,low,Crunchbase
+A-deca5a3b65,product_launch,Launched AI product,2025-11-18,medium,News
+A-deca5a3b65,leadership_change,New CTO/VP Engineering,2025-01-19,low,LinkedIn
+A-deca5a3b65,tech_adoption,Adopted ML infrastructure tool,2025-07-09,high,LinkedIn
+A-b8cbe05755,product_launch,Launched AI product,2025-04-25,low,LinkedIn
+A-e6186af7e5,patent_filed,Filed CV/ML patent,2025-02-12,medium,Apollo
+A-40013017c4,tech_adoption,Adopted ML infrastructure tool,2025-02-06,low,Apollo
+A-40013017c4,product_launch,Launched AI product,2026-01-25,low,Apollo
+A-c414ee7967,expansion,Opened new office / market,2025-03-11,medium,Crunchbase
+A-99ab67ef30,funding_round,Recently raised funding,2025-09-18,medium,LinkedIn
+A-28c808e5b8,patent_filed,Filed CV/ML patent,2025-07-05,low,LinkedIn
+A-28c808e5b8,leadership_change,New CTO/VP Engineering,2025-12-19,low,News
+A-7aaee3f971,leadership_change,New CTO/VP Engineering,2025-08-28,high,LinkedIn
+A-7aaee3f971,expansion,Opened new office / market,2025-01-29,low,LinkedIn
+A-7aaee3f971,expansion,Opened new office / market,2025-04-18,high,Apollo
+A-ddc2af3ef6,expansion,Opened new office / market,2025-07-26,low,Crunchbase
+A-ddc2af3ef6,product_launch,Launched AI product,2026-04-04,high,Apollo
+A-b983e6c78a,patent_filed,Filed CV/ML patent,2025-12-25,medium,Crunchbase
+A-532b2a055a,patent_filed,Filed CV/ML patent,2025-08-31,low,Apollo
+A-532b2a055a,funding_round,Recently raised funding,2025-12-30,low,News
+A-2eb7759785,product_launch,Launched AI product,2025-07-29,medium,News
+A-81f1800105,headcount_growth,Team grew >20% QoQ,2025-10-06,medium,Crunchbase
+A-81f1800105,leadership_change,New CTO/VP Engineering,2025-12-06,medium,Crunchbase
+A-141e22e4a7,hiring_surge,Hiring ML/CV engineers,2025-07-16,medium,Crunchbase
+A-141e22e4a7,expansion,Opened new office / market,2025-11-01,high,Apollo
+A-141e22e4a7,hiring_surge,Hiring ML/CV engineers,2025-05-02,low,News
+A-d4de3d213c,leadership_change,New CTO/VP Engineering,2026-02-04,low,LinkedIn
+A-d4de3d213c,headcount_growth,Team grew >20% QoQ,2025-12-30,low,News
+A-d4de3d213c,product_launch,Launched AI product,2025-06-12,medium,Crunchbase
+A-d4de3d213c,patent_filed,Filed CV/ML patent,2025-05-21,high,Apollo
+A-0edaed14b4,leadership_change,New CTO/VP Engineering,2025-12-31,high,LinkedIn
+A-0edaed14b4,leadership_change,New CTO/VP Engineering,2025-03-02,low,Apollo
+A-517615e144,tech_adoption,Adopted ML infrastructure tool,2025-02-14,medium,LinkedIn
+A-517615e144,patent_filed,Filed CV/ML patent,2025-05-15,low,LinkedIn
+A-517615e144,expansion,Opened new office / market,2026-01-28,low,Crunchbase
+A-8234c9eede,headcount_growth,Team grew >20% QoQ,2025-07-02,medium,LinkedIn
+A-1977122802,funding_round,Recently raised funding,2025-01-29,medium,Apollo
+A-a6ae0ecc28,funding_round,Recently raised funding,2025-05-20,low,Apollo
+A-a6ae0ecc28,hiring_surge,Hiring ML/CV engineers,2025-08-13,medium,LinkedIn
+A-a6ae0ecc28,headcount_growth,Team grew >20% QoQ,2025-11-30,low,Apollo
+A-9c56652648,leadership_change,New CTO/VP Engineering,2026-01-25,high,News
+A-ece5f9ba33,tech_adoption,Adopted ML infrastructure tool,2025-09-10,low,LinkedIn
+A-ece5f9ba33,headcount_growth,Team grew >20% QoQ,2025-12-19,low,LinkedIn
+A-ece5f9ba33,funding_round,Recently raised funding,2025-06-10,low,News
+A-76a6409600,patent_filed,Filed CV/ML patent,2025-11-17,low,News
+A-76a6409600,leadership_change,New CTO/VP Engineering,2026-03-17,high,Crunchbase
+A-737a52733a,headcount_growth,Team grew >20% QoQ,2025-10-14,medium,Apollo
+A-737a52733a,patent_filed,Filed CV/ML patent,2025-07-09,low,News
+A-737a52733a,expansion,Opened new office / market,2026-03-01,medium,LinkedIn
+A-737a52733a,product_launch,Launched AI product,2025-01-12,medium,Crunchbase
+A-de473347aa,tech_adoption,Adopted ML infrastructure tool,2025-11-06,medium,News
+A-1aa5ce3701,funding_round,Recently raised funding,2025-06-24,low,LinkedIn
+A-7a61a5be73,hiring_surge,Hiring ML/CV engineers,2025-03-14,low,LinkedIn
+A-2a89bb6b7d,expansion,Opened new office / market,2025-05-23,medium,News
+A-2a89bb6b7d,leadership_change,New CTO/VP Engineering,2025-05-27,medium,LinkedIn
+A-958355981f,hiring_surge,Hiring ML/CV engineers,2025-07-14,low,Crunchbase
+A-958355981f,hiring_surge,Hiring ML/CV engineers,2025-03-08,high,LinkedIn
+A-2a882693bb,headcount_growth,Team grew >20% QoQ,2025-06-15,medium,LinkedIn
+A-ded66ac06d,product_launch,Launched AI product,2026-01-30,medium,News
+A-ded66ac06d,leadership_change,New CTO/VP Engineering,2025-06-16,low,Crunchbase
+A-4df829a21d,hiring_surge,Hiring ML/CV engineers,2025-03-27,medium,News
+A-f280d22cc6,leadership_change,New CTO/VP Engineering,2025-05-16,low,Apollo
+A-f280d22cc6,patent_filed,Filed CV/ML patent,2025-01-31,medium,Crunchbase
+A-e71f4b5f6a,patent_filed,Filed CV/ML patent,2025-04-23,high,News
+A-e71f4b5f6a,tech_adoption,Adopted ML infrastructure tool,2025-12-06,medium,LinkedIn
+A-9f8dcc33e4,headcount_growth,Team grew >20% QoQ,2025-10-31,medium,Apollo
+A-642d5312e1,tech_adoption,Adopted ML infrastructure tool,2025-11-15,low,LinkedIn
+A-642d5312e1,headcount_growth,Team grew >20% QoQ,2025-01-09,medium,Apollo
+A-ffe52a78be,patent_filed,Filed CV/ML patent,2025-12-21,high,News
+A-d7654d70e5,leadership_change,New CTO/VP Engineering,2026-01-11,high,LinkedIn
+A-d7654d70e5,headcount_growth,Team grew >20% QoQ,2026-03-25,low,Apollo
+A-0364423f1f,leadership_change,New CTO/VP Engineering,2025-09-13,medium,Crunchbase
+A-0364423f1f,hiring_surge,Hiring ML/CV engineers,2025-10-30,low,Apollo
+A-a594717888,expansion,Opened new office / market,2025-06-14,low,Crunchbase
+A-a594717888,tech_adoption,Adopted ML infrastructure tool,2025-01-20,medium,Crunchbase
+A-a48bd8ab96,patent_filed,Filed CV/ML patent,2025-03-26,medium,News
+A-286ad9ac14,product_launch,Launched AI product,2025-10-16,medium,Apollo
+A-4eb6da9192,tech_adoption,Adopted ML infrastructure tool,2026-03-10,medium,LinkedIn
+A-4eb6da9192,tech_adoption,Adopted ML infrastructure tool,2025-01-05,low,Crunchbase
+A-ee199e602b,expansion,Opened new office / market,2025-01-12,medium,News
+A-7dcfae3acc,expansion,Opened new office / market,2025-05-07,high,Apollo
+A-7dcfae3acc,leadership_change,New CTO/VP Engineering,2025-03-29,medium,LinkedIn
+A-185bf391ad,hiring_surge,Hiring ML/CV engineers,2025-01-01,high,News
+A-8a97e92ec0,product_launch,Launched AI product,2025-04-03,medium,Crunchbase
+A-8a97e92ec0,tech_adoption,Adopted ML infrastructure tool,2026-01-14,high,Crunchbase
+A-c895199712,tech_adoption,Adopted ML infrastructure tool,2025-08-20,medium,News
+A-70f8a0c944,tech_adoption,Adopted ML infrastructure tool,2026-01-22,medium,News
+A-7f8fe0ab7c,patent_filed,Filed CV/ML patent,2025-06-27,medium,Crunchbase
+A-7f8fe0ab7c,tech_adoption,Adopted ML infrastructure tool,2025-03-23,low,LinkedIn
+A-0fc882caab,hiring_surge,Hiring ML/CV engineers,2025-12-26,medium,Apollo
+A-0fc882caab,headcount_growth,Team grew >20% QoQ,2025-04-27,low,News
+A-0fc882caab,leadership_change,New CTO/VP Engineering,2026-03-03,medium,Crunchbase
+A-8ea688fd28,hiring_surge,Hiring ML/CV engineers,2025-03-09,medium,Apollo
+A-db0115ba04,patent_filed,Filed CV/ML patent,2025-03-19,low,LinkedIn
+A-4264c8f61b,funding_round,Recently raised funding,2025-12-14,medium,Apollo
+A-f280420525,hiring_surge,Hiring ML/CV engineers,2026-02-03,medium,Apollo
+A-f280420525,leadership_change,New CTO/VP Engineering,2025-12-31,medium,Crunchbase
+A-f280420525,patent_filed,Filed CV/ML patent,2026-02-19,low,Crunchbase
+A-a4482ed5c9,hiring_surge,Hiring ML/CV engineers,2025-04-27,low,Crunchbase
+A-a4482ed5c9,hiring_surge,Hiring ML/CV engineers,2025-10-18,low,Crunchbase
+A-47efa4a7ef,tech_adoption,Adopted ML infrastructure tool,2025-10-22,medium,LinkedIn
+A-374edac337,headcount_growth,Team grew >20% QoQ,2026-02-10,medium,News
+A-374edac337,patent_filed,Filed CV/ML patent,2025-08-10,low,Crunchbase
+A-374edac337,expansion,Opened new office / market,2025-05-30,low,News
+A-374edac337,expansion,Opened new office / market,2026-02-16,low,Apollo
+A-1c1d4a6d53,product_launch,Launched AI product,2025-04-10,high,LinkedIn
+A-2c716bf93d,headcount_growth,Team grew >20% QoQ,2026-01-12,high,LinkedIn
+A-2c716bf93d,leadership_change,New CTO/VP Engineering,2025-08-30,low,LinkedIn
+A-2c716bf93d,funding_round,Recently raised funding,2026-02-28,medium,Apollo
+A-2c716bf93d,hiring_surge,Hiring ML/CV engineers,2025-12-19,low,LinkedIn

@@ -1,0 +1,116 @@
+file,field,type,description
+leads.csv,lead_id,string,"Unique lead identifier, format L-<hash10>"
+leads.csv,account_id,string,FK to accounts.account_id
+leads.csv,first_name,string,De-identified (first initial only)
+leads.csv,last_name,string,De-identified (first initial only)
+leads.csv,email_hash,string,MD5 hash of email for joins without PII exposure
+leads.csv,seniority,enum,C-Level / VP / Director / Manager / IC / Researcher / Founder
+leads.csv,job_function,enum,Engineering / ML / Product / Ops / Research / Founder / Data
+leads.csv,time_zone,string,From Calendly booking (when available)
+leads.csv,region,enum,US / EMEA / APAC / RoW / Unknown
+leads.csv,lead_origin,enum,calendly_booking / inbound_form / outbound_apollo
+leads.csv,source_channel,enum,Acquisition channel
+leads.csv,utm_source,string,UTM parameter
+leads.csv,utm_medium,string,UTM parameter
+leads.csv,utm_campaign,string,UTM parameter
+leads.csv,use_case_stage,string,From Calendly Q2 / form field: New / Recurring etc.
+leads.csv,volume_band,string,Estimated annotation volume
+leads.csv,budget_band,string,Self-reported budget band
+leads.csv,discovery_source,string,How they heard about Labellerr
+leads.csv,owner_rep_id,string,FK to reps.rep_id - SDR owning the lead until SQL
+leads.csv,account_owner_rep_id,string,FK to reps.rep_id - AE owning the account from SQL
+leads.csv,created_at,datetime,Lead creation / MQL timestamp
+accounts.csv,account_id,string,Unique account identifier
+accounts.csv,domain,string,Company email domain
+accounts.csv,hq_country,string,HQ country (est.)
+accounts.csv,region,enum,US / EMEA / APAC / RoW
+accounts.csv,industry,enum,Vertical
+accounts.csv,employee_band,enum,Headcount bucket
+accounts.csv,annual_revenue_usd_est,float,Estimated ARR midpoint
+accounts.csv,icp_tier,enum,Tier 1 / Tier 2 / Tier 3 / Out-of-ICP
+accounts.csv,technologies_detected,string,Semi-colon list of tech stack
+accounts.csv,first_seen_date,date,First touch date
+reps.csv,rep_id,string,Unique rep identifier
+reps.csv,rep_name,string,De-identified name
+reps.csv,rep_region,enum,US / EMEA / APAC / RoW
+reps.csv,role,enum,SDR / AE / Senior AE
+reps.csv,territory,string,Assigned territory / segment
+reps.csv,quarterly_quota_usd,float,Quarterly sales quota
+reps.csv,hire_date,date,Date rep started
+crm_stage_log.csv,lead_id,string,FK
+crm_stage_log.csv,account_id,string,FK
+crm_stage_log.csv,stage,enum,new_lead / mql / sal_accepted / sal_rejected / meeting_booked / discovery_completed / qualified_sql / pricing / dm_call / contract / onboarding / first_paid / lost / nurture
+crm_stage_log.csv,stage_entered_at,datetime,Timestamp of stage entry
+crm_stage_log.csv,transition_reason,string,Reason / trigger for the transition
+crm_stage_log.csv,owner_rep_id,string,FK to reps.rep_id - rep owning the lead at this stage
+crm_stage_log.csv,stage_seq,int,Sequence number of this stage for the lead
+discovery_qualification.csv,lead_id,string,FK
+discovery_qualification.csv,account_id,string,FK
+discovery_qualification.csv,discovery_completed_at,datetime,Discovery call completion time
+discovery_qualification.csv,budget_band,enum,Budget band
+discovery_qualification.csv,timeline,enum,Purchase timeline
+discovery_qualification.csv,decision_maker_status,enum,DM / Influencer / Evaluator / Unknown
+discovery_qualification.csv,use_case_category,enum,Annotation use case bucket
+discovery_qualification.csv,estimated_annual_volume,enum,Volume band
+discovery_qualification.csv,qualified,bool,True = SQL criteria met
+discovery_qualification.csv,disqualification_reason,enum,FK to disqualification_reasons.reason_label
+discovery_qualification.csv,sales_fit_score,float,Rep-assigned 1-5 score
+discovery_qualification.csv,conducted_by_rep_id,string,FK to reps.rep_id
+apollo_engagement.csv,lead_id,string,FK
+apollo_engagement.csv,account_id,string,FK
+apollo_engagement.csv,sequence_id,string,Apollo sequence ID
+apollo_engagement.csv,sequence_name,string,Human-readable sequence name
+apollo_engagement.csv,sequence_type,enum,outbound / nurture
+apollo_engagement.csv,step_number,int,Step within sequence
+apollo_engagement.csv,step_type,enum,email / linkedin_connect / linkedin_message / call
+apollo_engagement.csv,step_timestamp,datetime,Execution time
+apollo_engagement.csv,sent,bool,Touch sent
+apollo_engagement.csv,opened,bool,Email opened
+apollo_engagement.csv,clicked,bool,Link clicked
+apollo_engagement.csv,replied,bool,Prospect replied
+apollo_engagement.csv,meeting_booked,bool,Meeting booked from this step
+apollo_signals.csv,account_id,string,FK
+apollo_signals.csv,signal_type,enum,hiring_surge / funding_round / leadership_change / tech_adoption / headcount_growth / product_launch / expansion / patent_filed
+apollo_signals.csv,signal_description,string,Human description
+apollo_signals.csv,signal_date,date,Detection date
+apollo_signals.csv,strength,enum,low / medium / high
+apollo_signals.csv,source,enum,Apollo / LinkedIn / Crunchbase / News
+outcomes.csv,lead_id,string,FK
+outcomes.csv,account_id,string,FK
+outcomes.csv,outcome_status,enum,closed_won_first_paid / closed_lost / sal_rejected / nurture / in_pipeline
+outcomes.csv,reached_sal,bool,Reached sal_accepted
+outcomes.csv,reached_sql,bool,Reached qualified_sql
+outcomes.csv,reached_first_paid,bool,Reached first_paid
+outcomes.csv,meeting_booked_at,datetime,First meeting booked
+outcomes.csv,first_paid_at,datetime,First invoice paid
+outcomes.csv,cycle_time_days,int,Days from meeting_booked to first_paid
+outcomes.csv,mrr_usd,float,MRR at first paid
+outcomes.csv,arr_usd,float,ARR at first paid
+web_sessions.csv,session_id,string,Unique session identifier
+web_sessions.csv,anonymous_id,string,Cookie-level visitor ID; joins repeat visits
+web_sessions.csv,session_start,datetime,Session start time
+web_sessions.csv,channel_group,enum,GA channel grouping
+web_sessions.csv,source_medium,string,GA source / medium
+web_sessions.csv,landing_page,string,Landing page path
+web_sessions.csv,country,string,Country from GA geo
+web_sessions.csv,region,enum,US / EMEA / APAC / RoW
+web_sessions.csv,session_duration_sec,float,Session duration
+web_sessions.csv,engaged,bool,Engaged session flag
+web_sessions.csv,key_event,bool,GA key event fired (form submit / demo click)
+web_sessions.csv,lead_id,string,FK to leads.lead_id (populated when session led to a lead)
+mql_sql_definitions.csv,stage,string,Stage name
+mql_sql_definitions.csv,definition,string,Plain-language definition
+mql_sql_definitions.csv,criteria,string,Enforceable entry criteria
+mql_sql_definitions.csv,owner,string,Role owning the transition
+mql_sql_definitions.csv,required_fields,string,Fields required before transition
+mql_sql_definitions.csv,next_owner,string,Role owning the lead after transition
+disqualification_reasons.csv,reason_code,string,Unique code
+disqualification_reasons.csv,reason_label,string,Human label (FK target)
+disqualification_reasons.csv,category,enum,BANT / Product fit / Competitive / Fit
+disqualification_reasons.csv,description,string,Description
+disqualification_reasons.csv,recommended_action,string,Follow-up action
+stage_sla.csv,from_stage,string,Starting stage
+stage_sla.csv,to_stage,string,Target stage
+stage_sla.csv,sla_value,int,SLA value
+stage_sla.csv,sla_unit,enum,hours / days
+stage_sla.csv,description,string,Plain-language SLA

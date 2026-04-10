@@ -1,0 +1,9 @@
+reason_code,reason_label,category,description,recommended_action
+DQ-01,Budget too low,BANT: Budget,"Prospect budget below $2,500 minimum",Nurture with volume-based pricing content
+DQ-02,No immediate need,BANT: Need,Use case not active; exploratory only,Nurture quarterly; re-engage on trigger
+DQ-03,No authority,BANT: Authority,Contact cannot influence buying decision,Multi-thread to DM
+DQ-04,Mismatch in use case,Product fit,Use case outside Labellerr sweet spot,Disqualify; add to excluded-use-case list
+DQ-05,Competitor chosen,Competitive,Prospect selected a competitor,Nurture for renewal window
+DQ-06,Build in-house,Competitive,Prospect will build own tooling,Nurture with build-vs-buy content
+DQ-07,Timing - future,BANT: Timing,Timeline >12 months,Long-term nurture sequence
+DQ-08,Out of ICP,Fit,Company size / industry outside ICP,Hard disqualify

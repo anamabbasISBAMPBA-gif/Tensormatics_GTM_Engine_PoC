@@ -1,0 +1,495 @@
+account_id,domain,hq_country,region,industry,employee_band,annual_revenue_usd_est,icp_tier,technologies_detected,first_seen_date
+A-95c9833374,personal-52681f.example,Germany,EMEA,Logistics,201-500,80000000.0,Tier 2 - Mid-Market,Snowflake;GCP;OpenCV,2025-03-01
+A-8f06f39527,brightmls.com,United States,US,Agritech,201-500,80000000.0,Tier 2 - Mid-Market,Databricks;AWS,2025-03-04
+A-08c7ad38cd,personal-914c59.example,Brazil,RoW,Geospatial / Remote Sensing,11-50,5000000.0,Tier 3 - SMB,Azure;NVIDIA;OpenCV;AWS,2025-03-04
+A-66cc4d15b8,bettercarpeople.com,United States,US,Autonomous Vehicles,11-50,5000000.0,Tier 3 - SMB,AWS;Databricks,2025-03-05
+A-8eb0f94e48,personal-147199.example,Germany,EMEA,Healthcare AI,1-10,,Tier 3 - SMB,Databricks;Snowflake;OpenCV;AWS,2025-03-07
+A-9e5a5fe0d0,personal-30769d.example,Germany,EMEA,Robotics,11-50,5000000.0,Tier 3 - SMB,ROS;GCP;OpenCV;AWS,2025-03-07
+A-2cf9cd5dfe,gedeongrc.com,United States,US,Security / Defense,11-50,5000000.0,Out-of-ICP,ROS;OpenCV;NVIDIA;AWS,2025-03-10
+A-716602dcc8,mit.edu,United States,US,AR/VR,1-10,,Tier 3 - SMB,Azure;Databricks;OpenCV;TensorFlow,2025-03-13
+A-6b4fb1f571,infotech.com,United States,US,Industrial Vision,501-1000,200000000.0,Tier 2 - Mid-Market,PyTorch;Azure;Snowflake,2025-03-13
+A-884b010a30,uem.br,Brazil,RoW,AR/VR,201-500,80000000.0,Tier 2 - Mid-Market,Databricks;Snowflake;OpenCV,2025-03-14
+A-e9c183448c,optivize.net,United States,US,Healthcare AI,1-10,,Tier 3 - SMB,NVIDIA;Azure;Snowflake;GCP,2025-03-18
+A-a344208dd3,brainsuite.ai,Germany,EMEA,Media & Entertainment,11-50,5000000.0,Out-of-ICP,PyTorch;OpenCV;ROS,2025-03-24
+A-12793e6342,personal-265c75.example,India,APAC,Sports Analytics,1-10,,Tier 3 - SMB,TensorFlow;NVIDIA;Databricks,2025-03-24
+A-141825e405,supercell.com,Germany,EMEA,Media & Entertainment,51-200,25000000.0,Tier 3 - SMB,Databricks;ROS;Snowflake,2025-03-24
+A-6ca90aa074,wpgamericas.com,United States,US,Robotics,51-200,25000000.0,Tier 3 - SMB,Databricks;GCP;NVIDIA;Snowflake,2025-03-26
+A-d7c2085c9b,personal-834e83.example,Germany,EMEA,Industrial Vision,501-1000,200000000.0,Tier 2 - Mid-Market,AWS;PyTorch,2025-03-26
+A-caea4e9456,personal-a897b4.example,Brazil,RoW,Geospatial / Remote Sensing,11-50,5000000.0,Tier 3 - SMB,Snowflake;TensorFlow,2025-03-27
+A-90f449ca78,bostondynamics.com,United States,US,Robotics,501-1000,200000000.0,Tier 2 - Mid-Market,OpenCV;GCP;ROS,2025-03-27
+A-32199402c6,personal-cd6462.example,United States,US,Research Lab,5000+,2000000000.0,Tier 1 - Enterprise,OpenCV;Azure,2025-03-29
+A-e955046506,caltech.edu,United States,US,AR/VR,1-10,,Tier 3 - SMB,Databricks;OpenCV,2025-04-03
+A-24fe8d57ad,personal-3246b5.example,Germany,EMEA,Robotics,201-500,80000000.0,Tier 2 - Mid-Market,Snowflake;TensorFlow;OpenCV,2025-04-03
+A-3eb053cc10,captain-eye.com,Germany,EMEA,AR/VR,51-200,25000000.0,Tier 3 - SMB,Databricks;Azure;TensorFlow,2025-04-06
+A-79331ff29d,explorance.com,United States,US,Autonomous Vehicles,51-200,25000000.0,Tier 2 - Mid-Market,PyTorch;OpenCV;TensorFlow;Azure,2025-04-07
+A-555d5bb26d,changegroup.biz,India,APAC,Media & Entertainment,11-50,5000000.0,Tier 3 - SMB,GCP;Databricks;AWS;OpenCV,2025-04-08
+A-84da7a6fdf,personal-6396db.example,Brazil,RoW,Autonomous Vehicles,201-500,80000000.0,Tier 2 - Mid-Market,Databricks;Azure;NVIDIA,2025-04-08
+A-3ea59b119b,smartsurgerytek.com,Brazil,RoW,Security / Defense,51-200,25000000.0,Tier 3 - SMB,Azure;ROS;OpenCV,2025-04-09
+A-2d7c564555,personal-02305f.example,Germany,EMEA,Research Lab,501-1000,200000000.0,Tier 1 - Enterprise,Snowflake;TensorFlow;ROS;GCP,2025-04-09
+A-39cf6c0d15,prodrivenbrands.com,United States,US,Industrial Vision,1001-5000,600000000.0,Tier 1 - Enterprise,TensorFlow;OpenCV;GCP,2025-04-10
+A-9ff7c55203,personal-567474.example,Brazil,RoW,Geospatial / Remote Sensing,51-200,25000000.0,Tier 2 - Mid-Market,OpenCV;Databricks;PyTorch;NVIDIA,2025-04-12
+A-7be9439da0,amplifierhealth.com,United States,US,Logistics,5000+,2000000000.0,Tier 1 - Enterprise,OpenCV;Databricks;Snowflake;GCP,2025-04-13
+A-81aa6cd3a3,olameter.com,United States,US,AR/VR,51-200,25000000.0,Tier 2 - Mid-Market,Azure;TensorFlow;Databricks;ROS,2025-04-15
+A-1db5ba1ae3,thinkingmachines.ai,United States,US,Geospatial / Remote Sensing,51-200,25000000.0,Tier 2 - Mid-Market,GCP;Databricks,2025-04-16
+A-0319d63afe,footfallcam.com,Brazil,RoW,AR/VR,51-200,25000000.0,Tier 2 - Mid-Market,PyTorch;Azure,2025-04-16
+A-c0d9d99d27,personal-5bc7e2.example,India,APAC,Healthcare AI,1-10,,Tier 3 - SMB,AWS;NVIDIA,2025-04-16
+A-aad644bbfe,cs.washington.edu,United States,US,Robotics,201-500,80000000.0,Tier 2 - Mid-Market,PyTorch;NVIDIA;Snowflake;AWS,2025-04-18
+A-3a971fe75f,irp.edu.pk,India,APAC,Security / Defense,51-200,25000000.0,Tier 2 - Mid-Market,OpenCV;PyTorch;TensorFlow;ROS,2025-04-19
+A-efcc5067db,savemyplay.com,United States,US,Media & Entertainment,11-50,5000000.0,Tier 3 - SMB,ROS;GCP;OpenCV,2025-04-22
+A-bb538af20a,personal-27845a.example,United States,US,Logistics,1001-5000,600000000.0,Tier 1 - Enterprise,Azure;AWS,2025-04-23
+A-cc420b45f1,quartermaster.us,Brazil,RoW,Generative AI,11-50,5000000.0,Tier 3 - SMB,AWS;GCP;Databricks,2025-04-23
+A-5c1f55e191,ridewithvia.com,United States,US,AR/VR,51-200,25000000.0,Tier 2 - Mid-Market,PyTorch;AWS;Azure,2025-04-23
+A-ddc709cb3d,threev.ai,United States,US,Geospatial / Remote Sensing,201-500,80000000.0,Tier 2 - Mid-Market,OpenCV;Azure;PyTorch,2025-04-25
+A-5a39fba0a4,moveai.com,United States,US,Security / Defense,201-500,80000000.0,Tier 2 - Mid-Market,NVIDIA;Azure;AWS,2025-04-25
+A-da2b495280,personal-713cda.example,United States,US,Retail / E-commerce,11-50,5000000.0,Tier 3 - SMB,AWS;Azure,2025-04-25
+A-86da6b2713,mission3a.com,United States,US,Logistics,501-1000,200000000.0,Tier 2 - Mid-Market,Databricks;OpenCV;ROS,2025-04-30
+A-fab1ca2327,getapark.com,Brazil,RoW,Retail / E-commerce,201-500,80000000.0,Tier 1 - Enterprise,PyTorch;Azure;GCP,2025-04-30
+A-695f3f642d,fyld.ai,Brazil,RoW,Autonomous Vehicles,1-10,,Out-of-ICP,OpenCV;Snowflake,2025-05-02
+A-3eface2dfe,defined.ai,Germany,EMEA,Media & Entertainment,1-10,,Out-of-ICP,GCP;TensorFlow;OpenCV;Azure,2025-05-02
+A-45b16719e5,mynatek.com,United States,US,Sports Analytics,51-200,25000000.0,Tier 3 - SMB,GCP;Databricks,2025-05-03
+A-a829d53a60,sonnysdirect.com,United States,US,Sports Analytics,11-50,5000000.0,Tier 3 - SMB,Databricks;NVIDIA;ROS;Azure,2025-05-06
+A-5dee6093f3,tekmara.com,Brazil,RoW,Generative AI,1-10,,Out-of-ICP,ROS;AWS;GCP;TensorFlow,2025-05-06
+A-fbb44a7aa9,aramco.com,Germany,EMEA,Healthcare AI,51-200,25000000.0,Tier 2 - Mid-Market,TensorFlow;NVIDIA,2025-05-06
+A-0a316cd43d,personal-6554ff.example,United States,US,Geospatial / Remote Sensing,11-50,5000000.0,Tier 3 - SMB,TensorFlow;ROS,2025-05-06
+A-97868cb5b6,gardenia.com.my,Brazil,RoW,Generative AI,51-200,25000000.0,Tier 2 - Mid-Market,Azure;PyTorch;Snowflake,2025-05-07
+A-c9a49fc1b2,personal-576810.example,India,APAC,Robotics,51-200,25000000.0,Tier 2 - Mid-Market,AWS;OpenCV;Azure;Databricks,2025-05-08
+A-a66bbe0ea7,personal-8d38ec.example,India,APAC,Robotics,51-200,25000000.0,Tier 3 - SMB,TensorFlow;Databricks;Azure;PyTorch,2025-05-08
+A-705c07f133,uga.edu,United States,US,Geospatial / Remote Sensing,11-50,5000000.0,Out-of-ICP,TensorFlow;OpenCV;Azure,2025-05-09
+A-9c1f549c72,personal-5990d5.example,India,APAC,Industrial Vision,201-500,80000000.0,Tier 1 - Enterprise,NVIDIA;OpenCV,2025-05-11
+A-412cde6c17,rditechnologies.com,United States,US,Healthcare AI,1-10,,Tier 3 - SMB,AWS;GCP;Azure,2025-05-12
+A-ba95087ea6,datainflo.com,United States,US,Security / Defense,201-500,80000000.0,Tier 2 - Mid-Market,Azure;AWS;NVIDIA,2025-05-13
+A-ed6bc29606,personal-923c60.example,India,APAC,AR/VR,11-50,5000000.0,Out-of-ICP,ROS;TensorFlow,2025-05-15
+A-7f47203e3e,arbel.ai,Germany,EMEA,Sports Analytics,501-1000,200000000.0,Tier 2 - Mid-Market,PyTorch;GCP,2025-05-15
+A-21244e4b01,floware.fr,Germany,EMEA,Logistics,51-200,25000000.0,Tier 3 - SMB,ROS;Azure;OpenCV;PyTorch,2025-05-15
+A-22377768cf,dbesg.com,Germany,EMEA,Industrial Vision,5000+,2000000000.0,Tier 2 - Mid-Market,TensorFlow;OpenCV,2025-05-19
+A-72be2d3f08,softwarefinder.com,United States,US,AR/VR,51-200,25000000.0,Tier 2 - Mid-Market,ROS;Azure;Databricks,2025-05-19
+A-83dae83108,markem-imaje.com,Germany,EMEA,AR/VR,11-50,5000000.0,Out-of-ICP,Snowflake;Azure;TensorFlow,2025-05-20
+A-59cb28ff16,entropyrobotics.ai,United States,US,Industrial Vision,501-1000,200000000.0,Tier 1 - Enterprise,Snowflake;AWS;Databricks;PyTorch,2025-05-20
+A-457d3790f0,portphillip.vic.gov.au,Brazil,RoW,Autonomous Vehicles,11-50,5000000.0,Out-of-ICP,PyTorch;AWS;OpenCV,2025-05-21
+A-cf399e2ed5,adastragrp.com,Germany,EMEA,Retail / E-commerce,11-50,5000000.0,Tier 3 - SMB,GCP;OpenCV;Azure,2025-05-22
+A-ae593b2107,untangledroots.org,United States,US,AR/VR,1-10,,Tier 3 - SMB,AWS;OpenCV,2025-05-23
+A-efd8baf0e9,nobi.life,Germany,EMEA,Industrial Vision,51-200,25000000.0,Tier 2 - Mid-Market,ROS;OpenCV;TensorFlow,2025-05-26
+A-e2aabd43f1,included.ai,United States,US,Industrial Vision,51-200,25000000.0,Tier 2 - Mid-Market,NVIDIA;Azure;AWS;Databricks,2025-05-27
+A-b425ac4f83,prenetics.com,Brazil,RoW,Research Lab,11-50,5000000.0,Tier 3 - SMB,TensorFlow;OpenCV;ROS;Azure,2025-05-30
+A-00e560ff43,xoople.com,Germany,EMEA,Generative AI,1001-5000,600000000.0,Tier 2 - Mid-Market,GCP;OpenCV;Azure;Snowflake,2025-05-30
+A-4540f7bbe4,kiefer.gr,Germany,EMEA,Agritech,1-10,,Tier 3 - SMB,Azure;Databricks;OpenCV;PyTorch,2025-06-02
+A-91c3f55c5c,bifrost.ai,United States,US,Autonomous Vehicles,11-50,5000000.0,Out-of-ICP,PyTorch;OpenCV;Databricks,2025-06-05
+A-7a7a4e24d3,personal-e6e937.example,India,APAC,Media & Entertainment,11-50,5000000.0,Out-of-ICP,Databricks;PyTorch,2025-06-06
+A-eae209a2a7,personal-b61bec.example,Germany,EMEA,Agritech,1-10,,Out-of-ICP,Databricks;Azure,2025-06-09
+A-a4eeb64080,expediagroup.com,India,APAC,Generative AI,51-200,25000000.0,Tier 3 - SMB,Databricks;TensorFlow;Snowflake,2025-06-11
+A-31412571b7,infutrix.com,India,APAC,Generative AI,201-500,80000000.0,Tier 1 - Enterprise,NVIDIA;Azure;ROS,2025-06-15
+A-141f010f4b,wisedocs.com,United States,US,Generative AI,51-200,25000000.0,Tier 2 - Mid-Market,Databricks;AWS;TensorFlow,2025-06-16
+A-3962c8f178,datalogic.com,United States,US,Agritech,1-10,,Tier 3 - SMB,NVIDIA;GCP;Azure,2025-06-18
+A-3ae3446e1b,vcast.net,Brazil,RoW,Geospatial / Remote Sensing,11-50,5000000.0,Tier 3 - SMB,Snowflake;ROS;NVIDIA,2025-06-21
+A-03c87e90af,cotreat.com.au,Brazil,RoW,Retail / E-commerce,1-10,,Tier 3 - SMB,Databricks;AWS;NVIDIA;ROS,2025-06-23
+A-5a9f664df3,betagro.com,India,APAC,Industrial Vision,501-1000,200000000.0,Tier 2 - Mid-Market,NVIDIA;ROS,2025-06-26
+A-ffd30a5894,adechotech.com,Germany,EMEA,Logistics,1-10,,Tier 3 - SMB,Azure;GCP;NVIDIA;ROS,2025-06-26
+A-91bc615001,aidash.com,United States,US,Retail / E-commerce,51-200,25000000.0,Tier 3 - SMB,GCP;Azure,2025-06-27
+A-db1d1a8b54,lpkf.com,Germany,EMEA,Sports Analytics,5000+,2000000000.0,Tier 1 - Enterprise,TensorFlow;Azure;PyTorch,2025-06-27
+A-369e2c98f2,upcircle.ai,Germany,EMEA,Healthcare AI,51-200,25000000.0,Tier 3 - SMB,Azure;PyTorch;Databricks,2025-06-27
+A-cd0ec60f6b,selkirk.com,United States,US,Geospatial / Remote Sensing,1001-5000,600000000.0,Tier 1 - Enterprise,AWS;OpenCV;Databricks,2025-06-30
+A-b4a4b6b04f,ap.com.jo,Brazil,RoW,Media & Entertainment,11-50,5000000.0,Tier 3 - SMB,NVIDIA;ROS;GCP,2025-07-03
+A-719dde79d6,personal-fde5a0.example,Germany,EMEA,Retail / E-commerce,201-500,80000000.0,Tier 1 - Enterprise,Azure;AWS;GCP,2025-07-03
+A-cce817d9bc,content-whale.com,India,APAC,Logistics,51-200,25000000.0,Tier 2 - Mid-Market,NVIDIA;TensorFlow,2025-07-03
+A-75e34befde,naware.io,United States,US,Robotics,201-500,80000000.0,Tier 2 - Mid-Market,TensorFlow;NVIDIA;ROS,2025-07-03
+A-292dc6c45e,personal-25a929.example,Brazil,RoW,Generative AI,1-10,,Tier 3 - SMB,AWS;PyTorch;OpenCV;ROS,2025-07-09
+A-fd14b864ea,personal-0bc87a.example,United States,US,AR/VR,1-10,,Tier 3 - SMB,ROS;Azure,2025-07-10
+A-fadf13a9a2,civicshiftai.com,United States,US,Sports Analytics,1-10,,Out-of-ICP,PyTorch;AWS;Snowflake,2025-07-12
+A-a10838ce82,coupang.com,United States,US,Healthcare AI,201-500,80000000.0,Tier 1 - Enterprise,AWS;ROS,2025-07-16
+A-4862d3ef9e,globallogic.com,India,APAC,Autonomous Vehicles,501-1000,200000000.0,Tier 1 - Enterprise,NVIDIA;OpenCV;TensorFlow,2025-07-16
+A-a7a52a27d1,kuikco.com,Germany,EMEA,Media & Entertainment,201-500,80000000.0,Tier 2 - Mid-Market,AWS;Azure,2025-07-16
+A-f018fca1c5,personal-f03bf5.example,Germany,EMEA,Healthcare AI,1-10,,Out-of-ICP,Databricks;OpenCV;GCP;ROS,2025-07-18
+A-ee96af675f,col-media.com,United States,US,Generative AI,501-1000,200000000.0,Tier 2 - Mid-Market,ROS;Databricks;GCP,2025-07-19
+A-30ca5eef05,fu-rui.com,Brazil,RoW,AR/VR,11-50,5000000.0,Out-of-ICP,Snowflake;NVIDIA;TensorFlow,2025-07-22
+A-b1e13ba8e6,singaporetech.edu.sg,Brazil,RoW,Geospatial / Remote Sensing,11-50,5000000.0,Tier 3 - SMB,Databricks;TensorFlow;AWS,2025-07-22
+A-38b07f6ce8,snh-ai.com,United States,US,AR/VR,1-10,,Tier 3 - SMB,Databricks;ROS;NVIDIA,2025-07-24
+A-9991015092,velasea.com,United States,US,Agritech,201-500,80000000.0,Tier 1 - Enterprise,OpenCV;GCP;Azure,2025-07-25
+A-4d4989c3d5,peec.ai,Germany,EMEA,AR/VR,1-10,,Tier 3 - SMB,NVIDIA;Databricks;Snowflake;OpenCV,2025-07-29
+A-b34ad91b38,cloud.upwork.com,United States,US,Agritech,51-200,25000000.0,Tier 2 - Mid-Market,TensorFlow;ROS;NVIDIA,2025-07-30
+A-46ed14f7ca,thewoundpros.com,United States,US,Sports Analytics,501-1000,200000000.0,Tier 1 - Enterprise,ROS;Databricks;Snowflake,2025-07-30
+A-25cc33aadd,personal-f18eba.example,Brazil,RoW,Geospatial / Remote Sensing,1-10,,Out-of-ICP,Databricks;NVIDIA,2025-07-31
+A-e443166660,personal-bb18e2.example,Brazil,RoW,Security / Defense,51-200,25000000.0,Tier 2 - Mid-Market,Azure;TensorFlow;OpenCV;AWS,2025-08-06
+A-754a25ff77,brashinc.com,United States,US,Generative AI,11-50,5000000.0,Tier 3 - SMB,OpenCV;TensorFlow;NVIDIA;Azure,2025-08-06
+A-30dc721e21,frontera.health,United States,US,Agritech,11-50,5000000.0,Tier 3 - SMB,ROS;Snowflake;GCP;Databricks,2025-08-07
+A-d75d1bdc0f,ur.rochester.edu,United States,US,Autonomous Vehicles,51-200,25000000.0,Tier 3 - SMB,OpenCV;GCP,2025-08-07
+A-b55aa4e008,woolworths.com,Brazil,RoW,AR/VR,11-50,5000000.0,Tier 3 - SMB,GCP;Databricks,2025-08-07
+A-117118fbc7,terpmail.umd.edu,Brazil,RoW,AR/VR,51-200,25000000.0,Tier 3 - SMB,Snowflake;TensorFlow;ROS;AWS,2025-08-07
+A-6274698d9a,ucdavis.edu,United States,US,Autonomous Vehicles,51-200,25000000.0,Tier 2 - Mid-Market,ROS;Azure;GCP,2025-08-08
+A-72fdcacd89,goautolane.com,United States,US,Robotics,51-200,25000000.0,Tier 2 - Mid-Market,ROS;OpenCV;Azure;AWS,2025-08-08
+A-bf4244b648,pw.edu.pl,Germany,EMEA,Sports Analytics,201-500,80000000.0,Tier 2 - Mid-Market,ROS;Snowflake,2025-08-09
+A-46f79608d4,personal-cbef21.example,India,APAC,Industrial Vision,51-200,25000000.0,Tier 3 - SMB,TensorFlow;AWS,2025-08-14
+A-e7417e450f,tesla.com,United States,US,Security / Defense,51-200,25000000.0,Tier 2 - Mid-Market,Databricks;NVIDIA,2025-08-15
+A-fae62a939f,personal-10a340.example,India,APAC,Media & Entertainment,51-200,25000000.0,Tier 3 - SMB,TensorFlow;Azure;AWS;GCP,2025-08-17
+A-fbceac9eff,personal-4a8cf7.example,Brazil,RoW,Logistics,11-50,5000000.0,Tier 3 - SMB,TensorFlow;Databricks;NVIDIA,2025-08-19
+A-34d160105e,brush.eu,Germany,EMEA,Agritech,11-50,5000000.0,Tier 3 - SMB,Azure;NVIDIA;OpenCV,2025-08-20
+A-e9d3b09555,leanisrael.co.il,Germany,EMEA,Autonomous Vehicles,1001-5000,600000000.0,Tier 2 - Mid-Market,PyTorch;ROS;GCP;Azure,2025-08-20
+A-6ee457814e,zoop.one,India,APAC,Logistics,51-200,25000000.0,Tier 2 - Mid-Market,Azure;OpenCV,2025-08-22
+A-4bffa074ed,personal-cbb21b.example,United States,US,Geospatial / Remote Sensing,11-50,5000000.0,Out-of-ICP,OpenCV;Azure;Snowflake;Databricks,2025-08-24
+A-d85e8a6ba8,elementals.ai,India,APAC,Agritech,51-200,25000000.0,Tier 2 - Mid-Market,GCP;Azure;PyTorch;NVIDIA,2025-08-25
+A-b55b8a0610,folio.works,United States,US,Industrial Vision,11-50,5000000.0,Tier 3 - SMB,PyTorch;Snowflake;ROS;GCP,2025-08-27
+A-512dcaa994,personal-db4c39.example,India,APAC,Logistics,1001-5000,600000000.0,Tier 2 - Mid-Market,NVIDIA;GCP,2025-08-28
+A-a0b656c921,starcompai.in,India,APAC,Geospatial / Remote Sensing,1-10,,Out-of-ICP,Snowflake;ROS,2025-08-30
+A-e679824943,loophealth.com,India,APAC,Healthcare AI,11-50,5000000.0,Out-of-ICP,Azure;Databricks;Snowflake,2025-09-01
+A-5156bdd32b,personal-0a8daa.example,Germany,EMEA,Generative AI,11-50,5000000.0,Tier 3 - SMB,NVIDIA;Databricks;Snowflake;AWS,2025-09-01
+A-3af8afaa0d,247support.club,Brazil,RoW,AR/VR,51-200,25000000.0,Tier 3 - SMB,OpenCV;ROS;PyTorch,2025-09-01
+A-9cd8eeb5e5,cloudwalk.io,Brazil,RoW,Healthcare AI,501-1000,200000000.0,Tier 2 - Mid-Market,TensorFlow;Databricks;PyTorch;Snowflake,2025-09-01
+A-b2f21823cb,mail.com,United States,US,Agritech,1-10,,Out-of-ICP,NVIDIA;Snowflake;PyTorch,2025-09-01
+A-ef1aaca379,ocusight.co.uk,Germany,EMEA,Industrial Vision,501-1000,200000000.0,Tier 1 - Enterprise,Azure;PyTorch;ROS;OpenCV,2025-09-02
+A-6044417019,surfline.com,Germany,EMEA,Security / Defense,1-10,,Out-of-ICP,Azure;TensorFlow;GCP;OpenCV,2025-09-03
+A-1d1b029b8b,personal-9b8634.example,United States,US,Logistics,501-1000,200000000.0,Tier 2 - Mid-Market,ROS;Databricks;OpenCV,2025-09-03
+A-d8e9dee9e1,bourgault.com,Brazil,RoW,Sports Analytics,1-10,,Tier 3 - SMB,TensorFlow;ROS;GCP,2025-09-04
+A-35897e522f,stanford.edu,United States,US,Generative AI,1-10,,Out-of-ICP,TensorFlow;OpenCV,2025-09-04
+A-8048060ba2,reply.de,Germany,EMEA,Agritech,201-500,80000000.0,Tier 1 - Enterprise,ROS;TensorFlow,2025-09-04
+A-61d39e4a2c,gamil.com,India,APAC,Autonomous Vehicles,5000+,2000000000.0,Tier 1 - Enterprise,OpenCV;Snowflake;NVIDIA,2025-09-05
+A-1483080f5b,techmahindra.com,United States,US,Sports Analytics,1001-5000,600000000.0,Tier 1 - Enterprise,NVIDIA;Databricks;OpenCV;ROS,2025-09-05
+A-d22bb68cc8,ncsu.edu,United States,US,Sports Analytics,51-200,25000000.0,Tier 2 - Mid-Market,PyTorch;Snowflake;AWS,2025-09-10
+A-f1adf680b3,personal-5ff387.example,India,APAC,Sports Analytics,1001-5000,600000000.0,Tier 1 - Enterprise,AWS;NVIDIA;Snowflake,2025-09-10
+A-6dc7097b30,personal-19c3b9.example,Germany,EMEA,Retail / E-commerce,1-10,,Tier 3 - SMB,ROS;GCP;NVIDIA,2025-09-10
+A-84b48d7114,sillscomlive.com,United States,US,Agritech,5000+,2000000000.0,Tier 1 - Enterprise,Azure;OpenCV;ROS,2025-09-13
+A-522b0b0edc,altiva.ai,Germany,EMEA,Generative AI,51-200,25000000.0,Tier 3 - SMB,PyTorch;AWS,2025-09-14
+A-314e5f61f1,fuse-ai.de,Germany,EMEA,AR/VR,201-500,80000000.0,Tier 2 - Mid-Market,GCP;OpenCV,2025-09-17
+A-e75dc72911,vitivisio.com,Germany,EMEA,AR/VR,501-1000,200000000.0,Tier 2 - Mid-Market,ROS;NVIDIA,2025-09-22
+A-98eb529aff,openvision.engineering,United States,US,Agritech,201-500,80000000.0,Tier 1 - Enterprise,OpenCV;NVIDIA;AWS,2025-09-24
+A-a00a3368b5,expertvision.ai,Germany,EMEA,Geospatial / Remote Sensing,51-200,25000000.0,Tier 2 - Mid-Market,AWS;OpenCV,2025-09-26
+A-1e6c203b71,pubt.io,Germany,EMEA,Retail / E-commerce,51-200,25000000.0,Tier 3 - SMB,NVIDIA;GCP,2025-09-26
+A-02f4021cf4,volvocars.com,Germany,EMEA,Autonomous Vehicles,501-1000,200000000.0,Tier 2 - Mid-Market,NVIDIA;Databricks;OpenCV,2025-09-30
+A-c2b25bd96c,hinto.com,Germany,EMEA,Sports Analytics,1-10,,Tier 3 - SMB,GCP;Databricks;Snowflake;TensorFlow,2025-10-02
+A-c6cae3c9c0,personal-0ea2a7.example,United States,US,Sports Analytics,5000+,2000000000.0,Tier 1 - Enterprise,Snowflake;OpenCV;NVIDIA,2025-10-03
+A-c38bce720c,photoroom.com,Germany,EMEA,Agritech,201-500,80000000.0,Tier 1 - Enterprise,GCP;Databricks;Snowflake;ROS,2025-10-03
+A-4f34811853,dana.id,India,APAC,Geospatial / Remote Sensing,1-10,,Tier 3 - SMB,GCP;PyTorch,2025-10-06
+A-cfb7997915,immersivetouch.com,United States,US,AR/VR,201-500,80000000.0,Tier 2 - Mid-Market,AWS;PyTorch;Databricks;OpenCV,2025-10-06
+A-1d443ed3ec,personal-b9cebb.example,India,APAC,AR/VR,51-200,25000000.0,Tier 3 - SMB,PyTorch;OpenCV;NVIDIA,2025-10-08
+A-a98868456f,personal-f3df2d.example,United States,US,Industrial Vision,201-500,80000000.0,Tier 1 - Enterprise,Databricks;TensorFlow;PyTorch;NVIDIA,2025-10-09
+A-103ad3e3e2,personal-379f61.example,India,APAC,Agritech,201-500,80000000.0,Tier 2 - Mid-Market,ROS;GCP,2025-10-11
+A-2e09c9b82c,etu.ensp-arles.fr,Germany,EMEA,Retail / E-commerce,1-10,,Tier 3 - SMB,Databricks;TensorFlow;Azure;ROS,2025-10-13
+A-bbe82339bd,liohealth.com,Germany,EMEA,Robotics,51-200,25000000.0,Tier 3 - SMB,Databricks;NVIDIA;GCP;AWS,2025-10-14
+A-3537b5b8d7,hintogroup.eu,Germany,EMEA,Retail / E-commerce,1001-5000,600000000.0,Tier 1 - Enterprise,Databricks;OpenCV,2025-10-14
+A-e8bf528b89,colibrigroup.com,United States,US,AR/VR,11-50,5000000.0,Tier 3 - SMB,AWS;TensorFlow;ROS,2025-10-14
+A-1f35819056,explee.com,Germany,EMEA,AR/VR,51-200,25000000.0,Tier 2 - Mid-Market,GCP;PyTorch;AWS;OpenCV,2025-10-15
+A-7cf21f8871,iisc.ac.in,United States,US,Healthcare AI,11-50,5000000.0,Out-of-ICP,ROS;PyTorch,2025-10-16
+A-af70e0fd70,pierferd.com,United States,US,AR/VR,11-50,5000000.0,Out-of-ICP,AWS;Azure,2025-10-18
+A-5c481408ad,personal-227b56.example,Germany,EMEA,Autonomous Vehicles,51-200,25000000.0,Tier 2 - Mid-Market,OpenCV;Snowflake;Azure,2025-10-22
+A-331aa84811,utahtechlab.com,India,APAC,Media & Entertainment,51-200,25000000.0,Tier 3 - SMB,OpenCV;ROS;TensorFlow,2025-10-22
+A-5e2ce36b18,orthofix.com,United States,US,Agritech,1-10,,Out-of-ICP,TensorFlow;PyTorch,2025-10-24
+A-389ae4a4c0,embeegroup.in,India,APAC,Logistics,201-500,80000000.0,Tier 1 - Enterprise,GCP;OpenCV,2025-10-28
+A-9f8d3a892a,muhelconsulting.com,Germany,EMEA,Retail / E-commerce,1-10,,Out-of-ICP,Snowflake;AWS;NVIDIA;TensorFlow,2025-10-28
+A-e4b863938f,personal-495c49.example,India,APAC,Media & Entertainment,1-10,,Out-of-ICP,Snowflake;NVIDIA;GCP;Databricks,2025-10-29
+A-f305d1e9b6,techspert.com,Germany,EMEA,Geospatial / Remote Sensing,1-10,,Tier 3 - SMB,ROS;PyTorch;Azure,2025-10-29
+A-b1d792c8d7,kgen.io,India,APAC,Robotics,1-10,,Tier 3 - SMB,TensorFlow;GCP,2025-10-30
+A-fc980e5c54,yango.com,Brazil,RoW,Autonomous Vehicles,51-200,25000000.0,Tier 2 - Mid-Market,ROS;NVIDIA,2025-10-31
+A-29821c5da0,personal-3acee0.example,United States,US,Generative AI,51-200,25000000.0,Tier 3 - SMB,TensorFlow;ROS;AWS,2025-10-31
+A-7251724a50,personal-e5c9a6.example,United States,US,Research Lab,201-500,80000000.0,Tier 2 - Mid-Market,NVIDIA;Azure;AWS;ROS,2025-11-02
+A-ef84aadca8,mac.com,United States,US,Retail / E-commerce,1-10,,Tier 3 - SMB,GCP;Databricks;NVIDIA,2025-11-03
+A-5f515a6bfd,outlook.sa,Germany,EMEA,Media & Entertainment,501-1000,200000000.0,Tier 2 - Mid-Market,AWS;ROS;TensorFlow,2025-11-03
+A-5cff932480,10xconstruction.ai,India,APAC,Generative AI,201-500,80000000.0,Tier 2 - Mid-Market,GCP;NVIDIA,2025-11-07
+A-a72313d851,oworkers.com,Germany,EMEA,Robotics,11-50,5000000.0,Tier 3 - SMB,NVIDIA;OpenCV,2025-11-07
+A-3b13738644,hitechdigital.com,India,APAC,Healthcare AI,1001-5000,600000000.0,Tier 2 - Mid-Market,OpenCV;Azure;NVIDIA,2025-11-10
+A-8c8c96b975,personal-b4d675.example,Germany,EMEA,Generative AI,5000+,2000000000.0,Tier 1 - Enterprise,TensorFlow;OpenCV;Snowflake;GCP,2025-11-11
+A-773c4d0706,personal-3ae4a9.example,Brazil,RoW,Autonomous Vehicles,1-10,,Tier 3 - SMB,TensorFlow;Azure,2025-11-11
+A-c101f56f8c,personal-a2529a.example,India,APAC,Autonomous Vehicles,11-50,5000000.0,Out-of-ICP,NVIDIA;PyTorch;Databricks;Snowflake,2025-11-12
+A-a9efcf003d,usebraintrust.com,United States,US,Logistics,1001-5000,600000000.0,Tier 1 - Enterprise,OpenCV;Azure;ROS;Snowflake,2025-11-14
+A-b8458c321d,personal-5dc4a9.example,India,APAC,Healthcare AI,201-500,80000000.0,Tier 2 - Mid-Market,ROS;GCP;Snowflake;AWS,2025-11-15
+A-2d05d05b8e,inspire-me.app,Germany,EMEA,Research Lab,1-10,,Out-of-ICP,GCP;AWS,2025-11-17
+A-971cc87d6b,personal-04b509.example,Germany,EMEA,Agritech,201-500,80000000.0,Tier 1 - Enterprise,AWS;Azure,2025-11-18
+A-bb2cff7487,re-learn.eu,Germany,EMEA,Generative AI,501-1000,200000000.0,Tier 1 - Enterprise,OpenCV;AWS,2025-11-19
+A-30ddafe056,moodys.com,United States,US,Healthcare AI,201-500,80000000.0,Tier 1 - Enterprise,PyTorch;TensorFlow,2025-11-20
+A-be738f6ab3,mo-ka.com,Germany,EMEA,Autonomous Vehicles,201-500,80000000.0,Tier 2 - Mid-Market,GCP;ROS;AWS;OpenCV,2025-11-24
+A-533440cdbe,lxt.ai,Brazil,RoW,Autonomous Vehicles,501-1000,200000000.0,Tier 2 - Mid-Market,GCP;TensorFlow;NVIDIA;Azure,2025-11-26
+A-acb26fffaa,navasoftware.com,India,APAC,Media & Entertainment,1-10,,Tier 3 - SMB,NVIDIA;Snowflake;Azure,2025-11-27
+A-ff497e11ca,personal-4c9152.example,United States,US,AR/VR,11-50,5000000.0,Out-of-ICP,NVIDIA;PyTorch;OpenCV,2025-11-28
+A-7b7f4f3185,bmigroup.com,Germany,EMEA,Research Lab,51-200,25000000.0,Tier 2 - Mid-Market,AWS;Azure,2025-12-01
+A-a2781a798b,lucidmotors.com,United States,US,Generative AI,1001-5000,600000000.0,Tier 1 - Enterprise,GCP;Databricks,2025-12-02
+A-8d28f114b9,columbia.edu,United States,US,Logistics,11-50,5000000.0,Out-of-ICP,Snowflake;OpenCV;Databricks;TensorFlow,2025-12-02
+A-4355bb2d53,ftcsolar.com,India,APAC,Logistics,51-200,25000000.0,Tier 2 - Mid-Market,Snowflake;ROS;PyTorch,2025-12-03
+A-1626befbd0,dhvi.net,United States,US,Generative AI,201-500,80000000.0,Tier 2 - Mid-Market,Databricks;PyTorch;NVIDIA;ROS,2025-12-03
+A-341f46d67e,sick.com,United States,US,Sports Analytics,11-50,5000000.0,Out-of-ICP,GCP;TensorFlow,2025-12-06
+A-5834372c6c,nobid.io,United States,US,Robotics,201-500,80000000.0,Tier 1 - Enterprise,Azure;Databricks;NVIDIA;AWS,2025-12-16
+A-f2f2fb4c85,sblcorp.com,India,APAC,Logistics,1001-5000,600000000.0,Tier 1 - Enterprise,AWS;Databricks,2025-12-17
+A-02416ca2c1,kew.org,Germany,EMEA,Healthcare AI,51-200,25000000.0,Tier 2 - Mid-Market,OpenCV;ROS,2025-12-17
+A-262e845871,holstein.com,United States,US,Robotics,51-200,25000000.0,Tier 3 - SMB,PyTorch;OpenCV;ROS;Databricks,2025-12-18
+A-aae8d2f0c7,vistec.ac.th,India,APAC,Healthcare AI,11-50,5000000.0,Tier 3 - SMB,Snowflake;PyTorch;TensorFlow;ROS,2025-12-22
+A-1f85015af4,int.stratforge.com,India,APAC,Geospatial / Remote Sensing,51-200,25000000.0,Tier 2 - Mid-Market,Snowflake;ROS,2026-01-06
+A-a47224f8fe,eur.crowncork.com,Germany,EMEA,Autonomous Vehicles,11-50,5000000.0,Out-of-ICP,Snowflake;TensorFlow;Databricks,2026-01-07
+A-e987cf9e8c,personal-697a52.example,India,APAC,AR/VR,11-50,5000000.0,Tier 3 - SMB,Azure;NVIDIA;PyTorch,2026-01-08
+A-a4ebb6d518,refiberd.com,United States,US,Media & Entertainment,51-200,25000000.0,Tier 3 - SMB,OpenCV;AWS;ROS;NVIDIA,2026-01-09
+A-81578e36d2,personal-1213fe.example,Brazil,RoW,Logistics,1-10,,Tier 3 - SMB,AWS;ROS;Snowflake;Azure,2026-01-13
+A-be8fa02c42,arrise.com,Germany,EMEA,AR/VR,11-50,5000000.0,Tier 3 - SMB,ROS;OpenCV;NVIDIA;Databricks,2026-01-14
+A-6a36111bc7,mila.quebec,United States,US,AR/VR,51-200,25000000.0,Tier 3 - SMB,Snowflake;OpenCV;ROS,2026-01-15
+A-ba1bf358ef,athenainfonomics.com,India,APAC,AR/VR,11-50,5000000.0,Tier 3 - SMB,NVIDIA;AWS;ROS;Azure,2026-01-15
+A-7f5f0944d8,batteryflow.io,India,APAC,Sports Analytics,11-50,5000000.0,Out-of-ICP,OpenCV;AWS,2026-01-17
+A-f0c0ef7625,personal-21d505.example,Brazil,RoW,Robotics,201-500,80000000.0,Tier 1 - Enterprise,ROS;Azure;GCP,2026-01-28
+A-bbb148ebda,hub.xyz,Brazil,RoW,Healthcare AI,201-500,80000000.0,Tier 1 - Enterprise,AWS;GCP;OpenCV;Databricks,2026-02-02
+A-5474cfa894,taiv.tv,United States,US,Security / Defense,1-10,,Tier 3 - SMB,GCP;Snowflake;Databricks;TensorFlow,2026-02-02
+A-e357291d94,saturnlabs.ai,India,APAC,Geospatial / Remote Sensing,501-1000,200000000.0,Tier 2 - Mid-Market,PyTorch;Databricks;ROS,2026-02-03
+A-378649e0f6,boehringer-ingelheim.com,Germany,EMEA,Retail / E-commerce,51-200,25000000.0,Tier 2 - Mid-Market,Azure;GCP;AWS,2026-02-04
+A-89212b3323,harman.com,Germany,EMEA,AR/VR,201-500,80000000.0,Tier 2 - Mid-Market,TensorFlow;PyTorch;Databricks;Azure,2026-02-04
+A-8703f459be,bollaoil.com,United States,US,Agritech,51-200,25000000.0,Tier 2 - Mid-Market,TensorFlow;GCP,2026-02-04
+A-3b84572eea,krevera.com,United States,US,Robotics,5000+,2000000000.0,Tier 1 - Enterprise,TensorFlow;NVIDIA,2026-02-05
+A-76eff15270,joby.aero,United States,US,Logistics,201-500,80000000.0,Tier 2 - Mid-Market,PyTorch;Azure;Snowflake;Databricks,2026-02-05
+A-12078f01ff,takafulbazaar.pk,India,APAC,Research Lab,201-500,80000000.0,Tier 1 - Enterprise,GCP;Azure;AWS,2026-02-06
+A-95836c02e3,personal-6980b0.example,India,APAC,Logistics,201-500,80000000.0,Tier 2 - Mid-Market,ROS;PyTorch,2026-02-06
+A-d927e0ad50,sievedata.com,United States,US,Media & Entertainment,1-10,,Out-of-ICP,NVIDIA;ROS;TensorFlow,2026-02-10
+A-ab59c74e84,datraai.com,India,APAC,Retail / E-commerce,1-10,,Out-of-ICP,Databricks;ROS,2026-02-12
+A-80a21d8645,personal-9a0cbf.example,India,APAC,Security / Defense,201-500,80000000.0,Tier 2 - Mid-Market,NVIDIA;ROS,2026-02-13
+A-db40abd76e,sencyble.com,India,APAC,Agritech,51-200,25000000.0,Tier 3 - SMB,Snowflake;TensorFlow,2026-02-13
+A-a80f5c5ab0,tracelabs.ai,United States,US,Logistics,201-500,80000000.0,Tier 2 - Mid-Market,Databricks;OpenCV;NVIDIA;PyTorch,2026-02-26
+A-468fe6d0fd,personal-1f6c62.example,India,APAC,Security / Defense,1-10,,Tier 3 - SMB,PyTorch;TensorFlow;AWS;Databricks,2026-02-27
+A-609e2aac9e,labellerr.com,India,APAC,Retail / E-commerce,51-200,25000000.0,Tier 2 - Mid-Market,Snowflake;GCP;NVIDIA,2026-03-02
+A-8250334c3d,volvo.com,India,APAC,AR/VR,11-50,5000000.0,Out-of-ICP,OpenCV;NVIDIA;Databricks,2026-03-02
+A-fa1bc8f990,build.ai,India,APAC,Agritech,11-50,5000000.0,Tier 3 - SMB,Azure;Snowflake;Databricks,2026-03-04
+A-e35d0d67a3,verisightlabs.com,India,APAC,Security / Defense,51-200,25000000.0,Tier 3 - SMB,Snowflake;Databricks;GCP;AWS,2026-03-07
+A-c9057b2a8a,personal-7c8191.example,India,APAC,Media & Entertainment,51-200,25000000.0,Tier 2 - Mid-Market,Azure;PyTorch;AWS,2026-03-09
+A-f70887717c,personal-35fc2d.example,Brazil,RoW,Healthcare AI,51-200,25000000.0,Tier 2 - Mid-Market,NVIDIA;Azure;Snowflake,2026-03-12
+A-816328d3e4,personal-289e5e.example,India,APAC,Autonomous Vehicles,51-200,25000000.0,Tier 2 - Mid-Market,TensorFlow;Databricks,2026-03-12
+A-885be8a7e5,hyphenbox.ai,United States,US,Healthcare AI,11-50,5000000.0,Tier 3 - SMB,TensorFlow;AWS;PyTorch;Azure,2026-03-13
+A-0917292501,uma.bot,Germany,EMEA,Retail / E-commerce,201-500,80000000.0,Tier 2 - Mid-Market,NVIDIA;GCP;Snowflake;TensorFlow,2026-03-17
+A-6957f7adea,prospect-a50ea426.example,United States,US,Robotics,1-10,,Tier 3 - SMB,PyTorch;Databricks;AWS;Snowflake,2026-03-02
+A-069018eb89,prospect-06cc41d3.example,Brazil,RoW,Autonomous Vehicles,51-200,25000000.0,Tier 2 - Mid-Market,ROS;Snowflake;AWS,2025-07-04
+A-a722130dc3,prospect-dd96d2e6.example,Germany,EMEA,Geospatial / Remote Sensing,51-200,25000000.0,Tier 2 - Mid-Market,GCP;OpenCV;AWS,2025-11-18
+A-4b09ce9a54,prospect-b8e15da3.example,Germany,EMEA,Media & Entertainment,201-500,80000000.0,Tier 2 - Mid-Market,Databricks;Azure;Snowflake,2025-09-22
+A-52106c944c,prospect-7fc24bc6.example,United States,US,Geospatial / Remote Sensing,51-200,25000000.0,Tier 2 - Mid-Market,TensorFlow;NVIDIA;ROS;Snowflake,2025-12-29
+A-e2e202357b,prospect-bf5906b1.example,United States,US,Sports Analytics,501-1000,200000000.0,Tier 2 - Mid-Market,NVIDIA;PyTorch;Azure,2025-04-10
+A-b6956efe3c,prospect-6778a29e.example,United States,US,Agritech,1001-5000,600000000.0,Tier 1 - Enterprise,ROS;GCP;NVIDIA,2025-12-08
+A-637249728c,prospect-cb411437.example,India,APAC,Generative AI,11-50,5000000.0,Tier 3 - SMB,TensorFlow;GCP,2025-11-16
+A-60d23fa726,prospect-9f6449c1.example,Germany,EMEA,Autonomous Vehicles,11-50,5000000.0,Tier 3 - SMB,GCP;Databricks;ROS,2025-08-02
+A-3111d092c7,prospect-3e46ec66.example,Germany,EMEA,Geospatial / Remote Sensing,11-50,5000000.0,Tier 3 - SMB,AWS;PyTorch,2025-10-05
+A-9b98e5f87c,prospect-0b2e86dc.example,United States,US,Logistics,11-50,5000000.0,Tier 3 - SMB,Databricks;AWS,2025-06-11
+A-0e1fb6d749,prospect-8de1e32c.example,Brazil,RoW,Geospatial / Remote Sensing,51-200,25000000.0,Tier 2 - Mid-Market,NVIDIA;PyTorch,2026-03-15
+A-aefc6ac439,prospect-63d1e708.example,India,APAC,Security / Defense,1001-5000,600000000.0,Tier 2 - Mid-Market,PyTorch;GCP;Snowflake,2025-06-06
+A-7c354ea6b5,prospect-b108e071.example,United States,US,Healthcare AI,1-10,,Out-of-ICP,OpenCV;PyTorch,2026-02-26
+A-2dce733b87,prospect-c392e98e.example,United States,US,Security / Defense,1-10,,Out-of-ICP,OpenCV;NVIDIA;TensorFlow;AWS,2025-09-08
+A-0555b75b18,prospect-772ef347.example,United States,US,Sports Analytics,11-50,5000000.0,Tier 3 - SMB,PyTorch;NVIDIA;Databricks,2026-01-01
+A-a3731fae65,prospect-3a128393.example,United States,US,Autonomous Vehicles,201-500,80000000.0,Tier 2 - Mid-Market,OpenCV;TensorFlow;NVIDIA;GCP,2025-04-07
+A-a21fd97cb0,prospect-25f17c0a.example,United States,US,Autonomous Vehicles,51-200,25000000.0,Tier 3 - SMB,PyTorch;Azure,2025-01-18
+A-783d9b9f21,prospect-fa3346fe.example,United States,US,Sports Analytics,1-10,,Out-of-ICP,OpenCV;ROS,2025-11-23
+A-048851c302,prospect-692ead82.example,United States,US,Retail / E-commerce,1001-5000,600000000.0,Tier 1 - Enterprise,ROS;Azure;OpenCV;PyTorch,2026-01-18
+A-4d54584184,prospect-c1194934.example,Germany,EMEA,Security / Defense,201-500,80000000.0,Tier 2 - Mid-Market,Azure;Databricks;Snowflake;OpenCV,2025-04-07
+A-11f2f3a11b,prospect-5775682d.example,United States,US,Industrial Vision,1-10,,Out-of-ICP,GCP;PyTorch,2025-01-01
+A-a91103889c,prospect-ef175d39.example,United States,US,Logistics,51-200,25000000.0,Tier 2 - Mid-Market,OpenCV;NVIDIA;Snowflake,2025-08-04
+A-47f16ac6c8,prospect-45d1467f.example,United States,US,Research Lab,201-500,80000000.0,Tier 1 - Enterprise,AWS;Azure,2025-05-12
+A-51d4676c3d,prospect-ac38ded7.example,United States,US,Healthcare AI,11-50,5000000.0,Tier 3 - SMB,Databricks;Azure;PyTorch;ROS,2025-09-17
+A-4e4f3e6ff9,prospect-d4dbaf27.example,India,APAC,Autonomous Vehicles,1-10,,Tier 3 - SMB,TensorFlow;NVIDIA;GCP,2025-05-05
+A-2bf3db76d9,prospect-1d5ecdaa.example,United States,US,Retail / E-commerce,1-10,,Tier 3 - SMB,ROS;TensorFlow;Databricks,2025-03-23
+A-941342fcfe,prospect-7421a921.example,United States,US,Generative AI,1-10,,Tier 3 - SMB,GCP;AWS;Snowflake;TensorFlow,2025-10-10
+A-9561aab925,prospect-e08b58f1.example,Germany,EMEA,Logistics,501-1000,200000000.0,Tier 1 - Enterprise,NVIDIA;TensorFlow,2025-06-20
+A-e70135a872,prospect-01c8685a.example,United States,US,Security / Defense,1001-5000,600000000.0,Tier 1 - Enterprise,NVIDIA;OpenCV;Snowflake,2025-02-28
+A-43a210c004,prospect-2e5776fa.example,Germany,EMEA,Healthcare AI,1-10,,Out-of-ICP,PyTorch;Azure,2025-02-01
+A-f7e8ff5d67,prospect-29f52ef0.example,United States,US,Generative AI,11-50,5000000.0,Out-of-ICP,PyTorch;Azure;Snowflake;GCP,2025-06-10
+A-86ab1767ac,prospect-6e883f8e.example,United States,US,Security / Defense,1-10,,Tier 3 - SMB,Snowflake;ROS,2025-10-11
+A-95a9946b56,prospect-925d1a0e.example,India,APAC,Geospatial / Remote Sensing,1-10,,Tier 3 - SMB,TensorFlow;NVIDIA,2025-04-16
+A-5f3f1605e3,prospect-33e0eba6.example,Brazil,RoW,Generative AI,501-1000,200000000.0,Tier 2 - Mid-Market,PyTorch;Snowflake;NVIDIA;ROS,2025-04-15
+A-d71b03f1c5,prospect-7eb2bb5a.example,India,APAC,Sports Analytics,11-50,5000000.0,Tier 3 - SMB,TensorFlow;ROS;AWS,2026-03-15
+A-0684dd16f5,prospect-1aaa7449.example,United States,US,Retail / E-commerce,11-50,5000000.0,Out-of-ICP,Azure;NVIDIA;OpenCV;Snowflake,2025-08-16
+A-b8aa97f62b,prospect-e7c8c57b.example,United States,US,Healthcare AI,11-50,5000000.0,Tier 3 - SMB,AWS;OpenCV;GCP;TensorFlow,2025-07-07
+A-4e167cfb02,prospect-af9c5372.example,Germany,EMEA,AR/VR,51-200,25000000.0,Tier 2 - Mid-Market,TensorFlow;Snowflake;Databricks;Azure,2025-03-11
+A-ee6289f838,prospect-e2fec3ad.example,United States,US,Agritech,11-50,5000000.0,Out-of-ICP,Azure;TensorFlow;OpenCV;NVIDIA,2025-11-14
+A-7cd8633a24,prospect-310cef1a.example,United States,US,Agritech,201-500,80000000.0,Tier 1 - Enterprise,GCP;ROS;Snowflake;Databricks,2025-10-17
+A-33e24b14e2,prospect-8719e0ac.example,United States,US,Healthcare AI,1-10,,Tier 3 - SMB,PyTorch;Snowflake;NVIDIA;OpenCV,2025-03-28
+A-8cdb4fdb5a,prospect-bc9f57c8.example,United States,US,Generative AI,201-500,80000000.0,Tier 2 - Mid-Market,Databricks;Azure;AWS,2026-01-05
+A-1c1edc5720,prospect-d9adae25.example,India,APAC,Security / Defense,51-200,25000000.0,Tier 2 - Mid-Market,OpenCV;PyTorch;GCP;NVIDIA,2025-12-28
+A-0e265f9f28,prospect-825dd12f.example,United States,US,Retail / E-commerce,1-10,,Tier 3 - SMB,TensorFlow;Databricks;ROS,2025-02-25
+A-5c0d4ff74d,prospect-91422c28.example,Germany,EMEA,Research Lab,11-50,5000000.0,Out-of-ICP,PyTorch;TensorFlow;Snowflake,2025-04-23
+A-5a143f483b,prospect-e583e832.example,United States,US,Agritech,501-1000,200000000.0,Tier 1 - Enterprise,AWS;Snowflake;Databricks,2025-01-13
+A-7217ad9ab4,prospect-3d455e37.example,United States,US,Retail / E-commerce,1001-5000,600000000.0,Tier 1 - Enterprise,Azure;Databricks;AWS;OpenCV,2026-03-16
+A-f33cf638fe,prospect-c061da80.example,United States,US,Agritech,51-200,25000000.0,Tier 3 - SMB,PyTorch;GCP,2025-01-18
+A-f0cc1e7169,prospect-81ec1a50.example,United States,US,Geospatial / Remote Sensing,51-200,25000000.0,Tier 3 - SMB,PyTorch;OpenCV;Snowflake,2025-07-01
+A-3e75349456,prospect-04131da3.example,Brazil,RoW,Security / Defense,1001-5000,600000000.0,Tier 1 - Enterprise,NVIDIA;Databricks;OpenCV,2025-04-23
+A-5b8b53d11f,prospect-ec65fca3.example,India,APAC,Geospatial / Remote Sensing,51-200,25000000.0,Tier 2 - Mid-Market,GCP;ROS;OpenCV;AWS,2025-08-17
+A-0995964e22,prospect-03fc3ab5.example,India,APAC,Logistics,1-10,,Tier 3 - SMB,GCP;NVIDIA;AWS;OpenCV,2025-06-20
+A-f89f8c4601,prospect-c19b34b6.example,India,APAC,Agritech,1001-5000,600000000.0,Tier 2 - Mid-Market,OpenCV;NVIDIA;TensorFlow,2025-10-22
+A-44bca9e828,prospect-1dd3946e.example,Germany,EMEA,AR/VR,11-50,5000000.0,Out-of-ICP,GCP;Snowflake,2025-07-08
+A-a5c5d27291,prospect-25ab279f.example,India,APAC,AR/VR,51-200,25000000.0,Tier 3 - SMB,TensorFlow;Snowflake;AWS,2026-03-02
+A-6937db6ba1,prospect-b57a2038.example,United States,US,Geospatial / Remote Sensing,1-10,,Tier 3 - SMB,Databricks;Snowflake;AWS;ROS,2025-03-20
+A-9926025089,prospect-2f611707.example,United States,US,Sports Analytics,1-10,,Out-of-ICP,TensorFlow;AWS;Snowflake,2025-05-26
+A-e258f23db1,prospect-343278ec.example,United States,US,AR/VR,11-50,5000000.0,Tier 3 - SMB,OpenCV;Databricks,2026-02-11
+A-e94311b5f2,prospect-65386b1a.example,United States,US,Agritech,201-500,80000000.0,Tier 2 - Mid-Market,TensorFlow;ROS;Databricks;Azure,2025-07-01
+A-0d9588f059,prospect-1b4c45ee.example,United States,US,Healthcare AI,11-50,5000000.0,Tier 3 - SMB,NVIDIA;Databricks;Snowflake,2025-10-13
+A-03e90eb212,prospect-26f7eb16.example,United States,US,Geospatial / Remote Sensing,11-50,5000000.0,Tier 3 - SMB,Databricks;Snowflake;NVIDIA,2025-09-07
+A-71aa007ac1,prospect-5ca3b352.example,India,APAC,Logistics,1-10,,Tier 3 - SMB,AWS;NVIDIA,2025-12-20
+A-349a39bd6e,prospect-88ff3f5b.example,United States,US,Research Lab,51-200,25000000.0,Tier 3 - SMB,GCP;ROS,2025-11-10
+A-00c0a83295,prospect-87c3dd2e.example,United States,US,Research Lab,5000+,2000000000.0,Tier 1 - Enterprise,PyTorch;GCP;ROS;Databricks,2025-07-15
+A-f0b5ce9a69,prospect-2ddd85cf.example,United States,US,Robotics,11-50,5000000.0,Tier 3 - SMB,GCP;AWS,2025-11-19
+A-44d127e4fe,prospect-58d3e4c4.example,United States,US,Generative AI,51-200,25000000.0,Tier 2 - Mid-Market,PyTorch;Databricks;NVIDIA;Azure,2025-03-12
+A-7d9ad40bad,prospect-622b502a.example,India,APAC,Security / Defense,501-1000,200000000.0,Tier 1 - Enterprise,AWS;TensorFlow;ROS,2025-09-05
+A-0e03d68893,prospect-146855de.example,United States,US,AR/VR,51-200,25000000.0,Tier 2 - Mid-Market,ROS;GCP;NVIDIA,2025-05-26
+A-d1732b956c,prospect-e9c756b2.example,Brazil,RoW,AR/VR,1-10,,Out-of-ICP,NVIDIA;Azure;TensorFlow;ROS,2025-04-16
+A-0a2e62ce6f,prospect-ece29002.example,India,APAC,Generative AI,11-50,5000000.0,Tier 3 - SMB,TensorFlow;AWS,2025-09-20
+A-ff0cfbfd7d,prospect-1be70eca.example,United States,US,Autonomous Vehicles,11-50,5000000.0,Tier 3 - SMB,NVIDIA;AWS;Snowflake,2025-10-23
+A-9a9f2d4a5b,prospect-fc308a09.example,United States,US,Logistics,11-50,5000000.0,Tier 3 - SMB,PyTorch;TensorFlow,2025-03-11
+A-c037a218f1,prospect-8a10eb3c.example,India,APAC,Industrial Vision,11-50,5000000.0,Tier 3 - SMB,OpenCV;Snowflake;NVIDIA,2025-07-12
+A-e36d44ce6b,prospect-0e381604.example,Germany,EMEA,Geospatial / Remote Sensing,201-500,80000000.0,Tier 1 - Enterprise,Snowflake;ROS;Azure,2025-03-09
+A-5c744e1e0c,prospect-509b737f.example,Germany,EMEA,Sports Analytics,11-50,5000000.0,Tier 3 - SMB,OpenCV;TensorFlow;GCP,2025-11-01
+A-1c734f10e5,prospect-c276bd3b.example,India,APAC,Logistics,51-200,25000000.0,Tier 3 - SMB,GCP;Snowflake;Databricks;OpenCV,2025-02-21
+A-1fb06d97c6,prospect-0b4bbf8f.example,United States,US,Media & Entertainment,51-200,25000000.0,Tier 3 - SMB,NVIDIA;OpenCV,2026-01-05
+A-032f160db5,prospect-dd54c617.example,United States,US,AR/VR,11-50,5000000.0,Tier 3 - SMB,NVIDIA;OpenCV;GCP;AWS,2025-12-29
+A-ba0c0dbcaa,prospect-416187fc.example,United States,US,Security / Defense,501-1000,200000000.0,Tier 1 - Enterprise,NVIDIA;Azure;PyTorch;Databricks,2025-10-12
+A-394eafdeea,prospect-2fef78a7.example,India,APAC,Robotics,51-200,25000000.0,Tier 2 - Mid-Market,GCP;TensorFlow;ROS;NVIDIA,2026-02-09
+A-5b018f2b45,prospect-3d196899.example,Germany,EMEA,Research Lab,11-50,5000000.0,Tier 3 - SMB,Databricks;ROS;Azure;GCP,2025-11-30
+A-80e3cfbe38,prospect-e8dd5f16.example,United States,US,AR/VR,201-500,80000000.0,Tier 2 - Mid-Market,ROS;Azure;Databricks,2025-01-09
+A-988e64441e,prospect-f24a0b5b.example,United States,US,Robotics,51-200,25000000.0,Tier 2 - Mid-Market,PyTorch;ROS,2025-09-08
+A-3c4ae73b9d,prospect-6a206b5f.example,United States,US,Agritech,51-200,25000000.0,Tier 2 - Mid-Market,ROS;GCP;Azure;Snowflake,2026-03-07
+A-4c6d5e4416,prospect-99c18743.example,United States,US,Logistics,51-200,25000000.0,Tier 2 - Mid-Market,PyTorch;Azure;Snowflake,2025-11-28
+A-bb2dd08b7a,prospect-f72f55da.example,Germany,EMEA,Agritech,51-200,25000000.0,Tier 2 - Mid-Market,GCP;ROS;Databricks,2025-10-25
+A-55b7e6f224,prospect-d3b2d63a.example,Germany,EMEA,Industrial Vision,201-500,80000000.0,Tier 2 - Mid-Market,Azure;GCP;Databricks,2026-03-11
+A-8b21e0c849,prospect-97b16ba1.example,India,APAC,Healthcare AI,1-10,,Tier 3 - SMB,Snowflake;NVIDIA;TensorFlow;ROS,2025-07-03
+A-6adbdaf51d,prospect-2119e16b.example,United States,US,Media & Entertainment,11-50,5000000.0,Tier 3 - SMB,TensorFlow;GCP,2025-06-28
+A-c7d07c7d36,prospect-6f9f80d2.example,United States,US,Logistics,1-10,,Tier 3 - SMB,Snowflake;TensorFlow;GCP,2025-07-17
+A-ec9051285a,prospect-c00340e2.example,Germany,EMEA,Autonomous Vehicles,201-500,80000000.0,Tier 2 - Mid-Market,PyTorch;Azure,2025-05-08
+A-f29ac94130,prospect-3b52c57b.example,Germany,EMEA,Industrial Vision,11-50,5000000.0,Tier 3 - SMB,GCP;PyTorch;NVIDIA;TensorFlow,2025-01-20
+A-b1f7d16f99,prospect-d33ff405.example,Germany,EMEA,Retail / E-commerce,1001-5000,600000000.0,Tier 1 - Enterprise,TensorFlow;ROS;OpenCV;AWS,2026-02-15
+A-61b4657211,prospect-ed7fd773.example,India,APAC,Autonomous Vehicles,51-200,25000000.0,Tier 3 - SMB,AWS;Databricks;OpenCV,2026-02-26
+A-c8e1667e8a,prospect-590a1206.example,United States,US,Geospatial / Remote Sensing,501-1000,200000000.0,Tier 2 - Mid-Market,TensorFlow;ROS,2025-11-24
+A-e7daf6d6f2,prospect-bfe4c620.example,United States,US,Security / Defense,5000+,2000000000.0,Tier 1 - Enterprise,TensorFlow;NVIDIA;ROS,2025-03-06
+A-69cbccb74e,prospect-0a6500c7.example,United States,US,Logistics,501-1000,200000000.0,Tier 2 - Mid-Market,NVIDIA;TensorFlow,2025-07-01
+A-a0f37d9a48,prospect-e03ac4de.example,United States,US,Retail / E-commerce,501-1000,200000000.0,Tier 1 - Enterprise,OpenCV;PyTorch;Databricks;Azure,2025-08-29
+A-45644bbd3e,prospect-bcc0875c.example,United States,US,Retail / E-commerce,11-50,5000000.0,Tier 3 - SMB,OpenCV;NVIDIA;AWS,2026-01-04
+A-69ba8ec8e3,prospect-9aa37f88.example,United States,US,Industrial Vision,51-200,25000000.0,Tier 3 - SMB,NVIDIA;ROS;Databricks,2025-01-24
+A-be1ec2508b,prospect-e205731a.example,Germany,EMEA,Generative AI,11-50,5000000.0,Tier 3 - SMB,Azure;ROS;TensorFlow;OpenCV,2026-01-19
+A-7d4dccdc3a,prospect-6aa40d27.example,United States,US,Healthcare AI,1-10,,Out-of-ICP,OpenCV;Databricks;ROS,2026-03-07
+A-257f09e60d,prospect-d120e0fd.example,United States,US,Logistics,51-200,25000000.0,Tier 3 - SMB,OpenCV;Databricks,2025-03-24
+A-f4f035a1bc,prospect-e8abbdf8.example,India,APAC,Generative AI,51-200,25000000.0,Tier 2 - Mid-Market,NVIDIA;ROS,2025-11-15
+A-8758896c5c,prospect-f4f8bf13.example,United States,US,Industrial Vision,11-50,5000000.0,Out-of-ICP,AWS;Databricks;OpenCV;Snowflake,2025-07-04
+A-340a9b0223,prospect-8fa495fb.example,United States,US,Geospatial / Remote Sensing,51-200,25000000.0,Tier 2 - Mid-Market,ROS;GCP,2026-03-15
+A-40c306246c,prospect-a60ef9c9.example,Germany,EMEA,Research Lab,501-1000,200000000.0,Tier 2 - Mid-Market,GCP;Databricks,2025-11-12
+A-3bda2d3c68,prospect-d6c2a13c.example,United States,US,AR/VR,51-200,25000000.0,Tier 3 - SMB,OpenCV;GCP;TensorFlow,2025-04-09
+A-bb5914f64b,prospect-ec77a041.example,United States,US,AR/VR,201-500,80000000.0,Tier 2 - Mid-Market,TensorFlow;NVIDIA,2025-03-03
+A-98c5fd5674,prospect-2aa293f4.example,United States,US,Healthcare AI,501-1000,200000000.0,Tier 1 - Enterprise,Databricks;Azure,2025-10-13
+A-ba39b14ef6,prospect-fcf95153.example,United States,US,Geospatial / Remote Sensing,5000+,2000000000.0,Tier 1 - Enterprise,Databricks;PyTorch;GCP,2025-01-22
+A-b142804f40,prospect-d54ca7b6.example,India,APAC,Sports Analytics,51-200,25000000.0,Tier 3 - SMB,NVIDIA;Databricks;GCP,2025-07-31
+A-27d22f4178,prospect-8bbf767a.example,India,APAC,Healthcare AI,501-1000,200000000.0,Tier 2 - Mid-Market,Azure;NVIDIA,2025-05-06
+A-54667dd7df,prospect-50a75760.example,Germany,EMEA,Logistics,5000+,2000000000.0,Tier 2 - Mid-Market,GCP;PyTorch;AWS,2026-02-17
+A-16435400cf,prospect-c3ee49c1.example,India,APAC,Logistics,1001-5000,600000000.0,Tier 1 - Enterprise,Databricks;AWS;NVIDIA;GCP,2026-03-01
+A-938358f1e6,prospect-f9884b41.example,India,APAC,Robotics,1-10,,Tier 3 - SMB,AWS;Azure;ROS;PyTorch,2025-02-11
+A-0e4fb153f1,prospect-78c8a682.example,United States,US,Generative AI,11-50,5000000.0,Tier 3 - SMB,Databricks;ROS;Snowflake;Azure,2025-04-08
+A-c352d6dbc4,prospect-907f1a30.example,India,APAC,Sports Analytics,11-50,5000000.0,Out-of-ICP,Databricks;TensorFlow;GCP;NVIDIA,2025-01-31
+A-1868edb886,prospect-15c73cb5.example,United States,US,AR/VR,1-10,,Tier 3 - SMB,TensorFlow;Databricks,2025-06-07
+A-b7998ab272,prospect-c01a6582.example,India,APAC,Retail / E-commerce,51-200,25000000.0,Tier 3 - SMB,OpenCV;NVIDIA;GCP,2025-04-22
+A-bb89c4a40b,prospect-21ae989a.example,India,APAC,Generative AI,201-500,80000000.0,Tier 2 - Mid-Market,PyTorch;OpenCV,2026-02-06
+A-11456e2215,prospect-ea8317f8.example,United States,US,Media & Entertainment,501-1000,200000000.0,Tier 1 - Enterprise,ROS;OpenCV;Databricks;PyTorch,2025-09-04
+A-ca5b33c51a,prospect-c9726f74.example,United States,US,Logistics,1-10,,Tier 3 - SMB,PyTorch;AWS;Snowflake,2025-05-02
+A-1be32e7c4f,prospect-c6c75227.example,United States,US,Security / Defense,501-1000,200000000.0,Tier 2 - Mid-Market,PyTorch;Azure;AWS,2025-09-30
+A-a0b4a02b32,prospect-8775a94f.example,United States,US,Geospatial / Remote Sensing,51-200,25000000.0,Tier 2 - Mid-Market,ROS;Azure;PyTorch,2025-10-21
+A-6fd7d0a558,prospect-b4fd1318.example,India,APAC,Autonomous Vehicles,201-500,80000000.0,Tier 2 - Mid-Market,GCP;ROS;OpenCV;TensorFlow,2026-02-02
+A-a47ea1f071,prospect-9b305da4.example,India,APAC,Healthcare AI,1001-5000,600000000.0,Tier 1 - Enterprise,TensorFlow;NVIDIA;OpenCV,2025-07-26
+A-430b96d6df,prospect-0e4607c2.example,United States,US,Logistics,51-200,25000000.0,Tier 2 - Mid-Market,ROS;Databricks,2025-04-20
+A-fe14f594a6,prospect-76cfc1b5.example,United States,US,Generative AI,11-50,5000000.0,Tier 3 - SMB,AWS;Snowflake,2026-03-16
+A-fda8b3c096,prospect-5798b692.example,United States,US,Sports Analytics,501-1000,200000000.0,Tier 2 - Mid-Market,Azure;ROS,2025-10-05
+A-20d5562a9c,prospect-dc91441b.example,United States,US,Security / Defense,11-50,5000000.0,Tier 3 - SMB,ROS;TensorFlow;GCP,2025-02-25
+A-238d717b93,prospect-34552f02.example,United States,US,Generative AI,1-10,,Tier 3 - SMB,Azure;NVIDIA;Snowflake;PyTorch,2026-01-10
+A-05119b879c,prospect-ca2b4c98.example,United States,US,Autonomous Vehicles,501-1000,200000000.0,Tier 2 - Mid-Market,Databricks;PyTorch;NVIDIA,2026-02-07
+A-338397a141,prospect-f89c2a92.example,India,APAC,Security / Defense,11-50,5000000.0,Tier 3 - SMB,TensorFlow;AWS;OpenCV,2025-02-26
+A-3146984e32,prospect-4d0b2c4b.example,United States,US,Media & Entertainment,201-500,80000000.0,Tier 2 - Mid-Market,Azure;GCP;AWS;TensorFlow,2026-03-04
+A-c3b6fcded6,prospect-9d023056.example,United States,US,Autonomous Vehicles,11-50,5000000.0,Tier 3 - SMB,Azure;Databricks;NVIDIA;GCP,2025-10-18
+A-52e35a57fc,prospect-46d35df9.example,Germany,EMEA,Industrial Vision,501-1000,200000000.0,Tier 2 - Mid-Market,Databricks;Azure;AWS;PyTorch,2025-04-24
+A-8e43aae063,prospect-d8d4e298.example,United States,US,Agritech,1-10,,Out-of-ICP,TensorFlow;Snowflake,2026-01-16
+A-e24e62e046,prospect-9465e8be.example,Brazil,RoW,Industrial Vision,5000+,2000000000.0,Tier 1 - Enterprise,ROS;Azure,2026-01-20
+A-53adb16782,prospect-7fe24189.example,Brazil,RoW,AR/VR,201-500,80000000.0,Tier 1 - Enterprise,Snowflake;AWS;GCP,2025-11-04
+A-68ead19e1e,prospect-60362a7d.example,United States,US,Generative AI,1-10,,Out-of-ICP,GCP;TensorFlow;Azure;AWS,2025-12-07
+A-41acc030ad,prospect-189bc305.example,United States,US,Logistics,51-200,25000000.0,Tier 2 - Mid-Market,TensorFlow;Azure;GCP;Databricks,2025-07-17
+A-06f924dae1,prospect-108a2f86.example,United States,US,Logistics,5000+,2000000000.0,Tier 1 - Enterprise,Databricks;Snowflake,2026-02-25
+A-bb554a8b3c,prospect-fd14416f.example,United States,US,Logistics,51-200,25000000.0,Tier 3 - SMB,TensorFlow;AWS;ROS,2025-11-17
+A-52d9c5fc19,prospect-d37535b9.example,United States,US,Agritech,1-10,,Tier 3 - SMB,ROS;AWS;GCP;PyTorch,2025-06-28
+A-0a6a1e3d62,prospect-622544f3.example,Germany,EMEA,Industrial Vision,51-200,25000000.0,Tier 2 - Mid-Market,NVIDIA;Databricks;Snowflake,2026-01-20
+A-180d99f496,prospect-5461fc4f.example,United States,US,Agritech,51-200,25000000.0,Tier 2 - Mid-Market,Databricks;AWS,2025-08-07
+A-5617a9ac8a,prospect-d8525ae6.example,United States,US,Research Lab,201-500,80000000.0,Tier 1 - Enterprise,OpenCV;Databricks,2025-10-04
+A-20a760e4cd,prospect-db9a99db.example,United States,US,Generative AI,201-500,80000000.0,Tier 2 - Mid-Market,AWS;Databricks;ROS;PyTorch,2026-03-13
+A-acc7339d36,prospect-e27ad9d2.example,India,APAC,Agritech,11-50,5000000.0,Tier 3 - SMB,NVIDIA;Azure;TensorFlow;Databricks,2025-01-16
+A-4d4575f51a,prospect-70e0ccb9.example,United States,US,Retail / E-commerce,1-10,,Out-of-ICP,PyTorch;NVIDIA;ROS,2026-01-14
+A-ad3b934127,prospect-96c6974a.example,United States,US,Healthcare AI,51-200,25000000.0,Tier 2 - Mid-Market,Snowflake;TensorFlow,2025-03-02
+A-9f8d5f84a1,prospect-0f2ed7ab.example,United States,US,Healthcare AI,11-50,5000000.0,Tier 3 - SMB,ROS;Azure;TensorFlow,2025-02-23
+A-fe1a57eff1,prospect-26b92421.example,Brazil,RoW,Retail / E-commerce,1-10,,Tier 3 - SMB,Snowflake;TensorFlow,2025-06-17
+A-6ac7671fc3,prospect-16e258e6.example,United States,US,Security / Defense,1001-5000,600000000.0,Tier 1 - Enterprise,OpenCV;Azure;AWS,2025-01-26
+A-902222ac87,prospect-544b152a.example,Germany,EMEA,Robotics,201-500,80000000.0,Tier 2 - Mid-Market,AWS;Azure,2025-12-02
+A-bb5f4276bf,prospect-536995da.example,Germany,EMEA,Security / Defense,201-500,80000000.0,Tier 1 - Enterprise,Azure;GCP;AWS,2025-03-06
+A-b5548d4c23,prospect-de0b776c.example,United States,US,Autonomous Vehicles,501-1000,200000000.0,Tier 1 - Enterprise,Snowflake;AWS,2025-04-10
+A-f24ee5c324,prospect-4e8dff7a.example,Germany,EMEA,Sports Analytics,51-200,25000000.0,Tier 2 - Mid-Market,GCP;Databricks,2025-03-15
+A-c29560582d,prospect-6a3ae873.example,United States,US,Autonomous Vehicles,501-1000,200000000.0,Tier 2 - Mid-Market,TensorFlow;Azure;OpenCV;Snowflake,2025-07-11
+A-3da8cfb02f,prospect-6929b941.example,Germany,EMEA,Agritech,51-200,25000000.0,Tier 3 - SMB,OpenCV;GCP;ROS;PyTorch,2025-06-20
+A-afc3eb5c50,prospect-aa0c32df.example,Germany,EMEA,Industrial Vision,1-10,,Tier 3 - SMB,GCP;Databricks;ROS,2025-09-30
+A-1276682176,prospect-666323f5.example,United States,US,Industrial Vision,11-50,5000000.0,Out-of-ICP,OpenCV;Snowflake;AWS,2026-01-12
+A-0446773fa3,prospect-850445ee.example,United States,US,Healthcare AI,51-200,25000000.0,Tier 3 - SMB,Snowflake;TensorFlow;GCP;OpenCV,2025-07-06
+A-f8b18e85ab,prospect-8c011f5c.example,India,APAC,Geospatial / Remote Sensing,201-500,80000000.0,Tier 2 - Mid-Market,ROS;OpenCV;Snowflake;Databricks,2025-01-23
+A-e976f7baa1,prospect-e7a3b88e.example,United States,US,Security / Defense,1-10,,Out-of-ICP,GCP;NVIDIA;OpenCV,2026-01-26
+A-deca5a3b65,prospect-0c3297a9.example,United States,US,Research Lab,1-10,,Tier 3 - SMB,Snowflake;ROS;TensorFlow;GCP,2026-03-04
+A-cc4c538b19,prospect-66b78cf8.example,United States,US,Generative AI,11-50,5000000.0,Tier 3 - SMB,NVIDIA;AWS;Azure;GCP,2025-06-30
+A-b8cbe05755,prospect-91636670.example,Germany,EMEA,AR/VR,11-50,5000000.0,Tier 3 - SMB,ROS;Snowflake;AWS,2025-11-23
+A-5a46220d3e,prospect-2bf3e0fd.example,Germany,EMEA,Media & Entertainment,201-500,80000000.0,Tier 1 - Enterprise,TensorFlow;AWS;Snowflake;GCP,2025-04-18
+A-e6186af7e5,prospect-b683030e.example,United States,US,Industrial Vision,11-50,5000000.0,Tier 3 - SMB,NVIDIA;TensorFlow;AWS;Databricks,2025-12-01
+A-093e4055a1,prospect-77fce120.example,United States,US,Generative AI,51-200,25000000.0,Tier 3 - SMB,ROS;GCP,2025-06-11
+A-40013017c4,prospect-b884b9d8.example,United States,US,Media & Entertainment,51-200,25000000.0,Tier 2 - Mid-Market,TensorFlow;GCP,2025-10-29
+A-c414ee7967,prospect-01c485e9.example,Germany,EMEA,Generative AI,51-200,25000000.0,Tier 2 - Mid-Market,ROS;Azure,2025-07-25
+A-99ab67ef30,prospect-32680c24.example,United States,US,Agritech,501-1000,200000000.0,Tier 2 - Mid-Market,TensorFlow;Snowflake;OpenCV;Databricks,2025-03-19
+A-28c808e5b8,prospect-92b45e63.example,Germany,EMEA,Media & Entertainment,11-50,5000000.0,Out-of-ICP,OpenCV;Snowflake,2025-01-16
+A-7aaee3f971,prospect-ed9d7494.example,United States,US,AR/VR,201-500,80000000.0,Tier 1 - Enterprise,TensorFlow;GCP;NVIDIA;OpenCV,2025-11-23
+A-5c5ee5e2e0,prospect-d65ca07c.example,India,APAC,Generative AI,11-50,5000000.0,Tier 3 - SMB,TensorFlow;Databricks;OpenCV,2025-04-06
+A-12e0047415,prospect-7579cfb3.example,United States,US,Retail / E-commerce,11-50,5000000.0,Tier 3 - SMB,OpenCV;Databricks;TensorFlow,2025-05-27
+A-14da208e82,prospect-6061b85e.example,United States,US,AR/VR,1001-5000,600000000.0,Tier 1 - Enterprise,Azure;ROS;PyTorch,2025-01-02
+A-523a41dff7,prospect-ff6a3987.example,United States,US,Media & Entertainment,1-10,,Tier 3 - SMB,Databricks;NVIDIA,2025-01-10
+A-ddc2af3ef6,prospect-f94d0bb1.example,India,APAC,AR/VR,1-10,,Out-of-ICP,OpenCV;Snowflake;Azure,2026-03-10
+A-b983e6c78a,prospect-9deeaf60.example,India,APAC,Generative AI,201-500,80000000.0,Tier 2 - Mid-Market,AWS;NVIDIA,2025-05-05
+A-532b2a055a,prospect-ebeb9b1e.example,United States,US,Robotics,1-10,,Tier 3 - SMB,OpenCV;AWS;NVIDIA,2025-03-22
+A-2eb7759785,prospect-2c316dc6.example,Germany,EMEA,Generative AI,501-1000,200000000.0,Tier 2 - Mid-Market,Databricks;Snowflake;Azure;OpenCV,2025-05-20
+A-81f1800105,prospect-babbb47b.example,India,APAC,Generative AI,11-50,5000000.0,Tier 3 - SMB,Azure;AWS;TensorFlow,2025-11-22
+A-141e22e4a7,prospect-185463c6.example,Germany,EMEA,Agritech,1001-5000,600000000.0,Tier 1 - Enterprise,PyTorch;Azure;TensorFlow;Databricks,2025-05-30
+A-d4de3d213c,prospect-34e8f879.example,United States,US,Security / Defense,201-500,80000000.0,Tier 2 - Mid-Market,OpenCV;PyTorch;AWS,2025-10-15
+A-0edaed14b4,prospect-e1d1f723.example,United States,US,Retail / E-commerce,51-200,25000000.0,Tier 2 - Mid-Market,Snowflake;GCP,2025-12-27
+A-517615e144,prospect-d7b38464.example,United States,US,Research Lab,1001-5000,600000000.0,Tier 1 - Enterprise,OpenCV;Databricks,2025-12-06
+A-8234c9eede,prospect-d997edec.example,India,APAC,Industrial Vision,11-50,5000000.0,Tier 3 - SMB,Snowflake;TensorFlow;AWS,2025-05-09
+A-1977122802,prospect-9b43bae4.example,India,APAC,Autonomous Vehicles,1001-5000,600000000.0,Tier 1 - Enterprise,Snowflake;ROS,2026-03-14
+A-986a26bbf4,prospect-b07d80a1.example,Germany,EMEA,Security / Defense,1-10,,Tier 3 - SMB,Databricks;Snowflake;PyTorch,2025-08-27
+A-7c83c54eb8,prospect-a0572555.example,United States,US,Autonomous Vehicles,51-200,25000000.0,Tier 2 - Mid-Market,PyTorch;Databricks;TensorFlow;ROS,2025-02-27
+A-a6ae0ecc28,prospect-bc3401c4.example,United States,US,Agritech,11-50,5000000.0,Tier 3 - SMB,AWS;OpenCV,2025-07-17
+A-9c56652648,prospect-1352e9fa.example,Germany,EMEA,Retail / E-commerce,51-200,25000000.0,Tier 2 - Mid-Market,AWS;OpenCV;ROS;Snowflake,2025-07-30
+A-ece5f9ba33,prospect-97e5a1c6.example,India,APAC,Logistics,1-10,,Out-of-ICP,OpenCV;AWS;TensorFlow;Snowflake,2026-02-06
+A-76a6409600,prospect-3c7488c9.example,India,APAC,Generative AI,501-1000,200000000.0,Tier 1 - Enterprise,ROS;Databricks;GCP;PyTorch,2026-01-25
+A-d8d1e7d623,prospect-0f42cf4c.example,India,APAC,Logistics,501-1000,200000000.0,Tier 2 - Mid-Market,PyTorch;Azure,2025-02-14
+A-737a52733a,prospect-866edc0b.example,Germany,EMEA,Logistics,1001-5000,600000000.0,Tier 2 - Mid-Market,PyTorch;NVIDIA,2025-04-07
+A-de473347aa,prospect-a9d9ef1a.example,United States,US,Sports Analytics,1-10,,Tier 3 - SMB,Snowflake;GCP,2025-10-06
+A-1aa5ce3701,prospect-a2ff710e.example,United States,US,Healthcare AI,51-200,25000000.0,Tier 3 - SMB,ROS;OpenCV;TensorFlow,2025-01-23
+A-7a61a5be73,prospect-f450d5c7.example,India,APAC,Logistics,51-200,25000000.0,Tier 2 - Mid-Market,ROS;NVIDIA;PyTorch,2026-02-14
+A-2a89bb6b7d,prospect-7f909cf8.example,Germany,EMEA,Industrial Vision,11-50,5000000.0,Tier 3 - SMB,AWS;ROS;PyTorch,2026-01-26
+A-611d298bbc,prospect-8c9557ae.example,United States,US,Robotics,11-50,5000000.0,Out-of-ICP,PyTorch;OpenCV;AWS;TensorFlow,2025-12-01
+A-fed57ce4eb,prospect-9e9cd8c5.example,United States,US,Healthcare AI,11-50,5000000.0,Tier 3 - SMB,PyTorch;NVIDIA;GCP,2025-02-13
+A-785e7f8e4d,prospect-9dd45b29.example,Germany,EMEA,Agritech,201-500,80000000.0,Tier 2 - Mid-Market,Databricks;AWS;OpenCV,2025-01-27
+A-958355981f,prospect-125df4aa.example,United States,US,Security / Defense,51-200,25000000.0,Tier 3 - SMB,Databricks;Snowflake;OpenCV;ROS,2025-10-09
+A-2a882693bb,prospect-e6ad0064.example,United States,US,Robotics,11-50,5000000.0,Tier 3 - SMB,TensorFlow;Snowflake;GCP,2025-04-07
+A-ded66ac06d,prospect-3658d5d6.example,United States,US,AR/VR,1-10,,Tier 3 - SMB,Azure;OpenCV;PyTorch;Databricks,2025-02-05
+A-4df829a21d,prospect-247e9c46.example,Germany,EMEA,Media & Entertainment,1-10,,Tier 3 - SMB,PyTorch;AWS;GCP;Databricks,2025-04-19
+A-f280d22cc6,prospect-b657c353.example,Germany,EMEA,Sports Analytics,1-10,,Out-of-ICP,Snowflake;ROS;GCP;PyTorch,2025-02-24
+A-e71f4b5f6a,prospect-c506b09d.example,United States,US,Robotics,5000+,2000000000.0,Tier 1 - Enterprise,TensorFlow;AWS;ROS;Databricks,2025-07-11
+A-9f8dcc33e4,prospect-f9f07317.example,Germany,EMEA,Research Lab,1-10,,Out-of-ICP,ROS;Azure,2025-08-07
+A-642d5312e1,prospect-39503fad.example,United States,US,Logistics,1-10,,Out-of-ICP,Azure;OpenCV,2025-07-04
+A-ffe52a78be,prospect-277b405f.example,United States,US,Agritech,11-50,5000000.0,Tier 3 - SMB,NVIDIA;PyTorch;GCP,2025-03-10
+A-d7654d70e5,prospect-8bbe99d0.example,Germany,EMEA,Geospatial / Remote Sensing,501-1000,200000000.0,Tier 2 - Mid-Market,ROS;Databricks;OpenCV;PyTorch,2025-11-13
+A-0364423f1f,prospect-9b796c50.example,Germany,EMEA,Media & Entertainment,5000+,2000000000.0,Tier 2 - Mid-Market,Databricks;GCP,2025-05-10
+A-a594717888,prospect-60fd1127.example,India,APAC,Autonomous Vehicles,201-500,80000000.0,Tier 2 - Mid-Market,NVIDIA;AWS;PyTorch,2025-02-24
+A-a48bd8ab96,prospect-631d1db1.example,Germany,EMEA,Industrial Vision,201-500,80000000.0,Tier 1 - Enterprise,TensorFlow;PyTorch;ROS,2026-01-13
+A-286ad9ac14,prospect-0bd2a686.example,Germany,EMEA,Autonomous Vehicles,51-200,25000000.0,Tier 3 - SMB,NVIDIA;Snowflake;Azure,2025-04-07
+A-4eb6da9192,prospect-2f18b9bd.example,United States,US,Robotics,1-10,,Tier 3 - SMB,NVIDIA;Azure;TensorFlow;AWS,2025-12-02
+A-ee199e602b,prospect-85beea00.example,United States,US,Autonomous Vehicles,1001-5000,600000000.0,Tier 1 - Enterprise,Azure;NVIDIA;ROS;OpenCV,2025-03-28
+A-7dcfae3acc,prospect-d30ef743.example,United States,US,Research Lab,201-500,80000000.0,Tier 2 - Mid-Market,ROS;AWS;GCP;OpenCV,2025-10-21
+A-185bf391ad,prospect-eb2e5d14.example,United States,US,Agritech,51-200,25000000.0,Tier 2 - Mid-Market,OpenCV;NVIDIA;TensorFlow,2025-04-29
+A-8a97e92ec0,prospect-609d2de0.example,Brazil,RoW,AR/VR,201-500,80000000.0,Tier 2 - Mid-Market,Azure;ROS;AWS;GCP,2025-07-27
+A-d616a57dd8,prospect-6d083e4c.example,United States,US,Security / Defense,201-500,80000000.0,Tier 2 - Mid-Market,Azure;AWS;NVIDIA;OpenCV,2025-11-30
+A-c895199712,prospect-52992721.example,India,APAC,Industrial Vision,51-200,25000000.0,Tier 2 - Mid-Market,Snowflake;TensorFlow,2026-02-17
+A-599240f879,prospect-2d11221c.example,Germany,EMEA,Research Lab,5000+,2000000000.0,Tier 1 - Enterprise,AWS;Snowflake;TensorFlow,2025-06-03
+A-79c856bd1c,prospect-78c7928a.example,India,APAC,Research Lab,1001-5000,600000000.0,Tier 1 - Enterprise,AWS;GCP;NVIDIA;Databricks,2025-02-04
+A-762a1999fa,prospect-a70c2153.example,United States,US,Autonomous Vehicles,51-200,25000000.0,Tier 2 - Mid-Market,GCP;ROS;TensorFlow;Azure,2025-03-20
+A-70f8a0c944,prospect-32e69334.example,Germany,EMEA,Logistics,201-500,80000000.0,Tier 2 - Mid-Market,TensorFlow;GCP;NVIDIA,2025-03-08
+A-7f8fe0ab7c,prospect-b54f041f.example,United States,US,Autonomous Vehicles,1-10,,Out-of-ICP,TensorFlow;AWS;NVIDIA;Databricks,2025-12-09
+A-4456aebc5f,prospect-f2e40015.example,United States,US,Robotics,201-500,80000000.0,Tier 2 - Mid-Market,Snowflake;OpenCV;TensorFlow;Azure,2026-02-17
+A-0fc882caab,prospect-34177049.example,Germany,EMEA,Security / Defense,1-10,,Out-of-ICP,Snowflake;TensorFlow;PyTorch,2025-02-03
+A-8ea688fd28,prospect-d3ca2f7b.example,United States,US,Healthcare AI,51-200,25000000.0,Tier 3 - SMB,NVIDIA;Snowflake;AWS,2025-04-07
+A-db0115ba04,prospect-97509dc4.example,United States,US,Autonomous Vehicles,5000+,2000000000.0,Tier 1 - Enterprise,GCP;NVIDIA;OpenCV;TensorFlow,2025-06-18
+A-3b9a0db6da,prospect-6a56b810.example,Germany,EMEA,Agritech,51-200,25000000.0,Tier 2 - Mid-Market,NVIDIA;AWS;GCP;TensorFlow,2025-06-18
+A-4264c8f61b,prospect-f24746a8.example,United States,US,Geospatial / Remote Sensing,51-200,25000000.0,Tier 2 - Mid-Market,Snowflake;Databricks;GCP;TensorFlow,2025-05-31
+A-39c1bf702c,prospect-09d07399.example,India,APAC,Industrial Vision,11-50,5000000.0,Tier 3 - SMB,Databricks;OpenCV,2025-03-12
+A-f280420525,prospect-4d8b9595.example,Brazil,RoW,Generative AI,1-10,,Out-of-ICP,GCP;AWS;Snowflake;Databricks,2025-01-03
+A-a4482ed5c9,prospect-7462490c.example,India,APAC,Autonomous Vehicles,201-500,80000000.0,Tier 2 - Mid-Market,AWS;PyTorch;NVIDIA;TensorFlow,2025-11-10
+A-47efa4a7ef,prospect-4cc7a567.example,United States,US,Agritech,1-10,,Out-of-ICP,Databricks;PyTorch;OpenCV;GCP,2025-02-01
+A-0a22387ec8,prospect-3f926231.example,United States,US,Agritech,1-10,,Tier 3 - SMB,Snowflake;Azure;NVIDIA,2025-10-14
+A-374edac337,prospect-9725de14.example,India,APAC,Industrial Vision,11-50,5000000.0,Out-of-ICP,Databricks;Azure;PyTorch,2025-03-23
+A-bd5567fa4a,prospect-9c6f60a7.example,United States,US,Healthcare AI,201-500,80000000.0,Tier 1 - Enterprise,Azure;NVIDIA;Databricks;PyTorch,2025-02-12
+A-538f55cace,prospect-28223ca9.example,Brazil,RoW,Agritech,201-500,80000000.0,Tier 2 - Mid-Market,NVIDIA;Snowflake,2026-01-26
+A-1c1d4a6d53,prospect-4aa3afeb.example,Brazil,RoW,Geospatial / Remote Sensing,1-10,,Tier 3 - SMB,Azure;AWS,2025-04-15
+A-2c716bf93d,prospect-a420fb7a.example,India,APAC,Agritech,11-50,5000000.0,Tier 3 - SMB,GCP;ROS;NVIDIA;Snowflake,2025-01-01

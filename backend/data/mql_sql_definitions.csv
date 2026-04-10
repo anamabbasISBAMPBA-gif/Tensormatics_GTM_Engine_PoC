@@ -1,0 +1,15 @@
+stage,definition,criteria,owner,required_fields,next_owner
+new_lead,Any person or account record created in CRM,Email domain present; region tagged,Automatic on record creation,N/A,N/A
+mql,Marketing Qualified Lead: ICP-fit + demonstrated intent,(ICP tier != Out-of-ICP) AND (high-intent action: Calendly booking OR demo form OR pricing page visit OR >=2 key events),Marketing / Intake agent,"Lead origin, ICP tier, intent signal type",SDR
+sal_accepted,Sales Accepted Lead: SDR has reviewed the MQL and confirmed it is worth pursuing,SDR manual accept within 24 hours OR auto-accept if ICP tier 1/2 and enterprise domain,SDR,"MQL timestamp, SDR decision, rejection reason (if rejected)",SDR
+meeting_booked,A discovery meeting is on the calendar,Calendly event created OR sales-scheduled meeting confirmed,SDR / Self-serve,"Meeting datetime, meeting owner",SDR
+discovery_completed,"Discovery call held, call not marked as no-show",Meeting completed AND call outcome logged,AE / SDR,"Budget band, timeline, DM status, use case, fit score",AE
+qualified_sql,Sales Qualified Lead: validated need + budget + timeline + DM path,"(Budget >= $2,500 band) AND (Timeline <= 6 months) AND (DM = Decision Maker OR Influencer) AND (ICP tier != Out-of-ICP)",AE,Qualification fields from discovery,AE
+pricing,Pricing proposal sent,Proposal document shared with prospect,AE,"Proposal version, pricing tier",AE
+dm_call,Decision maker call held,Meeting with confirmed DM completed,AE,"DM name, DM seniority",AE
+contract,Contract / SLA sent for signature,MSA or order form dispatched,AE,"Contract value, start date",AE
+onboarding,Customer in technical onboarding,Kickoff call held,CSM,Onboarding owner,CSM
+first_paid,First invoice paid,Invoice status = PAID in billing system,Finance,"Invoice ID, ARR, MRR",CSM
+sal_rejected,SDR rejected the MQL,Rejection reason logged,SDR,Rejection reason,N/A
+lost,Deal lost before close,Competitor chosen / no budget / no need,AE,Loss reason,N/A
+nurture,Not ready; long-term nurture,Timeline > 6 months OR explicit park,AE,"Park date, follow-up date",Marketing

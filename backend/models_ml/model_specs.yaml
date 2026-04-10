@@ -1,0 +1,126 @@
+# =============================================================================
+# Tensormatics Agentic GTM Engine -- Propensity Model Specifications
+# =============================================================================
+# Declarative config for all propensity models.
+# Adding a new model = adding a new entry here. Adding a feature exclusion =
+# editing the leakage_guard list. Tuning thresholds = editing this file.
+# Training code reads this; it does not contain model-specific logic.
+# =============================================================================
+
+models:
+
+  # ---------------------------------------------------------------------------
+  # MODEL 1: MQL -> SAL  (SDR triage)
+  # ---------------------------------------------------------------------------
+  - name: mql_sal
+    title: "MQL to SAL propensity"
+    actor: SDR
+    decision: "Should the SDR accept or reject this MQL?"
+    business_value: "Reduces SDR time on non-ICP / low-intent leads by ~30%"
+    feature_file: model1_mql_to_sal.csv
+    target: y_mql_to_sal
+
+    # Features available at MQL creation time (no post-MQL information)
+    # If a feature name appears here it is BANNED from training (leakage guard)
+    leakage_guard: []  # Model 1 sees all f_ features in its file by construction
+
+    hyperparameters:
+      objective: binary
+      metric: auc
+      learning_rate: 0.05
+      num_leaves: 15
+      min_child_samples: 10
+      n_estimators: 200
+      class_weight: balanced
+      random_state: 42
+
+    thresholds:
+      high: 0.70   # auto-accept SAL
+      mid: 0.40    # SDR manual review within 1 hour
+      # below mid -> auto-nurture, no SDR action
+
+    actions:
+      high: auto_accept_sal
+      mid:  manual_review_1hr
+      low:  auto_nurture
+
+  # ---------------------------------------------------------------------------
+  # MODEL 2: SAL -> SQL  (discovery prep)
+  # ---------------------------------------------------------------------------
+  - name: sal_sql
+    title: "SAL to SQL propensity"
+    actor: "AE + SDR"
+    decision: "How much prep effort goes into this discovery call?"
+    business_value: "Focuses AE prep hours on likely-SQL leads"
+    feature_file: model2_sal_to_sql.csv
+    target: y_sal_to_sql
+
+    leakage_guard: []
+
+    hyperparameters:
+      objective: binary
+      metric: auc
+      learning_rate: 0.05
+      num_leaves: 15
+      min_child_samples: 8
+      n_estimators: 200
+      class_weight: balanced
+      random_state: 42
+
+    thresholds:
+      high: 0.60
+      mid: 0.30
+
+    actions:
+      high: full_account_research
+      mid:  standard_prep
+      low:  quick_qualification_only
+
+  # ---------------------------------------------------------------------------
+  # MODEL 3: SQL -> First Paid  (deal prioritization)
+  # ---------------------------------------------------------------------------
+  - name: sql_paid
+    title: "SQL to First Paid propensity"
+    actor: "AE + Sales Leadership"
+    decision: "Which deals warrant exec sponsorship and custom pricing?"
+    business_value: "Concentrates closing effort where pipeline dollars move most"
+    feature_file: model3_sql_to_paid.csv
+    target: y_sql_to_paid
+
+    leakage_guard: []
+
+    hyperparameters:
+      objective: binary
+      metric: auc
+      learning_rate: 0.05
+      num_leaves: 12        # smaller -- this model has fewer rows
+      min_child_samples: 5
+      n_estimators: 150
+      class_weight: balanced
+      random_state: 42
+
+    thresholds:
+      high: 0.65
+      mid: 0.35
+
+    actions:
+      high: exec_sponsorship
+      mid:  standard_cadence
+      low:  disqualify_or_nurture
+
+# =============================================================================
+# Common training settings (applied to all models unless overridden)
+# =============================================================================
+training:
+  test_size: 0.25           # holdout fraction
+  cv_folds: 5               # cross-validation folds (auto-reduced if rows are few)
+  shap_top_n: 10            # how many top drivers to persist per model
+  random_state: 42
+
+# =============================================================================
+# Where artifacts are written and read
+# =============================================================================
+paths:
+  feature_dir: /app/backend/data/features
+  artifact_dir: /app/backend/models_ml
+  report_dir: /app/backend/models_ml

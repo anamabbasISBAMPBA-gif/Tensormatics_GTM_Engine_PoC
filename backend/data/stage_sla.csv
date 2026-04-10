@@ -1,0 +1,10 @@
+from_stage,to_stage,sla_value,sla_unit,description
+mql,sal_accepted,1,hours,SDR must accept or reject within 1 hour of MQL creation
+sal_accepted,meeting_booked,3,days,SDR must schedule a meeting within 3 days
+meeting_booked,discovery_completed,14,days,Discovery call must happen within 14 days of booking
+discovery_completed,qualified_sql,2,days,Qualification decision logged within 2 days
+qualified_sql,pricing,7,days,Pricing proposal sent within 7 days of SQL
+pricing,dm_call,10,days,DM alignment call within 10 days of proposal
+dm_call,contract,14,days,Contract sent within 14 days of DM call
+contract,onboarding,21,days,Signature + kickoff within 21 days
+onboarding,first_paid,30,days,First invoice paid within 30 days of kickoff

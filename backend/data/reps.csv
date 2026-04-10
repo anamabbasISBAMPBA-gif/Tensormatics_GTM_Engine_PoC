@@ -1,0 +1,11 @@
+rep_id,rep_name,rep_region,role,territory,quarterly_quota_usd,hire_date
+REP-001,A*** Chen,US,Senior AE,US Enterprise,150000,2023-06-15
+REP-002,M*** Rodriguez,US,AE,US Mid-Market,100000,2024-01-10
+REP-003,J*** Patel,US,SDR,US Inbound,60000,2024-08-01
+REP-004,S*** Williams,US,Senior AE,US Enterprise,150000,2022-11-20
+REP-005,D*** Kim,US,AE,US Mid-Market,100000,2024-03-05
+REP-006,L*** Schmidt,EMEA,AE,EMEA,110000,2023-09-12
+REP-007,R*** Dubois,EMEA,SDR,EMEA Inbound,55000,2024-11-01
+REP-008,P*** Sharma,APAC,AE,APAC,90000,2024-02-18
+REP-009,K*** Tanaka,APAC,SDR,APAC Inbound,50000,2025-01-15
+REP-010,N*** Okafor,RoW,AE,RoW / Global,85000,2024-06-30

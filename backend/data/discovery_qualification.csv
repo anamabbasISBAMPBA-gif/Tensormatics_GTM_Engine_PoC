@@ -1,0 +1,415 @@
+lead_id,account_id,discovery_completed_at,budget_band,timeline,decision_maker_status,use_case_category,estimated_annual_volume,qualified,disqualification_reason,sales_fit_score,conducted_by_rep_id
+L-006db77fa6,A-d7c2085c9b,2025-03-27 22:18:00,"$10,000 - $50,000",1-3 months,Unknown,Video annotation,250K - 1M,True,,4.1,REP-007
+L-00b01b1a8f,A-72be2d3f08,2025-05-26 19:59:00,"$50,000 - $250,000",12+ months,Decision Maker,Image annotation,< 10K,False,Competitor chosen,4.8,REP-003
+L-00b7232555,A-6ac7671fc3,2025-09-22 10:00:00,"$2,500 - $10,000",1-3 months,Influencer,Medical imaging,1M+,True,,3.7,REP-003
+L-0172a02945,A-cc420b45f1,2025-04-27 14:26:00,"$10,000 - $50,000",6-12 months,Influencer,Multimodal,10K - 50K,True,,3.6,REP-004
+L-019e44be69,A-754a25ff77,2025-08-17 19:54:00,"$2,500 - $10,000",Immediate (<1 mo),Unknown,Medical imaging,10K - 50K,False,Competitor chosen,4.7,REP-003
+L-025c57d370,A-a0b4a02b32,2025-07-04 05:00:00,"$10,000 - $50,000",1-3 months,Evaluator,Audio / Speech,< 10K,True,,4.6,REP-003
+L-03cc0cb40d,A-e75dc72911,2026-02-01 06:00:00,"$50,000 - $250,000",6-12 months,Evaluator,Document / OCR,10K - 50K,False,Mismatch in use case,5.0,REP-007
+L-043b7e1d2b,A-1f85015af4,2025-09-04 07:00:00,"$2,500 - $10,000",1-3 months,Evaluator,Video annotation,10K - 50K,True,,4.2,REP-009
+L-04a06745a2,A-bbb148ebda,2026-02-05 19:15:00,"$2,500 - $10,000",Immediate (<1 mo),Unknown,Audio / Speech,250K - 1M,True,,4.3,REP-005
+L-0575f56c6d,A-1be32e7c4f,2026-04-11 11:00:00,"$2,500 - $10,000",Immediate (<1 mo),Unknown,Medical imaging,250K - 1M,True,,3.3,REP-003
+L-05da4e94ce,A-8048060ba2,2025-09-07 15:00:00,Not decided,3-6 months,Evaluator,Image annotation,250K - 1M,False,No authority,3.4,REP-007
+L-05f2f08115,A-1d1b029b8b,2025-09-14 19:20:00,"$10,000 - $50,000",Immediate (<1 mo),Decision Maker,LLM RLHF,10K - 50K,True,,4.1,REP-003
+L-06f0120eb7,A-394eafdeea,2025-03-01 02:00:00,"$2,500 - $10,000",6-12 months,Evaluator,Medical imaging,50K - 250K,True,,4.9,REP-009
+L-07d25db55e,A-20a760e4cd,2025-03-21 13:00:00,"< $2,500",6-12 months,Evaluator,Sensor fusion,50K - 250K,False,Mismatch in use case,4.4,REP-003
+L-08f2685093,A-a00a3368b5,2025-11-06 07:04:00,"$10,000 - $50,000",6-12 months,Influencer,LLM RLHF,250K - 1M,True,,3.8,REP-007
+L-095ff8c576,A-a47224f8fe,2026-01-21 01:14:00,"$10,000 - $50,000",3-6 months,Evaluator,Video annotation,50K - 250K,False,Competitor chosen,3.4,REP-007
+L-09b1d59fd6,A-34d160105e,2025-08-23 23:27:00,"$50,000 - $250,000",6-12 months,Unknown,Audio / Speech,10K - 50K,True,,3.3,REP-007
+L-0a7adc4179,A-61d39e4a2c,2025-05-04 00:00:00,Not decided,3-6 months,Influencer,Medical imaging,250K - 1M,False,Competitor chosen,3.1,REP-009
+L-0ae7cb21f9,A-c037a218f1,2025-06-14 18:00:00,"$10,000 - $50,000",6-12 months,Unknown,Sensor fusion,50K - 250K,True,,4.4,REP-009
+L-0bcd0f288f,A-af70e0fd70,2025-10-22 19:01:00,"$2,500 - $10,000",6-12 months,Influencer,LiDAR / 3D,10K - 50K,False,Mismatch in use case,3.7,REP-003
+L-0dbc84bf35,A-97868cb5b6,2025-05-18 12:27:00,"$250,000+",3-6 months,Influencer,Multimodal,250K - 1M,False,No immediate need,4.5,REP-003
+L-0e8420dbde,A-141f010f4b,2025-06-19 15:42:00,"$2,500 - $10,000",3-6 months,Decision Maker,Video annotation,50K - 250K,True,,4.4,REP-003
+L-0f21a2ee54,A-d71b03f1c5,2025-10-19 22:00:00,"$250,000+",Unknown,Decision Maker,Sensor fusion,< 10K,False,Mismatch in use case,4.8,REP-009
+L-0f9087a24e,A-aad644bbfe,2025-04-30 03:30:00,Not decided,6-12 months,Decision Maker,Sensor fusion,1M+,False,Build in-house,5.0,REP-003
+L-10a9df4751,A-4d4989c3d5,2025-08-12 03:16:00,"$250,000+",Immediate (<1 mo),Unknown,Sensor fusion,50K - 250K,True,,3.3,REP-007
+L-1129089182,A-103ad3e3e2,2025-10-19 02:30:00,"$2,500 - $10,000",6-12 months,Influencer,Multimodal,< 10K,True,,4.3,REP-009
+L-11f097857a,A-1f35819056,2025-10-19 18:58:00,"$50,000 - $250,000",3-6 months,Evaluator,LLM RLHF,250K - 1M,True,,4.8,REP-007
+L-12529fdd5a,A-5a39fba0a4,2025-05-06 07:50:00,"< $2,500",6-12 months,Evaluator,LiDAR / 3D,1M+,False,No authority,3.6,REP-003
+L-12996e455b,A-cfb7997915,2025-10-11 19:18:00,"$2,500 - $10,000",6-12 months,Influencer,Audio / Speech,10K - 50K,False,Competitor chosen,3.7,REP-003
+L-13451ea49d,A-349a39bd6e,2025-10-29 19:00:00,"$2,500 - $10,000",12+ months,Decision Maker,Image annotation,10K - 50K,False,Mismatch in use case,3.8,REP-003
+L-140eab667b,A-c101f56f8c,2025-11-21 02:16:00,"$50,000 - $250,000",Unknown,Evaluator,Multimodal,250K - 1M,False,Build in-house,4.7,REP-009
+L-148280fe29,A-5b8b53d11f,2026-02-05 14:00:00,Not decided,1-3 months,Influencer,Multimodal,50K - 250K,False,Budget too low,3.8,REP-009
+L-1493042b05,A-5f3f1605e3,2025-07-08 09:00:00,"$10,000 - $50,000",1-3 months,Evaluator,Audio / Speech,10K - 50K,True,,3.3,REP-004
+L-149b80e9fa,A-3af8afaa0d,2025-09-07 04:08:00,"$250,000+",3-6 months,Evaluator,Document / OCR,1M+,True,,4.6,REP-005
+L-150c835434,A-4862d3ef9e,2025-07-18 14:34:00,"$10,000 - $50,000",Immediate (<1 mo),Evaluator,LLM RLHF,< 10K,True,,3.8,REP-009
+L-15a83354d2,A-ef1aaca379,2025-09-21 15:42:00,"$2,500 - $10,000",3-6 months,Influencer,Document / OCR,< 10K,True,,3.6,REP-007
+L-168d87d521,A-db0115ba04,2025-10-09 16:00:00,"$2,500 - $10,000",12+ months,Influencer,Sensor fusion,1M+,False,Budget too low,4.0,REP-003
+L-176250db6a,A-d22bb68cc8,2026-03-05 11:00:00,"$10,000 - $50,000",3-6 months,Influencer,LiDAR / 3D,250K - 1M,True,,4.6,REP-003
+L-180d6f6a05,A-5f515a6bfd,2025-11-04 20:29:00,"$2,500 - $10,000",3-6 months,Decision Maker,Video annotation,50K - 250K,True,,4.8,REP-007
+L-18ed490599,A-0995964e22,2026-03-25 16:00:00,"$50,000 - $250,000",1-3 months,Evaluator,Video annotation,50K - 250K,True,,4.8,REP-009
+L-18fb75141d,A-30ddafe056,2025-11-12 20:00:00,"$2,500 - $10,000",1-3 months,Decision Maker,Sensor fusion,250K - 1M,True,,3.2,REP-003
+L-19be800024,A-52d9c5fc19,2025-05-26 10:00:00,"$10,000 - $50,000",1-3 months,Decision Maker,Document / OCR,< 10K,True,,3.3,REP-003
+L-1a384e0602,A-d71b03f1c5,2026-03-22 19:00:00,"$10,000 - $50,000",1-3 months,Influencer,Video annotation,50K - 250K,True,,3.6,REP-009
+L-1a45983a49,A-16435400cf,2025-05-15 13:00:00,"$50,000 - $250,000",3-6 months,Decision Maker,Sensor fusion,50K - 250K,True,,3.1,REP-009
+L-1b338f680f,A-ded66ac06d,2025-10-17 23:00:00,Not decided,6-12 months,Influencer,Image annotation,250K - 1M,False,No authority,4.8,REP-003
+L-1ba965a7db,A-2c716bf93d,2025-03-05 01:00:00,"$250,000+",6-12 months,Evaluator,Image annotation,50K - 250K,True,,4.5,REP-009
+L-1bdb888960,A-958355981f,2025-06-13 20:00:00,"$2,500 - $10,000",1-3 months,Evaluator,Document / OCR,50K - 250K,True,,3.5,REP-003
+L-1c9be7dd5f,A-72fdcacd89,2026-02-25 01:00:00,"$2,500 - $10,000",1-3 months,Influencer,Audio / Speech,< 10K,True,,3.0,REP-003
+L-1ce6f6af46,A-7cf21f8871,2025-10-20 10:59:00,"$2,500 - $10,000",1-3 months,Decision Maker,Video annotation,250K - 1M,False,No authority,4.9,REP-003
+L-1d7a21890e,A-3eface2dfe,2025-05-15 05:43:00,Not decided,3-6 months,Influencer,LiDAR / 3D,< 10K,False,Competitor chosen,4.5,REP-007
+L-1e1d279ca4,A-4355bb2d53,2025-12-23 23:22:00,"$250,000+",6-12 months,Evaluator,Sensor fusion,50K - 250K,True,,4.9,REP-009
+L-1ec6d3a07b,A-d71b03f1c5,2025-06-12 17:00:00,"$2,500 - $10,000",1-3 months,Influencer,Multimodal,< 10K,True,,4.4,REP-009
+L-1ef250a6d0,A-533440cdbe,2025-12-04 16:59:00,"$250,000+",3-6 months,Influencer,Audio / Speech,10K - 50K,True,,3.4,REP-005
+L-204c080bb6,A-3b84572eea,2026-02-10 23:11:00,"$2,500 - $10,000",6-12 months,Evaluator,Video annotation,50K - 250K,True,,3.9,REP-003
+L-2198d9e5bc,A-389ae4a4c0,2025-11-17 04:54:00,"$10,000 - $50,000",3-6 months,Decision Maker,Image annotation,10K - 50K,False,Competitor chosen,3.2,REP-009
+L-21ffb2bba0,A-cd0ec60f6b,2025-07-13 01:50:00,"$2,500 - $10,000",6-12 months,Evaluator,Sensor fusion,250K - 1M,True,,4.4,REP-003
+L-22798061f9,A-e9c183448c,2025-03-30 12:45:00,"$250,000+",1-3 months,Influencer,Document / OCR,1M+,True,,3.3,REP-003
+L-2341bf37c8,A-cf399e2ed5,2025-05-28 00:58:00,"$2,500 - $10,000",1-3 months,Decision Maker,LLM RLHF,1M+,True,,4.6,REP-007
+L-23c2d121be,A-02416ca2c1,2025-12-25 02:08:00,"$2,500 - $10,000",3-6 months,Evaluator,Medical imaging,< 10K,False,No authority,3.3,REP-007
+L-23cd613d6f,A-db0115ba04,2025-04-19 02:00:00,"$10,000 - $50,000",1-3 months,Evaluator,Video annotation,10K - 50K,False,Budget too low,3.8,REP-003
+L-241cb43ebe,A-599240f879,2026-03-08 20:00:00,"$2,500 - $10,000",12+ months,Unknown,LiDAR / 3D,50K - 250K,False,Mismatch in use case,3.7,REP-007
+L-2479b0cb7c,A-5f3f1605e3,2025-10-01 08:00:00,"$2,500 - $10,000",Unknown,Evaluator,Video annotation,10K - 50K,False,Build in-house,4.4,REP-001
+L-2485a07900,A-5c1f55e191,2025-05-14 05:55:00,"$2,500 - $10,000",1-3 months,Influencer,Image annotation,50K - 250K,False,No immediate need,4.4,REP-003
+L-24ee8f052d,A-2eb7759785,2026-01-31 05:00:00,"$250,000+",Immediate (<1 mo),Decision Maker,LiDAR / 3D,10K - 50K,True,,4.4,REP-007
+L-24f3f285a0,A-06f924dae1,2025-04-16 22:00:00,"$2,500 - $10,000",Immediate (<1 mo),Evaluator,Image annotation,1M+,True,,3.1,REP-003
+L-260eda4c72,A-11456e2215,2025-08-12 16:00:00,"< $2,500",Unknown,Evaluator,LiDAR / 3D,10K - 50K,False,Build in-house,4.5,REP-003
+L-265f41b2c6,A-f1adf680b3,2025-09-11 07:40:00,"$2,500 - $10,000",1-3 months,Unknown,LLM RLHF,< 10K,True,,3.2,REP-009
+L-26839a2093,A-7aaee3f971,2025-04-04 22:00:00,"$10,000 - $50,000",Immediate (<1 mo),Decision Maker,Video annotation,50K - 250K,False,No immediate need,3.3,REP-003
+L-269495a8a7,A-acc7339d36,2026-03-27 13:00:00,"$50,000 - $250,000",12+ months,Evaluator,Audio / Speech,10K - 50K,False,Competitor chosen,4.3,REP-009
+L-270821fed4,A-ba95087ea6,2025-05-16 16:15:00,Not decided,Unknown,Influencer,Image annotation,250K - 1M,False,No immediate need,4.7,REP-003
+L-274e705047,A-2d7c564555,2025-05-05 01:39:00,"$10,000 - $50,000",1-3 months,Decision Maker,Video annotation,< 10K,True,,4.2,REP-007
+L-27512f2dbe,A-c38bce720c,2025-12-24 15:00:00,"$10,000 - $50,000",Unknown,Evaluator,Medical imaging,50K - 250K,False,Build in-house,3.4,REP-007
+L-28307a1244,A-be738f6ab3,2025-03-12 21:00:00,"$10,000 - $50,000",Immediate (<1 mo),Influencer,LLM RLHF,< 10K,True,,3.5,REP-007
+L-283434a522,A-e7daf6d6f2,2025-06-09 01:00:00,"$250,000+",1-3 months,Decision Maker,Medical imaging,10K - 50K,True,,4.5,REP-003
+L-286d0db574,A-e71f4b5f6a,2026-04-14 12:00:00,"$2,500 - $10,000",12+ months,Influencer,Multimodal,250K - 1M,False,Competitor chosen,4.1,REP-003
+L-28d6bd6b61,A-180d99f496,2025-09-16 13:00:00,"$2,500 - $10,000",1-3 months,Influencer,Sensor fusion,10K - 50K,True,,4.4,REP-003
+L-296cd30848,A-fa1bc8f990,2025-12-25 02:00:00,Not decided,1-3 months,Evaluator,Medical imaging,< 10K,False,Mismatch in use case,3.2,REP-009
+L-29981d2b74,A-a7a52a27d1,2025-08-05 18:40:00,"$2,500 - $10,000",3-6 months,Unknown,Audio / Speech,< 10K,True,,4.2,REP-007
+L-2ad0fa0fa1,A-ee199e602b,2025-12-08 09:00:00,"$2,500 - $10,000",6-12 months,Evaluator,LLM RLHF,250K - 1M,True,,3.6,REP-003
+L-2c507e3816,A-5cff932480,2025-11-12 18:21:00,"$10,000 - $50,000",3-6 months,Influencer,Document / OCR,50K - 250K,True,,4.3,REP-009
+L-2ca481dcba,A-4456aebc5f,2026-02-13 09:00:00,"$10,000 - $50,000",1-3 months,Unknown,Document / OCR,10K - 50K,True,,3.6,REP-003
+L-2da4b1c830,A-b5548d4c23,2026-04-21 23:00:00,Not decided,12+ months,Influencer,LLM RLHF,250K - 1M,False,Competitor chosen,3.7,REP-003
+L-2f5bb16bdb,A-f70887717c,2026-03-27 18:00:00,"$10,000 - $50,000",Unknown,Influencer,Medical imaging,< 10K,False,No immediate need,3.6,REP-002
+L-2fd9a539f4,A-bb5914f64b,2026-04-12 07:00:00,"$10,000 - $50,000",6-12 months,Decision Maker,Audio / Speech,10K - 50K,True,,4.7,REP-003
+L-301a71bf34,A-e357291d94,2026-02-07 07:24:00,"$250,000+",3-6 months,Unknown,Sensor fusion,10K - 50K,True,,4.8,REP-009
+L-30258d3ae9,A-941342fcfe,2025-03-25 19:00:00,"$10,000 - $50,000",1-3 months,Influencer,Video annotation,50K - 250K,False,No immediate need,3.3,REP-003
+L-3026db9d1c,A-8c8c96b975,2025-11-17 04:28:00,"$2,500 - $10,000",1-3 months,Decision Maker,Audio / Speech,< 10K,True,,4.9,REP-007
+L-306bc4e3b5,A-20a760e4cd,2025-02-16 18:00:00,"$250,000+",1-3 months,Evaluator,Image annotation,250K - 1M,True,,3.1,REP-003
+L-3099994f89,A-7217ad9ab4,2025-09-08 16:00:00,"$2,500 - $10,000",6-12 months,Evaluator,Medical imaging,< 10K,True,,3.1,REP-003
+L-309b165a9c,A-84da7a6fdf,2025-04-16 02:44:00,"$10,000 - $50,000",6-12 months,Decision Maker,LLM RLHF,50K - 250K,True,,4.4,REP-003
+L-313077a489,A-20a760e4cd,2025-10-31 11:00:00,"$10,000 - $50,000",1-3 months,Evaluator,Document / OCR,< 10K,True,,4.2,REP-003
+L-32fd03c3cd,A-5a143f483b,2025-06-03 07:00:00,"$50,000 - $250,000",3-6 months,Evaluator,Video annotation,1M+,True,,4.5,REP-003
+L-33207ad738,A-08c7ad38cd,2025-11-26 22:00:00,"$10,000 - $50,000",3-6 months,Influencer,Video annotation,10K - 50K,True,,3.6,REP-003
+L-33d2d25697,A-c6cae3c9c0,2025-10-17 09:47:00,"$10,000 - $50,000",3-6 months,Influencer,Medical imaging,< 10K,False,No authority,4.5,REP-003
+L-35a23bc1c7,A-609e2aac9e,2026-03-10 15:56:00,"$50,000 - $250,000",3-6 months,Influencer,Multimodal,10K - 50K,True,,4.0,REP-009
+L-35bc708135,A-53adb16782,2026-01-04 17:00:00,"$10,000 - $50,000",6-12 months,Evaluator,Sensor fusion,10K - 50K,True,,3.2,REP-005
+L-3608f1ed48,A-093e4055a1,2026-02-23 18:00:00,"$10,000 - $50,000",6-12 months,Decision Maker,Video annotation,250K - 1M,False,Competitor chosen,3.2,REP-003
+L-366d8bc748,A-ae593b2107,2025-05-28 06:25:00,Not decided,1-3 months,Influencer,Document / OCR,10K - 50K,False,Budget too low,3.4,REP-003
+L-3671be4b52,A-38b07f6ce8,2026-03-05 03:00:00,"$10,000 - $50,000",3-6 months,Influencer,Video annotation,10K - 50K,False,Competitor chosen,3.7,REP-003
+L-379a969bc5,A-d1732b956c,2025-03-22 21:00:00,"$10,000 - $50,000",Immediate (<1 mo),Influencer,Document / OCR,10K - 50K,False,No immediate need,4.8,REP-001
+L-37bb1dde29,A-84b48d7114,2025-09-15 05:21:00,Not decided,Immediate (<1 mo),Unknown,LLM RLHF,10K - 50K,False,No immediate need,4.2,REP-003
+L-38975e764a,A-81aa6cd3a3,2025-10-02 23:00:00,"$50,000 - $250,000",Unknown,Evaluator,Multimodal,10K - 50K,False,Build in-house,3.0,REP-003
+L-398d08507f,A-7f47203e3e,2025-08-09 21:00:00,"$10,000 - $50,000",3-6 months,Influencer,Medical imaging,50K - 250K,False,No authority,3.2,REP-007
+L-39e45dccbf,A-048851c302,2025-06-05 05:00:00,"$10,000 - $50,000",3-6 months,Decision Maker,LiDAR / 3D,50K - 250K,True,,3.6,REP-003
+L-3a626069de,A-61d39e4a2c,2025-09-19 18:12:00,"$10,000 - $50,000",1-3 months,Decision Maker,Multimodal,10K - 50K,True,,3.5,REP-009
+L-3aadd29636,A-bb2dd08b7a,2025-04-19 13:00:00,"$10,000 - $50,000",1-3 months,Evaluator,Multimodal,1M+,True,,3.1,REP-007
+L-3b411fb0c0,A-40c306246c,2025-08-27 00:00:00,"$50,000 - $250,000",3-6 months,Decision Maker,LLM RLHF,50K - 250K,True,,4.9,REP-007
+L-3c5ba7ef5b,A-816328d3e4,2025-12-19 09:00:00,"$2,500 - $10,000",6-12 months,Influencer,LLM RLHF,50K - 250K,False,Budget too low,3.8,REP-009
+L-3d7e62153b,A-ec9051285a,2026-02-18 15:00:00,"$50,000 - $250,000",Unknown,Decision Maker,Medical imaging,10K - 50K,False,Competitor chosen,4.7,REP-007
+L-3e508806f8,A-4456aebc5f,2025-05-02 00:00:00,"$50,000 - $250,000",6-12 months,Unknown,LiDAR / 3D,10K - 50K,True,,3.8,REP-003
+L-41795d1d25,A-fe1a57eff1,2026-01-26 04:00:00,"$10,000 - $50,000",6-12 months,Influencer,Image annotation,10K - 50K,True,,3.4,REP-004
+L-41fd549a01,A-716602dcc8,2025-03-26 11:10:00,"$10,000 - $50,000",3-6 months,Unknown,Audio / Speech,50K - 250K,True,,3.1,REP-003
+L-420677a20c,A-517615e144,2026-04-18 07:00:00,"$2,500 - $10,000",1-3 months,Decision Maker,Multimodal,250K - 1M,True,,4.9,REP-003
+L-42c1bedea0,A-c9057b2a8a,2026-02-13 09:00:00,"$50,000 - $250,000",6-12 months,Unknown,Sensor fusion,50K - 250K,False,Competitor chosen,4.5,REP-009
+L-42e1b122f9,A-ee96af675f,2025-07-24 15:58:00,"$10,000 - $50,000",3-6 months,Evaluator,Sensor fusion,10K - 50K,True,,3.9,REP-003
+L-4393206709,A-a344208dd3,2025-03-31 13:36:00,"$2,500 - $10,000",1-3 months,Decision Maker,LiDAR / 3D,10K - 50K,False,Build in-house,3.1,REP-007
+L-4400161f3f,A-6ee457814e,2025-08-25 23:20:00,Not decided,6-12 months,Evaluator,Multimodal,50K - 250K,False,Build in-house,4.1,REP-009
+L-44bb92b720,A-05119b879c,2026-03-11 12:00:00,Not decided,6-12 months,Influencer,Sensor fusion,< 10K,False,No authority,3.0,REP-003
+L-44cd0eca56,A-a10838ce82,2026-04-03 21:00:00,"$50,000 - $250,000",1-3 months,Decision Maker,Multimodal,< 10K,True,,4.0,REP-003
+L-452b7691a0,A-ba0c0dbcaa,2025-07-17 13:00:00,"$2,500 - $10,000",3-6 months,Influencer,Video annotation,250K - 1M,True,,4.9,REP-003
+L-455d4094f8,A-80a21d8645,2025-09-24 07:00:00,"$10,000 - $50,000",1-3 months,Decision Maker,LLM RLHF,1M+,True,,3.2,REP-009
+L-45e9c74f77,A-412cde6c17,2025-05-23 16:57:00,"$2,500 - $10,000",1-3 months,Influencer,Video annotation,10K - 50K,True,,3.3,REP-003
+L-460ed0d5e7,A-141e22e4a7,2026-02-20 10:00:00,"$2,500 - $10,000",3-6 months,Influencer,Sensor fusion,50K - 250K,False,Competitor chosen,4.9,REP-007
+L-462371e81a,A-f8b18e85ab,2025-11-25 01:00:00,"$2,500 - $10,000",Unknown,Unknown,Document / OCR,< 10K,False,Budget too low,3.6,REP-009
+L-46cccd6653,A-4862d3ef9e,2026-01-10 01:00:00,"$50,000 - $250,000",Unknown,Evaluator,Audio / Speech,50K - 250K,False,No immediate need,3.6,REP-009
+L-4708d224f6,A-c2b25bd96c,2025-10-10 17:57:00,Not decided,1-3 months,Decision Maker,Medical imaging,10K - 50K,False,Budget too low,3.3,REP-007
+L-4716ae30f7,A-40c306246c,2025-09-13 21:00:00,"$10,000 - $50,000",3-6 months,Influencer,LiDAR / 3D,< 10K,True,,4.2,REP-007
+L-47a235049d,A-be738f6ab3,2025-11-28 09:07:00,"$50,000 - $250,000",3-6 months,Influencer,LLM RLHF,50K - 250K,False,Competitor chosen,3.2,REP-007
+L-47c9aec4d0,A-e4b863938f,2025-11-01 23:35:00,"< $2,500",1-3 months,Unknown,LiDAR / 3D,10K - 50K,False,No immediate need,3.3,REP-009
+L-497eb98eba,A-a00a3368b5,2025-08-23 01:00:00,Not decided,1-3 months,Influencer,LiDAR / 3D,50K - 250K,False,Competitor chosen,4.7,REP-007
+L-4a46bd3544,A-45b16719e5,2025-06-14 13:15:00,"< $2,500",1-3 months,Decision Maker,Image annotation,10K - 50K,False,No immediate need,4.5,REP-003
+L-4a57b089e2,A-b1f7d16f99,2026-04-09 01:00:00,"$2,500 - $10,000",6-12 months,Evaluator,Medical imaging,10K - 50K,False,Build in-house,4.9,REP-007
+L-4b31d63b3d,A-7be9439da0,2025-04-28 15:03:00,"$10,000 - $50,000",6-12 months,Decision Maker,Sensor fusion,< 10K,True,,3.3,REP-003
+L-4bee12f2fb,A-76eff15270,2026-02-14 15:03:00,Not decided,3-6 months,Decision Maker,Medical imaging,50K - 250K,False,Build in-house,4.7,REP-003
+L-4c04f0e44d,A-f7e8ff5d67,2026-02-10 16:00:00,"$2,500 - $10,000",1-3 months,Influencer,Sensor fusion,50K - 250K,False,Budget too low,4.3,REP-003
+L-4c61a48b7e,A-a10838ce82,2025-07-23 03:24:00,"$50,000 - $250,000",1-3 months,Evaluator,LiDAR / 3D,10K - 50K,True,,4.8,REP-003
+L-4c97929fc4,A-ca5b33c51a,2025-09-04 21:00:00,"$50,000 - $250,000",Unknown,Influencer,LiDAR / 3D,10K - 50K,False,Budget too low,3.6,REP-003
+L-4cb4804df0,A-9c56652648,2025-11-12 19:00:00,"$2,500 - $10,000",6-12 months,Influencer,Audio / Speech,< 10K,True,,3.4,REP-007
+L-4d8c02d5df,A-331aa84811,2025-05-07 16:00:00,"$2,500 - $10,000",6-12 months,Decision Maker,Video annotation,< 10K,True,,4.5,REP-009
+L-4de7b531a6,A-32199402c6,2025-04-07 19:45:00,"$50,000 - $250,000",1-3 months,Evaluator,Audio / Speech,10K - 50K,True,,4.5,REP-003
+L-4ea0ea9eee,A-c3b6fcded6,2026-03-09 22:00:00,"$50,000 - $250,000",1-3 months,Decision Maker,Video annotation,10K - 50K,True,,4.8,REP-003
+L-4ed85e979b,A-ffd30a5894,2025-06-28 10:57:00,"$2,500 - $10,000",3-6 months,Evaluator,Image annotation,1M+,True,,3.5,REP-007
+L-4f76c48322,A-a47ea1f071,2025-08-07 12:00:00,"$2,500 - $10,000",Unknown,Evaluator,Document / OCR,< 10K,False,No authority,3.6,REP-009
+L-505d5637d7,A-ded66ac06d,2026-04-01 22:00:00,"$2,500 - $10,000",Unknown,Influencer,LLM RLHF,10K - 50K,False,Competitor chosen,4.2,REP-003
+L-50a435b1d6,A-4d54584184,2025-09-18 03:00:00,"$10,000 - $50,000",1-3 months,Influencer,LiDAR / 3D,50K - 250K,True,,3.1,REP-007
+L-5272d5bd1e,A-ded66ac06d,2025-03-30 02:00:00,"$2,500 - $10,000",1-3 months,Evaluator,Multimodal,10K - 50K,True,,3.5,REP-003
+L-53e0aeb9bf,A-98eb529aff,2025-10-04 05:32:00,"$50,000 - $250,000",1-3 months,Influencer,Sensor fusion,50K - 250K,True,,4.9,REP-003
+L-541aca45b6,A-0a316cd43d,2025-05-15 23:35:00,Not decided,Immediate (<1 mo),Evaluator,Sensor fusion,10K - 50K,False,No authority,4.2,REP-003
+L-56f62fd787,A-95836c02e3,2026-02-20 08:22:00,Not decided,1-3 months,Unknown,LiDAR / 3D,10K - 50K,False,No immediate need,4.2,REP-009
+L-57f315a0da,A-609e2aac9e,2025-10-18 17:00:00,"$50,000 - $250,000",12+ months,Evaluator,Medical imaging,250K - 1M,False,Budget too low,5.0,REP-009
+L-589cd5a4aa,A-6a36111bc7,2026-01-25 16:15:00,"$2,500 - $10,000",1-3 months,Evaluator,Medical imaging,10K - 50K,True,,3.9,REP-003
+L-592d673cbc,A-c414ee7967,2025-11-04 17:00:00,"< $2,500",1-3 months,Evaluator,Medical imaging,250K - 1M,False,Build in-house,3.8,REP-007
+L-5a1844cb6a,A-e7417e450f,2025-08-31 08:12:00,"$10,000 - $50,000",3-6 months,Evaluator,LLM RLHF,10K - 50K,True,,3.1,REP-003
+L-5ab7b70def,A-80a21d8645,2026-03-11 17:19:00,"$50,000 - $250,000",1-3 months,Decision Maker,Multimodal,1M+,True,,5.0,REP-009
+L-5bf532c324,A-72fdcacd89,2025-08-14 20:47:00,"$10,000 - $50,000",12+ months,Unknown,Image annotation,50K - 250K,False,Build in-house,4.7,REP-003
+L-5c0a727091,A-3e75349456,2025-12-05 04:00:00,"$2,500 - $10,000",3-6 months,Decision Maker,Image annotation,< 10K,False,Competitor chosen,3.1,REP-002
+L-5c5a1c5107,A-a4eeb64080,2025-06-16 03:23:00,"$2,500 - $10,000",3-6 months,Influencer,Audio / Speech,10K - 50K,True,,3.6,REP-009
+L-5cab1f4935,A-89212b3323,2026-02-08 13:28:00,"$10,000 - $50,000",Unknown,Evaluator,Image annotation,10K - 50K,False,Competitor chosen,3.9,REP-007
+L-5d77df8676,A-e24e62e046,2025-05-02 15:00:00,"$50,000 - $250,000",3-6 months,Evaluator,Sensor fusion,10K - 50K,True,,5.0,REP-005
+L-5dafa74f00,A-b5548d4c23,2025-07-29 15:00:00,"< $2,500",3-6 months,Influencer,Video annotation,10K - 50K,False,Build in-house,4.8,REP-003
+L-5f27782e5c,A-1f85015af4,2026-01-14 07:12:00,"$10,000 - $50,000",3-6 months,Influencer,Medical imaging,250K - 1M,False,No immediate need,3.6,REP-009
+L-5ffb5edebc,A-06f924dae1,2025-03-24 11:00:00,"$10,000 - $50,000",1-3 months,Evaluator,Document / OCR,50K - 250K,True,,4.3,REP-003
+L-60e72a4973,A-97868cb5b6,2025-07-30 03:00:00,"$50,000 - $250,000",1-3 months,Evaluator,LLM RLHF,50K - 250K,True,,4.9,REP-005
+L-6130a105ab,A-c6cae3c9c0,2025-06-19 04:00:00,"< $2,500",3-6 months,Influencer,LiDAR / 3D,50K - 250K,False,No authority,3.5,REP-003
+L-635bfef386,A-d7c2085c9b,2026-04-21 04:00:00,"$250,000+",3-6 months,Evaluator,Document / OCR,10K - 50K,True,,3.7,REP-007
+L-63d32a738c,A-1d443ed3ec,2025-10-11 04:50:00,"$50,000 - $250,000",1-3 months,Evaluator,Sensor fusion,50K - 250K,True,,3.2,REP-009
+L-63f8dc62b6,A-6274698d9a,2025-06-16 03:00:00,"< $2,500",Unknown,Decision Maker,Sensor fusion,10K - 50K,False,Mismatch in use case,3.5,REP-003
+L-64dfacf315,A-ab59c74e84,2026-02-16 19:28:00,"< $2,500",3-6 months,Unknown,Document / OCR,250K - 1M,False,Budget too low,4.5,REP-009
+L-64e15f69c1,A-048851c302,2025-08-31 21:00:00,"$2,500 - $10,000",Immediate (<1 mo),Decision Maker,Audio / Speech,250K - 1M,True,,3.8,REP-003
+L-652a71f48b,A-a594717888,2025-07-22 20:00:00,"$2,500 - $10,000",1-3 months,Evaluator,Video annotation,10K - 50K,True,,4.1,REP-009
+L-6532d1b8f5,A-02f4021cf4,2025-10-07 22:22:00,"$2,500 - $10,000",6-12 months,Influencer,Multimodal,10K - 50K,True,,4.4,REP-007
+L-667be31a28,A-e71f4b5f6a,2026-01-09 12:00:00,"$250,000+",3-6 months,Influencer,Audio / Speech,10K - 50K,False,Competitor chosen,4.2,REP-003
+L-67b71f1704,A-80e3cfbe38,2025-11-06 19:00:00,"$50,000 - $250,000",3-6 months,Unknown,Sensor fusion,< 10K,True,,4.2,REP-003
+L-67d4342ca5,A-988e64441e,2025-11-25 11:00:00,"$2,500 - $10,000",3-6 months,Influencer,Medical imaging,50K - 250K,True,,3.3,REP-003
+L-68e869a13f,A-3537b5b8d7,2025-10-21 09:51:00,"$10,000 - $50,000",1-3 months,Evaluator,LiDAR / 3D,50K - 250K,True,,3.9,REP-007
+L-693611ea63,A-331aa84811,2025-11-04 20:18:00,"$2,500 - $10,000",3-6 months,Evaluator,Image annotation,250K - 1M,True,,4.8,REP-009
+L-6945447fda,A-efd8baf0e9,2025-06-02 14:28:00,"$2,500 - $10,000",3-6 months,Evaluator,Document / OCR,10K - 50K,True,,4.8,REP-007
+L-695ee3d5d2,A-86da6b2713,2025-05-18 03:51:00,"$2,500 - $10,000",1-3 months,Evaluator,LLM RLHF,10K - 50K,True,,3.0,REP-003
+L-698d1d858c,A-c3b6fcded6,2025-09-04 21:00:00,"$10,000 - $50,000",Unknown,Evaluator,LiDAR / 3D,10K - 50K,False,Competitor chosen,5.0,REP-003
+L-6a71facf67,A-1483080f5b,2025-09-13 18:19:00,"$10,000 - $50,000",Unknown,Evaluator,Video annotation,10K - 50K,False,Competitor chosen,3.8,REP-003
+L-6a761c71f8,A-048851c302,2026-02-22 00:00:00,"$2,500 - $10,000",1-3 months,Evaluator,Image annotation,< 10K,True,,5.0,REP-003
+L-6bfe922331,A-a10838ce82,2025-04-25 09:00:00,"$10,000 - $50,000",3-6 months,Influencer,Audio / Speech,< 10K,True,,4.0,REP-003
+L-6c899b9085,A-d75d1bdc0f,2025-08-12 22:53:00,"$2,500 - $10,000",1-3 months,Influencer,Sensor fusion,50K - 250K,True,,3.9,REP-003
+L-6fbb0eed4a,A-a91103889c,2025-12-30 05:00:00,"< $2,500",1-3 months,Evaluator,Sensor fusion,1M+,False,Budget too low,5.0,REP-003
+L-6fd87a7140,A-5b018f2b45,2025-06-27 05:00:00,"$2,500 - $10,000",3-6 months,Decision Maker,LLM RLHF,50K - 250K,True,,3.4,REP-007
+L-70ebd5e167,A-ffe52a78be,2025-07-30 06:00:00,"$2,500 - $10,000",Immediate (<1 mo),Unknown,Medical imaging,50K - 250K,True,,3.5,REP-003
+L-726b45f8e1,A-46f79608d4,2025-08-22 07:00:00,"$2,500 - $10,000",12+ months,Decision Maker,Medical imaging,10K - 50K,False,Build in-house,3.4,REP-009
+L-72734b416d,A-7b7f4f3185,2025-12-25 23:26:00,"$10,000 - $50,000",Unknown,Evaluator,Medical imaging,250K - 1M,False,Mismatch in use case,4.9,REP-007
+L-72c1b079f8,A-00c0a83295,2025-11-17 04:00:00,"$2,500 - $10,000",1-3 months,Decision Maker,Sensor fusion,10K - 50K,True,,4.6,REP-003
+L-72eda07615,A-716602dcc8,2025-10-24 14:00:00,"$10,000 - $50,000",3-6 months,Influencer,Sensor fusion,< 10K,True,,3.9,REP-003
+L-731a6a1153,A-fd14b864ea,2025-08-02 16:15:00,"$2,500 - $10,000",Unknown,Influencer,Medical imaging,50K - 250K,False,No immediate need,3.5,REP-003
+L-73c2022368,A-5cff932480,2025-04-20 05:00:00,Not decided,3-6 months,Unknown,Document / OCR,10K - 50K,False,No authority,3.0,REP-009
+L-74128dc1f5,A-90f449ca78,2025-04-06 01:26:00,"$2,500 - $10,000",12+ months,Decision Maker,Medical imaging,50K - 250K,False,No authority,4.5,REP-003
+L-747895bea5,A-7aaee3f971,2026-04-07 17:00:00,"$2,500 - $10,000",Unknown,Evaluator,LLM RLHF,10K - 50K,False,Build in-house,4.8,REP-003
+L-74cfa447be,A-7d9ad40bad,2025-08-28 22:00:00,"$10,000 - $50,000",6-12 months,Influencer,Audio / Speech,10K - 50K,True,,4.4,REP-009
+L-75247df32d,A-9c1f549c72,2025-05-19 15:48:00,"$2,500 - $10,000",6-12 months,Decision Maker,LLM RLHF,10K - 50K,False,Competitor chosen,3.9,REP-009
+L-791980d31e,A-141825e405,2025-04-03 15:11:00,Not decided,1-3 months,Evaluator,Audio / Speech,50K - 250K,False,No authority,4.7,REP-007
+L-79d5602f1f,A-e258f23db1,2025-11-22 14:00:00,"$10,000 - $50,000",12+ months,Decision Maker,LLM RLHF,10K - 50K,False,Build in-house,4.1,REP-003
+L-79e3f66539,A-02f4021cf4,2025-11-08 00:00:00,"$10,000 - $50,000",3-6 months,Influencer,LiDAR / 3D,< 10K,True,,3.5,REP-007
+L-7a4ea3784c,A-7f47203e3e,2025-05-18 06:05:00,"$2,500 - $10,000",6-12 months,Decision Maker,Image annotation,10K - 50K,True,,4.8,REP-007
+L-7ac01f0982,A-3ae3446e1b,2025-06-24 21:33:00,"$50,000 - $250,000",Immediate (<1 mo),Evaluator,LiDAR / 3D,50K - 250K,True,,4.3,REP-005
+L-7ad64d4ed5,A-5c481408ad,2025-10-30 07:36:00,"$10,000 - $50,000",1-3 months,Influencer,Audio / Speech,< 10K,True,,3.7,REP-007
+L-7bf56f3cad,A-f0cc1e7169,2025-07-27 21:00:00,"< $2,500",Unknown,Decision Maker,Document / OCR,250K - 1M,False,Budget too low,4.0,REP-003
+L-7d6f0a8d5f,A-86ab1767ac,2026-03-23 09:00:00,"$2,500 - $10,000",3-6 months,Decision Maker,LLM RLHF,10K - 50K,True,,4.6,REP-003
+L-7d92de4a65,A-141e22e4a7,2025-04-30 02:00:00,"$10,000 - $50,000",3-6 months,Decision Maker,LLM RLHF,< 10K,True,,4.7,REP-007
+L-7e1c0d88c2,A-8703f459be,2026-02-09 12:50:00,"$10,000 - $50,000",6-12 months,Influencer,Document / OCR,< 10K,False,Build in-house,3.1,REP-003
+L-7e2d35a502,A-bb5f4276bf,2025-07-27 12:00:00,"$10,000 - $50,000",6-12 months,Unknown,Image annotation,10K - 50K,True,,3.9,REP-007
+L-7edf1e6da4,A-75e34befde,2025-07-09 07:14:00,"$10,000 - $50,000",Immediate (<1 mo),Influencer,Video annotation,< 10K,True,,3.4,REP-003
+L-7fd1c94bc6,A-e443166660,2025-08-16 15:11:00,"$2,500 - $10,000",1-3 months,Evaluator,Multimodal,250K - 1M,True,,4.9,REP-001
+L-818bf4a0be,A-262e845871,2025-12-23 05:29:00,"$10,000 - $50,000",1-3 months,Evaluator,Multimodal,250K - 1M,True,,3.2,REP-003
+L-81ba626c81,A-a2781a798b,2025-12-07 15:03:00,Not decided,Unknown,Unknown,Video annotation,10K - 50K,False,Build in-house,4.2,REP-003
+L-82e1a13385,A-9cd8eeb5e5,2025-09-05 06:36:00,"$10,000 - $50,000",1-3 months,Influencer,Audio / Speech,10K - 50K,True,,4.3,REP-002
+L-835c7b96c2,A-378649e0f6,2026-02-11 10:57:00,"$50,000 - $250,000",12+ months,Influencer,LiDAR / 3D,10K - 50K,False,Build in-house,3.0,REP-007
+L-83ac075701,A-885be8a7e5,2026-03-28 10:49:00,"$10,000 - $50,000",6-12 months,Decision Maker,LLM RLHF,50K - 250K,False,Build in-house,4.0,REP-003
+L-83e8131bdb,A-9991015092,2026-02-06 05:00:00,"< $2,500",3-6 months,Influencer,Sensor fusion,10K - 50K,False,Mismatch in use case,4.4,REP-003
+L-8485bb2010,A-f2f2fb4c85,2025-12-26 03:01:00,"$2,500 - $10,000",1-3 months,Decision Maker,Medical imaging,10K - 50K,True,,4.8,REP-009
+L-8601e20945,A-522b0b0edc,2025-09-21 13:13:00,"$10,000 - $50,000",1-3 months,Influencer,Medical imaging,< 10K,True,,4.2,REP-007
+L-86766599ae,A-fc980e5c54,2025-11-06 16:02:00,"$10,000 - $50,000",3-6 months,Evaluator,Multimodal,50K - 250K,True,,4.0,REP-001
+L-874c9ee186,A-cc4c538b19,2025-11-15 22:00:00,"$50,000 - $250,000",6-12 months,Decision Maker,Video annotation,10K - 50K,True,,4.5,REP-003
+L-876ec33cac,A-069018eb89,2026-04-17 20:00:00,"$2,500 - $10,000",6-12 months,Decision Maker,Document / OCR,< 10K,True,,4.5,REP-004
+L-87d12b4801,A-1e6c203b71,2025-07-03 18:00:00,"$2,500 - $10,000",6-12 months,Influencer,Sensor fusion,10K - 50K,True,,4.9,REP-007
+L-8a184a455c,A-c9057b2a8a,2026-03-20 05:49:00,Not decided,12+ months,Influencer,Multimodal,10K - 50K,False,No immediate need,4.4,REP-009
+L-8a512e431b,A-5834372c6c,2025-12-26 04:52:00,"< $2,500",1-3 months,Evaluator,Document / OCR,10K - 50K,False,Competitor chosen,4.9,REP-003
+L-8aad7f2567,A-1c1d4a6d53,2026-03-06 12:00:00,"$250,000+",Unknown,Influencer,Multimodal,10K - 50K,False,Competitor chosen,3.5,REP-001
+L-8b1b272e1e,A-12078f01ff,2026-02-20 00:01:00,"$10,000 - $50,000",6-12 months,Decision Maker,Multimodal,50K - 250K,True,,4.9,REP-009
+L-8bceaaaef0,A-8cdb4fdb5a,2025-05-08 21:00:00,"< $2,500",1-3 months,Unknown,Multimodal,< 10K,False,Competitor chosen,3.9,REP-003
+L-8c3535b87f,A-988e64441e,2025-07-17 21:00:00,"$10,000 - $50,000",6-12 months,Influencer,Multimodal,250K - 1M,True,,3.2,REP-003
+L-8cdd0fe523,A-a4482ed5c9,2025-07-01 05:00:00,"$2,500 - $10,000",1-3 months,Decision Maker,Multimodal,50K - 250K,True,,3.2,REP-009
+L-8d0d8ed297,A-f4f035a1bc,2025-04-17 08:00:00,"< $2,500",1-3 months,Evaluator,Multimodal,50K - 250K,False,Mismatch in use case,3.9,REP-009
+L-8d2386c072,A-9ff7c55203,2025-04-19 09:45:00,"< $2,500",1-3 months,Evaluator,Multimodal,1M+,False,No authority,3.4,REP-003
+L-8ead941868,A-be8fa02c42,2026-01-30 05:18:00,"$2,500 - $10,000",1-3 months,Decision Maker,Audio / Speech,250K - 1M,True,,3.9,REP-007
+L-8f1cb45584,A-3e75349456,2025-03-28 05:00:00,"$10,000 - $50,000",1-3 months,Decision Maker,Image annotation,50K - 250K,True,,4.2,REP-001
+L-8f5c980dfc,A-86da6b2713,2025-11-07 17:00:00,"< $2,500",1-3 months,Influencer,Document / OCR,50K - 250K,False,Budget too low,3.9,REP-003
+L-8f6904b5c1,A-79331ff29d,2025-04-14 07:47:00,"$50,000 - $250,000",Unknown,Evaluator,Document / OCR,10K - 50K,False,Mismatch in use case,4.7,REP-003
+L-8f8f6c0a28,A-fed57ce4eb,2025-04-25 20:00:00,"$10,000 - $50,000",1-3 months,Unknown,Audio / Speech,50K - 250K,False,Mismatch in use case,3.8,REP-003
+L-90f0f5fae2,A-a80f5c5ab0,2026-03-19 02:28:00,"$2,500 - $10,000",6-12 months,Unknown,LiDAR / 3D,10K - 50K,True,,4.6,REP-003
+L-90fd0e68bb,A-b1f7d16f99,2025-12-09 04:00:00,"$2,500 - $10,000",3-6 months,Decision Maker,Sensor fusion,10K - 50K,True,,4.8,REP-007
+L-9217901467,A-7cd8633a24,2025-03-14 02:00:00,"$10,000 - $50,000",1-3 months,Influencer,Document / OCR,< 10K,False,Build in-house,3.8,REP-003
+L-9264de53c0,A-db1d1a8b54,2025-07-14 07:35:00,"$50,000 - $250,000",3-6 months,Evaluator,Medical imaging,50K - 250K,True,,3.0,REP-007
+L-92708aaf4b,A-86da6b2713,2026-03-27 18:00:00,"$10,000 - $50,000",3-6 months,Influencer,Sensor fusion,10K - 50K,False,No immediate need,4.9,REP-003
+L-928168f96e,A-46ed14f7ca,2025-08-02 11:32:00,"< $2,500",6-12 months,Influencer,Sensor fusion,10K - 50K,False,No immediate need,4.7,REP-003
+L-933567b711,A-00e560ff43,2025-03-18 06:00:00,"$10,000 - $50,000",6-12 months,Unknown,Multimodal,10K - 50K,False,Budget too low,3.4,REP-007
+L-94044efa8a,A-ad3b934127,2025-10-09 13:00:00,"$10,000 - $50,000",3-6 months,Evaluator,LiDAR / 3D,250K - 1M,True,,3.4,REP-003
+L-946875c163,A-2d05d05b8e,2025-09-22 01:00:00,"$2,500 - $10,000",1-3 months,Influencer,Medical imaging,50K - 250K,False,Mismatch in use case,3.8,REP-007
+L-9489a78f0c,A-bb2cff7487,2025-11-26 06:20:00,"$2,500 - $10,000",3-6 months,Evaluator,LiDAR / 3D,1M+,True,,4.7,REP-007
+L-9492c1a28a,A-0e03d68893,2025-08-28 09:00:00,"$10,000 - $50,000",3-6 months,Evaluator,Medical imaging,1M+,False,Competitor chosen,3.7,REP-003
+L-94e20b98ea,A-fab1ca2327,2025-05-05 04:31:00,"$10,000 - $50,000",6-12 months,Unknown,LLM RLHF,10K - 50K,False,Build in-house,4.1,REP-003
+L-96099cb0ff,A-81578e36d2,2026-01-24 11:55:00,"$50,000 - $250,000",Immediate (<1 mo),Influencer,LiDAR / 3D,250K - 1M,True,,3.1,REP-005
+L-96b550341c,A-e2aabd43f1,2025-06-07 16:52:00,"$50,000 - $250,000",3-6 months,Influencer,Multimodal,250K - 1M,True,,3.7,REP-003
+L-9859a5d3a8,A-7cd8633a24,2025-03-29 23:00:00,"$50,000 - $250,000",3-6 months,Influencer,Audio / Speech,10K - 50K,True,,4.1,REP-003
+L-98d3189785,A-d85e8a6ba8,2025-09-12 04:25:00,"$2,500 - $10,000",Unknown,Evaluator,Image annotation,< 10K,False,Build in-house,3.4,REP-009
+L-991e0d4cc8,A-468fe6d0fd,2026-03-01 10:38:00,"< $2,500",1-3 months,Influencer,Video annotation,50K - 250K,False,Competitor chosen,3.2,REP-009
+L-997f9724b1,A-a829d53a60,2025-05-10 01:03:00,"$50,000 - $250,000",6-12 months,Influencer,Medical imaging,250K - 1M,False,No authority,3.9,REP-003
+L-99b654efc8,A-048851c302,2026-01-25 20:00:00,Not decided,6-12 months,Influencer,LLM RLHF,< 10K,False,No authority,3.1,REP-003
+L-9d240ae033,A-24fe8d57ad,2025-06-05 22:00:00,"$10,000 - $50,000",1-3 months,Influencer,Image annotation,10K - 50K,True,,3.7,REP-007
+L-9d2596e719,A-e987cf9e8c,2026-01-19 22:54:00,"$50,000 - $250,000",3-6 months,Decision Maker,Document / OCR,1M+,True,,4.9,REP-009
+L-9e0d167454,A-349a39bd6e,2026-03-03 17:00:00,Not decided,6-12 months,Decision Maker,Image annotation,10K - 50K,False,Mismatch in use case,4.2,REP-003
+L-9f6233e3d4,A-8a97e92ec0,2025-10-20 10:00:00,"< $2,500",Unknown,Unknown,Medical imaging,10K - 50K,False,Budget too low,4.9,REP-004
+L-a05ec2876b,A-637249728c,2025-12-01 00:00:00,"$2,500 - $10,000",6-12 months,Unknown,Multimodal,< 10K,True,,3.9,REP-009
+L-a0b279f846,A-785e7f8e4d,2025-12-28 00:00:00,"$250,000+",1-3 months,Evaluator,Image annotation,50K - 250K,True,,3.1,REP-007
+L-a1972dffb6,A-117118fbc7,2025-11-27 01:00:00,"$10,000 - $50,000",Immediate (<1 mo),Influencer,Medical imaging,250K - 1M,True,,3.5,REP-001
+L-a256899759,A-efcc5067db,2025-05-01 06:43:00,"$2,500 - $10,000",3-6 months,Evaluator,Image annotation,1M+,False,No immediate need,3.0,REP-003
+L-a2e6b9d4e9,A-00e560ff43,2025-06-08 11:14:00,"$250,000+",1-3 months,Decision Maker,Medical imaging,10K - 50K,True,,3.1,REP-007
+L-a31c8be50a,A-30ddafe056,2025-11-30 21:32:00,"$50,000 - $250,000",6-12 months,Evaluator,Sensor fusion,10K - 50K,True,,4.4,REP-003
+L-a376c80813,A-ef84aadca8,2025-11-14 07:58:00,"$250,000+",Unknown,Evaluator,LLM RLHF,< 10K,False,Mismatch in use case,4.4,REP-003
+L-a4650dea47,A-20a760e4cd,2025-03-22 04:00:00,Not decided,6-12 months,Decision Maker,Sensor fusion,50K - 250K,False,Budget too low,4.4,REP-003
+L-a479b7d709,A-db1d1a8b54,2025-07-08 19:00:00,"$50,000 - $250,000",3-6 months,Decision Maker,Audio / Speech,10K - 50K,True,,4.3,REP-007
+L-a670f9bf66,A-0e1fb6d749,2026-03-02 07:00:00,"< $2,500",1-3 months,Influencer,Image annotation,< 10K,False,Mismatch in use case,3.6,REP-004
+L-a6bf4f4303,A-9cd8eeb5e5,2025-11-01 21:00:00,"$10,000 - $50,000",3-6 months,Evaluator,Video annotation,250K - 1M,True,,4.7,REP-005
+L-a6e8a9cce5,A-5a9f664df3,2025-07-04 11:27:00,"$2,500 - $10,000",Immediate (<1 mo),Unknown,LiDAR / 3D,1M+,True,,4.5,REP-009
+L-a6f4b7416a,A-9f8d3a892a,2025-11-07 03:59:00,"$10,000 - $50,000",3-6 months,Influencer,Audio / Speech,10K - 50K,False,Competitor chosen,4.7,REP-007
+L-a8908a74f6,A-98c5fd5674,2025-03-01 13:00:00,"$50,000 - $250,000",Immediate (<1 mo),Decision Maker,LLM RLHF,50K - 250K,True,,3.3,REP-003
+L-aa98ed856d,A-4e167cfb02,2025-11-20 21:00:00,"$10,000 - $50,000",1-3 months,Influencer,Document / OCR,250K - 1M,True,,4.0,REP-007
+L-ab9565f23e,A-fe1a57eff1,2026-02-25 00:00:00,Not decided,1-3 months,Evaluator,Sensor fusion,10K - 50K,False,Build in-house,4.9,REP-003
+L-abb88a265d,A-b425ac4f83,2025-07-10 20:00:00,"$50,000 - $250,000",1-3 months,Unknown,Audio / Speech,< 10K,True,,4.8,REP-002
+L-ac16b3a281,A-599240f879,2025-03-05 19:00:00,"$2,500 - $10,000",1-3 months,Unknown,Sensor fusion,50K - 250K,True,,4.8,REP-007
+L-ad64d0a53e,A-1c1edc5720,2025-03-25 04:00:00,"< $2,500",6-12 months,Influencer,Video annotation,10K - 50K,False,Competitor chosen,4.4,REP-009
+L-ae9736d487,A-a4ebb6d518,2026-01-17 02:42:00,"< $2,500",6-12 months,Decision Maker,Document / OCR,250K - 1M,False,No immediate need,3.6,REP-003
+L-b072056ab2,A-331aa84811,2026-02-19 06:34:00,"$10,000 - $50,000",3-6 months,Evaluator,Sensor fusion,10K - 50K,True,,4.8,REP-009
+L-b0dabc4aec,A-95c9833374,2025-03-04 14:23:00,"< $2,500",Unknown,Decision Maker,Sensor fusion,< 10K,False,Competitor chosen,4.3,REP-007
+L-b153d59d66,A-1e6c203b71,2025-10-09 17:12:00,"$10,000 - $50,000",6-12 months,Decision Maker,Image annotation,10K - 50K,True,,3.6,REP-007
+L-b1845a2fff,A-55b7e6f224,2025-06-24 01:00:00,"$50,000 - $250,000",Unknown,Evaluator,Audio / Speech,< 10K,False,Budget too low,4.8,REP-007
+L-b1ab7534e7,A-9991015092,2025-08-05 01:21:00,"$250,000+",1-3 months,Influencer,Sensor fusion,50K - 250K,True,,3.6,REP-003
+L-b2249eee19,A-7cd8633a24,2025-08-02 12:00:00,"$250,000+",1-3 months,Decision Maker,Multimodal,50K - 250K,True,,3.2,REP-003
+L-b2694bd99e,A-c0d9d99d27,2025-04-20 13:02:00,Not decided,3-6 months,Evaluator,Multimodal,< 10K,False,No immediate need,5.0,REP-009
+L-b30dcd6965,A-bd5567fa4a,2025-09-29 09:00:00,"$2,500 - $10,000",1-3 months,Decision Maker,LLM RLHF,1M+,True,,3.0,REP-003
+L-b3309fddb5,A-e9c183448c,2025-10-13 16:00:00,"$10,000 - $50,000",1-3 months,Influencer,Sensor fusion,50K - 250K,True,,4.9,REP-003
+L-b59ae457e9,A-d85e8a6ba8,2025-10-26 23:00:00,"$10,000 - $50,000",12+ months,Influencer,LLM RLHF,10K - 50K,False,Budget too low,3.6,REP-009
+L-b5d04bdb80,A-80e3cfbe38,2025-09-29 03:00:00,"$10,000 - $50,000",3-6 months,Influencer,Medical imaging,10K - 50K,False,Budget too low,4.2,REP-003
+L-b62df32768,A-d616a57dd8,2026-04-07 11:00:00,"$2,500 - $10,000",1-3 months,Decision Maker,Medical imaging,50K - 250K,True,,3.2,REP-003
+L-b69cb2b699,A-a9efcf003d,2025-11-20 12:03:00,Not decided,1-3 months,Evaluator,Document / OCR,50K - 250K,False,No authority,3.5,REP-003
+L-b828de5e80,A-d8e9dee9e1,2025-09-16 07:00:00,"$50,000 - $250,000",1-3 months,Decision Maker,Document / OCR,50K - 250K,True,,3.3,REP-005
+L-b830851811,A-c9a49fc1b2,2025-05-15 07:17:00,"< $2,500",1-3 months,Evaluator,Sensor fusion,50K - 250K,False,No authority,3.4,REP-009
+L-b84eec6843,A-66cc4d15b8,2025-03-14 22:43:00,"$50,000 - $250,000",3-6 months,Influencer,LLM RLHF,50K - 250K,True,,4.9,REP-003
+L-b957230de4,A-7251724a50,2025-11-05 17:36:00,"$10,000 - $50,000",3-6 months,Influencer,Document / OCR,10K - 50K,False,Budget too low,3.0,REP-003
+L-ba873bc4aa,A-fbb44a7aa9,2026-01-09 00:00:00,Not decided,3-6 months,Decision Maker,Medical imaging,50K - 250K,False,No authority,3.3,REP-007
+L-bb1fc4371e,A-6274698d9a,2025-10-23 02:54:00,"< $2,500",6-12 months,Evaluator,Video annotation,250K - 1M,False,Build in-house,4.7,REP-003
+L-bbb7b68e8e,A-a3731fae65,2025-08-15 16:00:00,"$2,500 - $10,000",6-12 months,Decision Maker,Document / OCR,10K - 50K,False,No authority,4.3,REP-003
+L-bbba2df1ec,A-3bda2d3c68,2026-01-25 13:00:00,"$50,000 - $250,000",1-3 months,Unknown,Medical imaging,< 10K,True,,4.6,REP-003
+L-be2d7c9c85,A-22377768cf,2025-05-23 08:37:00,"< $2,500",1-3 months,Influencer,Video annotation,50K - 250K,False,Build in-house,3.8,REP-007
+L-c030cf476b,A-5c744e1e0c,2026-01-15 13:00:00,"$50,000 - $250,000",Unknown,Influencer,Sensor fusion,< 10K,False,Competitor chosen,3.1,REP-007
+L-c0360c86a5,A-a91103889c,2025-10-05 17:00:00,"$10,000 - $50,000",6-12 months,Evaluator,Video annotation,1M+,True,,3.1,REP-003
+L-c06856d9c4,A-46f79608d4,2025-08-20 11:04:00,"< $2,500",Immediate (<1 mo),Evaluator,Multimodal,10K - 50K,False,Competitor chosen,3.9,REP-009
+L-c09b681a70,A-141f010f4b,2025-07-07 21:15:00,"$2,500 - $10,000",12+ months,Influencer,Multimodal,< 10K,False,No immediate need,3.7,REP-003
+L-c16018d755,A-acb26fffaa,2025-12-21 01:43:00,"$10,000 - $50,000",Unknown,Influencer,Video annotation,250K - 1M,False,Competitor chosen,4.4,REP-009
+L-c1ff2823ad,A-bb538af20a,2025-07-14 15:00:00,"$50,000 - $250,000",3-6 months,Evaluator,Video annotation,10K - 50K,False,No authority,3.0,REP-003
+L-c245dc9a93,A-b1d792c8d7,2025-09-24 07:00:00,"$2,500 - $10,000",Unknown,Influencer,LLM RLHF,10K - 50K,False,Competitor chosen,4.1,REP-009
+L-c337c0dd6c,A-aad644bbfe,2025-05-13 10:50:00,"$50,000 - $250,000",1-3 months,Evaluator,Medical imaging,< 10K,True,,4.3,REP-003
+L-c381e78cb2,A-e35d0d67a3,2026-03-15 10:53:00,"$2,500 - $10,000",1-3 months,Influencer,LiDAR / 3D,50K - 250K,True,,4.4,REP-009
+L-c4a592736b,A-533440cdbe,2025-04-11 10:00:00,"$2,500 - $10,000",Immediate (<1 mo),Influencer,LLM RLHF,250K - 1M,True,,4.2,REP-001
+L-c5276a30e0,A-b34ad91b38,2025-08-07 12:21:00,"$2,500 - $10,000",6-12 months,Unknown,Medical imaging,10K - 50K,False,Build in-house,3.5,REP-003
+L-c56b84f759,A-971cc87d6b,2025-11-27 02:48:00,"$50,000 - $250,000",Immediate (<1 mo),Evaluator,Image annotation,< 10K,True,,3.2,REP-007
+L-c5e6e56fdc,A-185bf391ad,2025-05-10 07:00:00,"$10,000 - $50,000",3-6 months,Decision Maker,Sensor fusion,250K - 1M,True,,4.6,REP-003
+L-c6c812da43,A-30dc721e21,2025-08-13 15:29:00,"$10,000 - $50,000",3-6 months,Decision Maker,Medical imaging,250K - 1M,True,,3.8,REP-003
+L-c6d4599bfe,A-98c5fd5674,2025-04-01 02:00:00,"< $2,500",1-3 months,Influencer,Sensor fusion,250K - 1M,False,Competitor chosen,3.4,REP-003
+L-c74545262c,A-fbceac9eff,2026-02-28 00:00:00,"$2,500 - $10,000",1-3 months,Evaluator,Audio / Speech,50K - 250K,True,,4.0,REP-002
+L-c7468c2f6e,A-a0b4a02b32,2025-03-22 23:00:00,"$2,500 - $10,000",Unknown,Decision Maker,Multimodal,50K - 250K,False,Competitor chosen,3.3,REP-003
+L-c9d873ec05,A-61d39e4a2c,2025-10-28 14:00:00,Not decided,3-6 months,Evaluator,LiDAR / 3D,10K - 50K,False,Competitor chosen,3.3,REP-009
+L-ca287abee6,A-884b010a30,2025-03-20 05:20:00,"$50,000 - $250,000",3-6 months,Decision Maker,Video annotation,50K - 250K,True,,4.2,REP-001
+L-ca5672062e,A-e9d3b09555,2025-09-17 10:42:00,"$10,000 - $50,000",Immediate (<1 mo),Influencer,Video annotation,< 10K,True,,4.2,REP-007
+L-ca886e5798,A-fa1bc8f990,2026-03-13 02:39:00,"$50,000 - $250,000",6-12 months,Evaluator,LLM RLHF,< 10K,True,,3.5,REP-009
+L-ca8d03ec1e,A-76a6409600,2025-04-13 17:00:00,Not decided,1-3 months,Influencer,LiDAR / 3D,10K - 50K,False,Build in-house,4.5,REP-009
+L-cbe93fea50,A-a66bbe0ea7,2025-11-04 09:00:00,"$50,000 - $250,000",1-3 months,Influencer,LLM RLHF,< 10K,True,,3.3,REP-009
+L-cbfff4e369,A-4f34811853,2025-10-20 11:05:00,"$2,500 - $10,000",6-12 months,Decision Maker,Document / OCR,50K - 250K,True,,4.7,REP-009
+L-cc1069604a,A-6937db6ba1,2025-05-07 16:00:00,Not decided,3-6 months,Evaluator,LLM RLHF,10K - 50K,False,No immediate need,3.3,REP-003
+L-cd9e0a37a7,A-70f8a0c944,2025-05-31 01:00:00,"$50,000 - $250,000",1-3 months,Decision Maker,Document / OCR,10K - 50K,True,,4.3,REP-007
+L-cdd421f497,A-9a9f2d4a5b,2025-07-06 20:00:00,"$50,000 - $250,000",3-6 months,Decision Maker,Sensor fusion,< 10K,False,Mismatch in use case,3.5,REP-003
+L-ce8d1b304c,A-a10838ce82,2026-03-16 23:00:00,Not decided,Immediate (<1 mo),Influencer,Multimodal,< 10K,False,No immediate need,4.1,REP-003
+L-cf6e067ebe,A-314e5f61f1,2026-01-11 19:00:00,"$2,500 - $10,000",3-6 months,Influencer,Document / OCR,250K - 1M,False,Build in-house,5.0,REP-007
+L-d258056c1a,A-6274698d9a,2025-08-19 11:40:00,"$50,000 - $250,000",3-6 months,Decision Maker,Audio / Speech,50K - 250K,False,Budget too low,4.1,REP-003
+L-d289ccfe90,A-5a39fba0a4,2025-04-29 08:37:00,"$2,500 - $10,000",1-3 months,Influencer,Sensor fusion,< 10K,False,No authority,4.3,REP-003
+L-d2943df4e8,A-0319d63afe,2025-05-05 01:24:00,"$10,000 - $50,000",1-3 months,Evaluator,Video annotation,50K - 250K,True,,4.3,REP-001
+L-d2a29c9092,A-c037a218f1,2025-07-06 00:00:00,"$2,500 - $10,000",3-6 months,Evaluator,Multimodal,250K - 1M,True,,3.9,REP-009
+L-d39ab57dfb,A-9a9f2d4a5b,2026-02-20 17:00:00,"$10,000 - $50,000",1-3 months,Decision Maker,Sensor fusion,50K - 250K,True,,4.2,REP-003
+L-d3c7f154f3,A-816328d3e4,2026-03-28 17:38:00,"$250,000+",6-12 months,Influencer,Video annotation,10K - 50K,True,,3.2,REP-009
+L-d3d6e08329,A-341f46d67e,2025-12-18 19:19:00,"$10,000 - $50,000",1-3 months,Unknown,Sensor fusion,250K - 1M,False,Budget too low,3.0,REP-003
+L-d3e712732f,A-c38bce720c,2025-10-10 17:27:00,"$10,000 - $50,000",1-3 months,Influencer,Sensor fusion,50K - 250K,True,,3.2,REP-007
+L-d48cac5de2,A-599240f879,2025-05-31 12:00:00,"$10,000 - $50,000",1-3 months,Unknown,LiDAR / 3D,10K - 50K,False,Competitor chosen,4.8,REP-007
+L-d5e9a36adf,A-5b8b53d11f,2025-05-28 14:00:00,"$2,500 - $10,000",6-12 months,Evaluator,Medical imaging,10K - 50K,True,,3.3,REP-009
+L-d5f7692be4,A-21244e4b01,2025-05-18 16:48:00,"$2,500 - $10,000",6-12 months,Decision Maker,Image annotation,10K - 50K,True,,3.3,REP-007
+L-d6684e43ca,A-aad644bbfe,2025-04-25 18:34:00,Not decided,1-3 months,Evaluator,Sensor fusion,250K - 1M,False,Build in-house,4.8,REP-003
+L-d6d1b8bc87,A-3eb053cc10,2025-04-11 22:01:00,"$10,000 - $50,000",1-3 months,Influencer,Sensor fusion,10K - 50K,True,,4.8,REP-007
+L-d85d794fd2,A-7b7f4f3185,2026-04-04 05:00:00,"$50,000 - $250,000",1-3 months,Influencer,Document / OCR,10K - 50K,True,,3.6,REP-007
+L-d8ec1777ed,A-27d22f4178,2025-11-23 07:00:00,Not decided,1-3 months,Evaluator,Multimodal,250K - 1M,False,Build in-house,4.5,REP-009
+L-d91f2eb6f8,A-a91103889c,2025-12-19 07:00:00,"$2,500 - $10,000",6-12 months,Evaluator,Document / OCR,10K - 50K,True,,4.0,REP-003
+L-d999c71f10,A-8f06f39527,2025-03-11 08:37:00,"< $2,500",Unknown,Influencer,Document / OCR,10K - 50K,False,No immediate need,4.7,REP-003
+L-da3be45b26,A-3b9a0db6da,2025-11-08 14:00:00,"$2,500 - $10,000",1-3 months,Evaluator,Video annotation,50K - 250K,True,,4.8,REP-007
+L-dba7e63d46,A-773c4d0706,2025-11-17 07:56:00,Not decided,1-3 months,Influencer,Document / OCR,250K - 1M,False,No authority,3.1,REP-004
+L-dbe345d982,A-8758896c5c,2025-07-17 13:00:00,"$10,000 - $50,000",1-3 months,Unknown,Document / OCR,50K - 250K,False,Build in-house,4.8,REP-003
+L-dc07ad72f1,A-29821c5da0,2026-01-29 17:00:00,Not decided,3-6 months,Decision Maker,Multimodal,< 10K,False,No authority,4.3,REP-003
+L-dcca32f6f7,A-79331ff29d,2026-04-10 19:00:00,"$50,000 - $250,000",6-12 months,Unknown,Image annotation,10K - 50K,True,,4.8,REP-003
+L-dcd73bc393,A-05119b879c,2025-03-26 15:00:00,"$2,500 - $10,000",Unknown,Influencer,LLM RLHF,250K - 1M,False,Competitor chosen,3.0,REP-003
+L-dfa69562cd,A-a66bbe0ea7,2025-05-17 23:24:00,"$50,000 - $250,000",1-3 months,Evaluator,Multimodal,10K - 50K,True,,4.5,REP-009
+L-dfc864d4ba,A-bf4244b648,2025-08-09 23:23:00,"$2,500 - $10,000",1-3 months,Decision Maker,Multimodal,10K - 50K,True,,3.4,REP-007
+L-e01db24c3d,A-20a760e4cd,2025-11-12 00:00:00,"$2,500 - $10,000",1-3 months,Evaluator,Document / OCR,< 10K,False,Build in-house,3.2,REP-003
+L-e035f7b477,A-53adb16782,2026-01-30 14:00:00,"$10,000 - $50,000",Immediate (<1 mo),Evaluator,Audio / Speech,50K - 250K,True,,3.8,REP-004
+L-e19113a78d,A-3111d092c7,2026-01-16 20:00:00,"$2,500 - $10,000",1-3 months,Unknown,Document / OCR,10K - 50K,False,No immediate need,4.2,REP-007
+L-e2148af7c7,A-f018fca1c5,2025-07-26 21:36:00,Not decided,3-6 months,Decision Maker,Multimodal,250K - 1M,False,Mismatch in use case,4.8,REP-007
+L-e21d4f2aee,A-a0b4a02b32,2025-10-21 21:00:00,"$2,500 - $10,000",3-6 months,Evaluator,Sensor fusion,10K - 50K,True,,4.1,REP-003
+L-e2d846da96,A-2d7c564555,2025-05-17 03:00:00,"$2,500 - $10,000",3-6 months,Influencer,Medical imaging,250K - 1M,False,Competitor chosen,3.8,REP-007
+L-e3253a23de,A-3146984e32,2025-05-19 15:00:00,"$50,000 - $250,000",1-3 months,Influencer,LLM RLHF,50K - 250K,True,,4.2,REP-003
+L-e35afdeddb,A-b425ac4f83,2025-06-07 15:02:00,"$2,500 - $10,000",3-6 months,Evaluator,Video annotation,50K - 250K,True,,3.1,REP-005
+L-e362ba5995,A-03c87e90af,2025-07-01 19:22:00,Not decided,3-6 months,Influencer,LLM RLHF,< 10K,False,Budget too low,5.0,REP-005
+L-e38f0007b7,A-783d9b9f21,2025-03-13 10:00:00,Not decided,12+ months,Influencer,LiDAR / 3D,10K - 50K,False,Mismatch in use case,4.6,REP-003
+L-e48082d1ce,A-1f35819056,2025-11-18 05:00:00,"$2,500 - $10,000",6-12 months,Evaluator,LLM RLHF,50K - 250K,True,,4.3,REP-007
+L-e53994dbd9,A-a98868456f,2025-10-19 07:22:00,"$250,000+",12+ months,Unknown,Multimodal,50K - 250K,False,Build in-house,4.9,REP-003
+L-e60890a128,A-8048060ba2,2025-09-08 17:51:00,"$250,000+",6-12 months,Decision Maker,Medical imaging,10K - 50K,True,,4.6,REP-007
+L-e6e78d5f27,A-4e4f3e6ff9,2026-01-08 00:00:00,"$2,500 - $10,000",3-6 months,Evaluator,Sensor fusion,50K - 250K,True,,3.6,REP-009
+L-e736ed4fe1,A-a47ea1f071,2026-04-09 22:00:00,"$2,500 - $10,000",Immediate (<1 mo),Evaluator,Video annotation,10K - 50K,True,,3.2,REP-009
+L-e7ec0bf6c2,A-783d9b9f21,2025-03-16 14:00:00,"$2,500 - $10,000",12+ months,Influencer,Document / OCR,< 10K,False,Budget too low,4.7,REP-003
+L-e8aaaef32a,A-8b21e0c849,2025-08-26 16:00:00,"$250,000+",3-6 months,Unknown,LLM RLHF,50K - 250K,True,,3.2,REP-009
+L-e9427e6dd4,A-3ea59b119b,2025-04-16 00:22:00,"$2,500 - $10,000",Immediate (<1 mo),Decision Maker,LiDAR / 3D,< 10K,True,,3.4,REP-003
+L-ebe0364465,A-5617a9ac8a,2025-10-30 23:00:00,"$50,000 - $250,000",Unknown,Decision Maker,LLM RLHF,10K - 50K,False,Competitor chosen,3.8,REP-003
+L-ebe5dd6bcb,A-292dc6c45e,2025-07-29 20:09:00,"$2,500 - $10,000",3-6 months,Influencer,Video annotation,50K - 250K,True,,4.2,REP-004
+L-ec9451384d,A-39cf6c0d15,2025-04-15 01:53:00,"$10,000 - $50,000",12+ months,Evaluator,LLM RLHF,10K - 50K,False,No immediate need,4.6,REP-003
+L-edf0d64caf,A-7aaee3f971,2025-08-11 06:00:00,"$2,500 - $10,000",6-12 months,Influencer,Multimodal,< 10K,True,,4.7,REP-003
+L-ee16735321,A-98c5fd5674,2025-08-20 07:00:00,Not decided,6-12 months,Decision Maker,Multimodal,10K - 50K,False,Budget too low,4.2,REP-003
+L-ee17fe5aab,A-d7c2085c9b,2025-05-27 04:00:00,"$50,000 - $250,000",3-6 months,Influencer,Image annotation,10K - 50K,True,,4.6,REP-007
+L-ef4204f8d7,A-b8458c321d,2025-11-19 13:04:00,"< $2,500",6-12 months,Evaluator,Multimodal,< 10K,False,Budget too low,3.7,REP-009
+L-efdee2067d,A-719dde79d6,2025-07-07 04:26:00,"$2,500 - $10,000",Unknown,Evaluator,Multimodal,1M+,False,Budget too low,4.6,REP-007
+L-efe6995bce,A-9f8d5f84a1,2025-07-29 16:00:00,"$2,500 - $10,000",3-6 months,Influencer,Medical imaging,50K - 250K,True,,3.0,REP-003
+L-efeb988e11,A-f0c0ef7625,2026-02-09 06:27:00,"$2,500 - $10,000",1-3 months,Decision Maker,Medical imaging,50K - 250K,True,,4.8,REP-001
+L-f1d17202bf,A-4540f7bbe4,2025-06-08 13:38:00,"$2,500 - $10,000",3-6 months,Evaluator,Video annotation,250K - 1M,True,,3.1,REP-007
+L-f262c363c8,A-db0115ba04,2025-04-24 21:00:00,"$50,000 - $250,000",1-3 months,Influencer,Document / OCR,10K - 50K,True,,4.1,REP-003
+L-f30b892327,A-314e5f61f1,2025-09-25 00:54:00,"$2,500 - $10,000",1-3 months,Evaluator,Sensor fusion,50K - 250K,False,Budget too low,4.8,REP-007
+L-f3101ea072,A-16435400cf,2025-11-21 10:00:00,"$50,000 - $250,000",Immediate (<1 mo),Evaluator,LiDAR / 3D,1M+,True,,4.1,REP-009
+L-f3a003d727,A-e443166660,2025-09-24 05:00:00,"$10,000 - $50,000",1-3 months,Evaluator,LLM RLHF,10K - 50K,True,,3.1,REP-002
+L-f3abe7e6b5,A-0364423f1f,2025-11-13 08:00:00,"$10,000 - $50,000",Unknown,Evaluator,Image annotation,< 10K,False,Mismatch in use case,4.3,REP-007
+L-f42021adb0,A-9b98e5f87c,2025-07-30 19:00:00,"$50,000 - $250,000",1-3 months,Influencer,Multimodal,50K - 250K,True,,3.4,REP-003
+L-f45df2d53e,A-db0115ba04,2026-01-04 22:00:00,"$10,000 - $50,000",Immediate (<1 mo),Evaluator,Document / OCR,10K - 50K,True,,4.9,REP-003
+L-f4699c3d06,A-f24ee5c324,2025-06-18 16:00:00,"$10,000 - $50,000",3-6 months,Influencer,Sensor fusion,10K - 50K,True,,4.4,REP-007
+L-f4cc7d8653,A-785e7f8e4d,2025-06-04 21:00:00,"$2,500 - $10,000",Unknown,Evaluator,Image annotation,50K - 250K,False,Build in-house,3.4,REP-007
+L-f4d3582c5d,A-512dcaa994,2025-09-04 01:40:00,"$10,000 - $50,000",Immediate (<1 mo),Influencer,Multimodal,< 10K,True,,3.0,REP-009
+L-f586a30b00,A-0a6a1e3d62,2025-09-18 11:00:00,"$2,500 - $10,000",Unknown,Unknown,LiDAR / 3D,50K - 250K,False,Budget too low,4.1,REP-007
+L-f6a26c3a29,A-f89f8c4601,2025-11-15 14:00:00,"$10,000 - $50,000",3-6 months,Evaluator,Audio / Speech,< 10K,True,,4.5,REP-009
+L-f71d1edbe6,A-555d5bb26d,2025-04-14 11:05:00,"$10,000 - $50,000",3-6 months,Decision Maker,Document / OCR,250K - 1M,True,,4.4,REP-009
+L-f7becaaa6e,A-91c3f55c5c,2025-06-28 10:26:00,"$10,000 - $50,000",3-6 months,Influencer,Video annotation,< 10K,False,Budget too low,3.2,REP-003
+L-f92d610361,A-d616a57dd8,2025-07-09 05:00:00,"< $2,500",1-3 months,Decision Maker,Medical imaging,50K - 250K,False,No authority,4.3,REP-003
+L-f9966d0ac8,A-00c0a83295,2025-06-23 08:00:00,"$10,000 - $50,000",3-6 months,Evaluator,Medical imaging,50K - 250K,True,,4.7,REP-003
+L-fa14ce99b2,A-db1d1a8b54,2025-12-17 21:00:00,"$50,000 - $250,000",1-3 months,Influencer,LiDAR / 3D,50K - 250K,True,,4.5,REP-007
+L-fa243a5eb0,A-bb538af20a,2025-04-29 03:09:00,"$2,500 - $10,000",1-3 months,Influencer,Video annotation,50K - 250K,True,,4.2,REP-003
+L-fa2668e64e,A-369e2c98f2,2025-07-15 09:29:00,"< $2,500",6-12 months,Influencer,LiDAR / 3D,10K - 50K,False,Budget too low,3.4,REP-007
+L-fa4afa99fa,A-f1adf680b3,2025-08-18 04:00:00,"$50,000 - $250,000",6-12 months,Evaluator,Document / OCR,10K - 50K,False,Competitor chosen,3.5,REP-009
+L-fa65fe1b29,A-02f4021cf4,2025-10-12 08:56:00,Not decided,3-6 months,Decision Maker,Medical imaging,250K - 1M,False,Budget too low,3.8,REP-007
+L-fa78539959,A-b1f7d16f99,2025-11-08 12:00:00,"$10,000 - $50,000",1-3 months,Decision Maker,Document / OCR,50K - 250K,True,,4.0,REP-007
+L-fc0f61025b,A-59cb28ff16,2025-06-04 02:16:00,Not decided,3-6 months,Unknown,Document / OCR,10K - 50K,False,Mismatch in use case,3.8,REP-003
+L-fca7e3f9bb,A-d22bb68cc8,2025-09-14 09:42:00,"$2,500 - $10,000",6-12 months,Evaluator,Document / OCR,50K - 250K,True,,4.3,REP-003
+L-fde3b0412f,A-141e22e4a7,2025-08-13 14:00:00,Not decided,3-6 months,Unknown,Image annotation,50K - 250K,False,Build in-house,3.1,REP-007
+L-fe92ffdc46,A-5a143f483b,2025-06-28 06:00:00,"$10,000 - $50,000",3-6 months,Decision Maker,Multimodal,250K - 1M,True,,3.4,REP-003
+L-fe997dd5ec,A-1e6c203b71,2025-08-04 12:00:00,Not decided,Immediate (<1 mo),Unknown,Multimodal,50K - 250K,False,Mismatch in use case,3.3,REP-007
+L-fec3764165,A-7dcfae3acc,2025-12-01 11:00:00,"$250,000+",Unknown,Decision Maker,Multimodal,10K - 50K,False,Mismatch in use case,4.7,REP-003
+L-fee7ec5074,A-fbb44a7aa9,2025-05-12 16:53:00,"$10,000 - $50,000",6-12 months,Evaluator,Video annotation,10K - 50K,True,,4.1,REP-007
+L-ff02fd1ab5,A-2c716bf93d,2025-09-13 23:00:00,Not decided,3-6 months,Decision Maker,LiDAR / 3D,10K - 50K,False,No authority,3.1,REP-009
+L-ff3f05c42e,A-76a6409600,2025-07-22 15:00:00,"$10,000 - $50,000",1-3 months,Evaluator,Sensor fusion,< 10K,True,,4.6,REP-009
